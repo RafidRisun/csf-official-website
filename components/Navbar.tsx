@@ -1,0 +1,41 @@
+"use client";
+import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+export default function Navbar() {
+  const pathname = usePathname();
+  const navLinks = [
+    { href: "/", label: "Home" },
+    { href: "/who-we-are", label: "Who We Are" },
+    { href: "/how-we-work", label: "How We Work" },
+    { href: "/work-with-us", label: "Work With Us" },
+    { href: "/resources", label: "Resources" },
+  ];
+  return (
+    <nav className="flex w-full bg-white justify-center">
+      <div className="flex w-full max-w-7xl justify-between">
+        <Image
+          src="/logo.png"
+          alt="CSF Logo"
+          width={200}
+          height={200}
+          className="h-23 w-auto object-contain"
+        />
+        <div className="flex items-center justify-center text-black font-lato font-light">
+          {navLinks.map(({ href, label }) => (
+            <Link
+              key={href}
+              href={href}
+              className={`flex items-center justify-center h-full px-6 ${
+                pathname === href ? "bg-black text-white font-medium" : ""
+              } hover:bg-red-500 hover:text-white transition-colors duration-300 font-lato font-light`}
+            >
+              {label}
+            </Link>
+          ))}
+        </div>
+      </div>
+    </nav>
+  );
+}
