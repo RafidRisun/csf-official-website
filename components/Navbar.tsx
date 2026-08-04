@@ -13,7 +13,7 @@ export default function Navbar() {
     { href: "/resources", label: "Resources" },
   ];
   return (
-    <nav className="flex w-full bg-white justify-center">
+    <nav className="flex w-full bg-white justify-center sticky top-0 z-50 shadow-md">
       <div className="flex w-full max-w-7xl justify-between">
         <Image
           src="/logo.png"
@@ -29,7 +29,7 @@ export default function Navbar() {
               href={href}
               className={`flex items-center justify-center h-full px-6 ${
                 pathname === href ? "bg-black text-white font-medium" : ""
-              } hover:bg-red-500 hover:text-white transition-colors duration-300 font-lato font-light`}
+              } hover:bg-primary hover:text-white transition-colors duration-300 font-lato font-light`}
             >
               {label}
             </Link>

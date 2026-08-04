@@ -10,7 +10,10 @@
   --color-foreground: var(--foreground);
   --font-lato: var(--font-lato);
   --font-afacad: var(--font-afacad);
+  --font-roboto: var(--font-roboto);
   --font-mono: var(--font-geist-mono);
+  --color-primary: #ec1b23;
+  --color-secondary: #211e20;
 }
 
 @media (prefers-color-scheme: dark) {
