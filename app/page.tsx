@@ -36,7 +36,21 @@ export default function Home() {
           title="Together for Children. Together for Change."
           backgroundColor="white"
         >
-          <div className="flex flex-col w-full gap-4 flex-1">
+          <div className="flex flex-col w-full gap-4 flex-1 relative">
+            <Image
+              src="/images/home/bubble1.png"
+              alt=""
+              width={500}
+              height={500}
+              className="absolute -right-130 -top-30 object-contain opacity-30"
+            />
+            <Image
+              src="/images/home/bubble2.png"
+              alt=""
+              width={500}
+              height={500}
+              className="absolute -left-130 -bottom-10 object-contain opacity-30"
+            />
             <div className="flex gap-4 w-full">
               <div className="flex-1 h-90 relative">
                 <Image
@@ -150,6 +164,20 @@ export default function Home() {
             />
           </div>
         </SectionWrapper>
+        <div className="overflow-hidden w-full mt-20">
+          <div className="flex gap-2 w-max animate-marquee hover:[animation-play-state:paused]">
+            {[...gallery, ...gallery].map((src, index) => (
+              <Image
+                key={index}
+                src={src}
+                alt={`gallery ${index + 1}`}
+                width={300}
+                height={200}
+                className="flex-shrink-0 object-cover"
+              />
+            ))}
+          </div>
+        </div>
       </main>
       <footer className="flex w-full bg-secondary items-center justify-center">
         <div className="flex flex-col items-start justify-start gap-12 py-16 max-w-7xl w-full text-white">
@@ -163,3 +191,12 @@ export default function Home() {
     </div>
   );
 }
+
+const gallery = [
+  "/images/gallery/1.jpg",
+  "/images/gallery/2.jpg",
+  "/images/gallery/3.jpg",
+  "/images/gallery/4.jpg",
+  "/images/gallery/5.jpg",
+  "/images/gallery/6.jpg",
+];
