@@ -6,6 +6,8 @@ import { slideImages } from "@/constants/data";
 import SlideShow from "@/components/SlideShow";
 import CoresCard from "@/components/home/CoresCard";
 import SectionWrapper from "@/components/SectionWrapper";
+import Link from "next/link";
+import ServicesCard from "@/components/ServicesCard";
 
 export default function Home() {
   const [windowHeight, setWindowHeight] = useState(0);
@@ -114,12 +116,38 @@ export default function Home() {
           height={0}
           className="w-full h-auto object-contain"
         />
-        <SectionWrapper title="Our Services" backgroundColor="white">
-          <div className="flex flex-wrap gap-2 w-full justify-center">
-            <div className="flex flex-col w-1/4 h-16 bg-primary"></div>
-            <div className="flex flex-col w-1/4 h-16 bg-primary"></div>
-            <div className="flex flex-col w-1/4 h-16 bg-primary"></div>
-            <div className="flex flex-col w-1/4 h-16 bg-primary"></div>
+        <SectionWrapper title="Our Services" backgroundColor="grey">
+          <div className="grid grid-cols-3 gap-2 w-full">
+            <ServicesCard
+              url="/services/early-detection-and-rehabilitation"
+              image="/images/services/1.jpg"
+              title="CSF Global Celebrated Int. Day of Person with Disabilities"
+              description="Community based diagnosis, treatment and assistive device dissemination program for children and adolescents."
+            />
+            <ServicesCard
+              url="/services/early-detection-and-rehabilitation"
+              image="/images/services/2.jpg"
+              title="Wahida Matin Child Vision Centre"
+              description="Specialized eye hospital dedicated to meeting the medical needs of blind and visually impaired children and adolescents."
+            />
+            <ServicesCard
+              url="/services/early-detection-and-rehabilitation"
+              image="/images/services/3.jpg"
+              title="Rehabilitation and Therapy"
+              description="The Shishu Shorgo Centre provides a six-month intensive therapy program for children with cerebral palsy."
+            />
+            <ServicesCard
+              url="/services/early-detection-and-rehabilitation"
+              image="/images/services/4.jpg"
+              title="Family Self-help Groups"
+              description="Community based income generating support groups for parents and their children with disability."
+            />
+            <ServicesCard
+              url="/services/early-detection-and-rehabilitation"
+              image="/images/services/5.jpg"
+              title="Inclusive Education"
+              description="Teacher training program to support inclusion of children and adolescents with disability in mainstream schools."
+            />
           </div>
         </SectionWrapper>
       </main>
