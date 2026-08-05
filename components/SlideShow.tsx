@@ -36,10 +36,9 @@ export default function SlideShow() {
       window.removeEventListener("resize", updateWidth);
     };
   }, []);
-  const heroHeight = Math.max(windowHeight - 120, 400); // Ensure a minimum height of 400px
 
   return (
-    <div className="relative w-full overflow-hidden bg-black min-h-100 h-[calc(100vh-120px)]">
+    <div className="relative w-full overflow-hidden bg-black min-h-100 h-[calc(100vh-280px)]">
       {slideImages.map((src, index) => (
         <Image
           key={src}
