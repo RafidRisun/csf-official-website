@@ -6,3 +6,107 @@ export const slideImages = [
   "/Images/SlideShow/6.jpg",
   "/Images/SlideShow/7.jpg",
 ];
+
+export const gallery = [
+  "/images/gallery/1.jpg",
+  "/images/gallery/2.jpg",
+  "/images/gallery/3.jpg",
+  "/images/gallery/4.jpg",
+  "/images/gallery/8.jpg",
+  "/images/gallery/9.jpg",
+  "/images/gallery/10.jpg",
+  "/images/gallery/11.jpg",
+  "/images/gallery/14.jpg",
+  "/images/gallery/15.jpg",
+  "/images/gallery/16.jpg",
+  "/images/gallery/5.jpg",
+  "/images/gallery/6.jpg",
+  "/images/gallery/7.jpg",
+  "/images/gallery/12.jpg",
+  "/images/gallery/13.jpg",
+];
+
+export const servicesData = [
+  {
+    url: "/services/early-detection-and-rehabilitation",
+    image: "/images/services/1.jpg",
+    title: "CSF Global Celebrated Int. Day of Person with Disabilities",
+    description:
+      "Community based diagnosis, treatment and assistive device dissemination program for children and adolescents.",
+  },
+  {
+    url: "/services/early-detection-and-rehabilitation",
+    image: "/images/services/2.jpg",
+    title: "Wahida Matin Child Vision Centre",
+    description:
+      "Specialized eye hospital dedicated to meeting the medical needs of blind and visually impaired children and adolescents.",
+  },
+  {
+    url: "/services/early-detection-and-rehabilitation",
+    image: "/images/services/3.jpg",
+    title: "Rehabilitation and Therapy",
+    description:
+      "The Shishu Shorgo Centre provides a six-month intensive therapy program for children with cerebral palsy.",
+  },
+  {
+    url: "/services/early-detection-and-rehabilitation",
+    image: "/images/services/4.jpg",
+    title: "Family Self-help Groups",
+    description:
+      "Community based income generating support groups for parents and their children with disability.",
+  },
+  {
+    url: "/services/early-detection-and-rehabilitation",
+    image: "/images/services/5.jpg",
+    title: "Inclusive Education",
+    description:
+      "Teacher training program to support inclusion of children and adolescents with disability in mainstream schools.",
+  },
+];
+
+export const newsData = [
+  {
+    url: "/news/1",
+    image: "/images/news/1.png",
+    date: "29th April 2026",
+    title: "CSF Global Celebrated Int. Day of Person with Disabilities",
+  },
+  {
+    url: "/news/2",
+    image: "/images/news/2.jpeg",
+    date: "04th November 2025",
+    title:
+      "Youth Volunteers Lead Cerebral Palsy Awareness and Accessibility Petition at Dhaka University",
+  },
+  {
+    url: "/news/3",
+    image: "/images/news/3.jpg",
+    date: "13th October 2025",
+    title: "Celebrated World Sight Day 2025 at Shahjadpur, Sirajganj",
+  },
+  {
+    url: "/news/4",
+    image: "/images/news/4.png",
+    date: "18th August 2025",
+    title:
+      "GLM CPR Regional Investigators’ Meeting 2025 | South & East Asia | Hosted in Bangladesh",
+  },
+  {
+    url: "/news/5",
+    image: "/images/news/5.jpg",
+    date: "16th June 2014",
+    title: "How to combat visual impairment",
+  },
+  {
+    url: "/news/6",
+    image: "/images/news/6.png",
+    date: "10th February 2010",
+    title: "CSF in Bangladeshi Private TV Channel",
+  },
+  {
+    url: "/news/7",
+    image: "/images/news/7.jpg",
+    date: "29th March 2009",
+    title: "Dr. M A Muhit has been awarded (Bangla)",
+  },
+];

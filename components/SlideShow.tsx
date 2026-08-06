@@ -52,20 +52,21 @@ export default function SlideShow() {
         />
       ))}
       <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex flex-col gap-8 w-full h-full max-w-7xl items-start justify-center z-10">
-        <div className="flex flex-col items-start justify-center gap-8 p-8">
-          <div className="relative w-full">
-            <h1 className="relative text-9xl font-roboto font-bold text-white z-10">
+        <div className="flex flex-col items-start justify-center gap-16 p-8">
+          <div className="flex flex-col gap-2">
+            <h3 className="text-6xl font-roboto font-bold text-primary">
               CSF Global
-            </h1>
-            <h1 className="absolute top-1 left-1 text-9xl font-roboto font-bold text-black z-0">
-              CSF Global
-            </h1>
+            </h3>
+            <div className="flex flex-col gap-0">
+              <h1 className="text-8xl font-afacad font-medium text-white">
+                Enabling Children
+              </h1>
+              <h1 className="text-8xl font-afacad font-medium text-white">
+                Empowering People
+              </h1>
+            </div>
           </div>
-          <h2 className="text-5xl font-lato font-normal text-white ml-3">
-            <span className="text-primary">Enabling Children,</span> Empowering
-            People
-          </h2>
-          <div className="flex gap-2 ml-4">
+          <div className="flex gap-2 ml-3">
             <Link
               href="/services"
               className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"

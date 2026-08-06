@@ -2,12 +2,13 @@
 import Navbar from "@/components/Navbar";
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { slideImages } from "@/constants/data";
+import { gallery, newsData, servicesData, slideImages } from "@/constants/data";
 import SlideShow from "@/components/SlideShow";
 import CoresCard from "@/components/home/CoresCard";
 import SectionWrapper from "@/components/SectionWrapper";
 import Link from "next/link";
 import ServicesCard from "@/components/ServicesCard";
+import NewsCard from "@/components/NewsCard";
 
 export default function Home() {
   const [windowHeight, setWindowHeight] = useState(0);
@@ -32,74 +33,69 @@ export default function Home() {
       <Navbar />
       <main className="flex w-full flex-col items-center justify-start bg-white pb-20">
         <SlideShow />
-        <SectionWrapper
-          title="Together for Children. Together for Change."
-          backgroundColor="white"
-        >
-          <div className="flex flex-col w-full gap-4 flex-1 relative">
-            <Image
-              src="/images/home/bubble1.png"
-              alt=""
-              width={500}
-              height={500}
-              className="absolute -right-130 -top-30 object-contain opacity-30"
-            />
-            <Image
-              src="/images/home/bubble2.png"
-              alt=""
-              width={500}
-              height={500}
-              className="absolute -left-130 -bottom-10 object-contain opacity-30"
-            />
-            <div className="flex gap-4 w-full">
-              <div className="flex-1 h-90 relative">
-                <Image
-                  src="/images/home/1.jpg"
-                  alt="Mission"
-                  fill
-                  className="object-cover"
+        <div className="flex w-full relative items-center justify-center">
+          <div className="flex flex-col items-start justify-start gap-8 py-16 max-w-7xl w-full text-black">
+            <h1 className="text-5xl font-afacad font-bold text-primary z-10">
+              Together for Children, Together for Change
+            </h1>
+            <div className="flex flex-col w-full gap-4 flex-1 z-10">
+              <div className="flex gap-4 w-full">
+                <div className="flex-1 h-90 relative">
+                  <Image
+                    src="/images/home/1.jpg"
+                    alt="Mission"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <CoresCard
+                  type="Sevice"
+                  title="Early Detection & Rehabilitation"
+                  description="We pioneer the Key Informant Method (KIM) to identify childhood disabilities early, providing grassroots clinical care, therapy, and assistive devices to prevent avoidable impairments."
                 />
-              </div>
-              <CoresCard
-                type="Sevice"
-                title="Early Detection & Rehabilitation"
-                description="We pioneer the Key Informant Method (KIM) to identify childhood disabilities early, providing grassroots clinical care, therapy, and assistive devices to prevent avoidable impairments."
-              />
-              <CoresCard
-                type="Advocacy"
-                title="Inclusive Education & Advocacy"
-                description="Guided by the UNCRPD, we dismantle social barriers and
+                <CoresCard
+                  type="Advocacy"
+                  title="Inclusive Education & Advocacy"
+                  description="Guided by the UNCRPD, we dismantle social barriers and
                       champion inclusive education, focusing heavily on
                       marginalized girls and children in remote rural areas."
-              />
-            </div>
-            <div className="flex gap-4 w-full">
-              <CoresCard
-                type="Reseach"
-                title="Pioneering Research & Evidence"
-                description="As a leading research institution, we translate field data
+                />
+              </div>
+              <div className="flex gap-4 w-full">
+                <CoresCard
+                  type="Reseach"
+                  title="Pioneering Research & Evidence"
+                  description="As a leading research institution, we translate field data
                       into critical evidence to shape national policies and
                       author internationally endorsed program manuals."
-              />
-              <CoresCard
-                type="Training and Learning"
-                title="Family & Community Empowerment"
-                description="We build resilient support networks by providing
+                />
+                <CoresCard
+                  type="Training and Learning"
+                  title="Family & Community Empowerment"
+                  description="We build resilient support networks by providing
                       caregivers with livelihood support, establishing family
                       self-help groups, and ensuring deep community
                       participation."
-              />
-              <div className="flex-1 h-90 relative">
-                <Image
-                  src="/images/home/2.jpg"
-                  alt="Mission"
-                  fill
-                  className="object-cover"
                 />
+                <div className="flex-1 h-90 relative">
+                  <Image
+                    src="/images/home/2.jpg"
+                    alt="Mission"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
               </div>
             </div>
+            <Image
+              src="/images/home/background.png"
+              alt="Mission"
+              width={windowWidth}
+              height={windowHeight * 0.5}
+              className="w-full h-auto object-cover absolute inset-0 z-0"
+            />
           </div>
-        </SectionWrapper>
+        </div>
         <Image
           src="/svg/wave-red.svg"
           alt="slide-show-svg"
@@ -107,6 +103,7 @@ export default function Home() {
           height={0}
           className="w-full h-auto object-contain"
         />
+
         <SectionWrapper title="A Vision of Inclusion" backgroundColor="primary">
           <p className="text-lg font-lato font-light text-justify leading-10 text-white">
             Established in 2000, CSF Global is deeply dedicated to building a
@@ -132,52 +129,52 @@ export default function Home() {
         />
         <SectionWrapper title="Our Services" backgroundColor="grey">
           <div className="grid grid-cols-3 gap-2 w-full">
-            <ServicesCard
-              url="/services/early-detection-and-rehabilitation"
-              image="/images/services/1.jpg"
-              title="CSF Global Celebrated Int. Day of Person with Disabilities"
-              description="Community based diagnosis, treatment and assistive device dissemination program for children and adolescents."
-            />
-            <ServicesCard
-              url="/services/early-detection-and-rehabilitation"
-              image="/images/services/2.jpg"
-              title="Wahida Matin Child Vision Centre"
-              description="Specialized eye hospital dedicated to meeting the medical needs of blind and visually impaired children and adolescents."
-            />
-            <ServicesCard
-              url="/services/early-detection-and-rehabilitation"
-              image="/images/services/3.jpg"
-              title="Rehabilitation and Therapy"
-              description="The Shishu Shorgo Centre provides a six-month intensive therapy program for children with cerebral palsy."
-            />
-            <ServicesCard
-              url="/services/early-detection-and-rehabilitation"
-              image="/images/services/4.jpg"
-              title="Family Self-help Groups"
-              description="Community based income generating support groups for parents and their children with disability."
-            />
-            <ServicesCard
-              url="/services/early-detection-and-rehabilitation"
-              image="/images/services/5.jpg"
-              title="Inclusive Education"
-              description="Teacher training program to support inclusion of children and adolescents with disability in mainstream schools."
-            />
+            {servicesData.map((service, index) => (
+              <ServicesCard
+                key={index}
+                url={service.url}
+                image={service.image}
+                title={service.title}
+                description={service.description}
+              />
+            ))}
           </div>
         </SectionWrapper>
-        <div className="overflow-hidden w-full mt-20">
-          <div className="flex gap-2 w-max animate-marquee hover:[animation-play-state:paused]">
+        <div className="overflow-hidden w-full">
+          <div className="flex gap-2 w-max animate-marquee">
             {[...gallery, ...gallery].map((src, index) => (
               <Image
                 key={index}
                 src={src}
                 alt={`gallery ${index + 1}`}
-                width={300}
-                height={200}
-                className="flex-shrink-0 object-cover"
+                width={400}
+                height={100}
+                className="flex-shrink-0 h-50 object-cover"
               />
             ))}
           </div>
         </div>
+        <SectionWrapper title="News & Stories" backgroundColor="grey">
+          <div className="grid grid-cols-3 gap-2 w-full">
+            {newsData.slice(0, 3).map((news, index) => (
+              <NewsCard
+                key={index}
+                url={news.url}
+                image={news.image}
+                date={news.date}
+                title={news.title}
+              />
+            ))}
+          </div>
+          <div className="flex w-full items-center justify-end">
+            <Link
+              href="/news"
+              className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
+            >
+              View All News
+            </Link>
+          </div>
+        </SectionWrapper>
       </main>
       <footer className="flex w-full bg-secondary items-center justify-center">
         <div className="flex flex-col items-start justify-start gap-12 py-16 max-w-7xl w-full text-white">
@@ -191,12 +188,3 @@ export default function Home() {
     </div>
   );
 }
-
-const gallery = [
-  "/images/gallery/1.jpg",
-  "/images/gallery/2.jpg",
-  "/images/gallery/3.jpg",
-  "/images/gallery/4.jpg",
-  "/images/gallery/5.jpg",
-  "/images/gallery/6.jpg",
-];
