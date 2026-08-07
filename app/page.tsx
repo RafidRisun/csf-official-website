@@ -6,6 +6,7 @@ import {
   donateItems,
   gallery,
   newsData,
+  partners,
   servicesData,
   slideImages,
 } from "@/constants/data";
@@ -16,6 +17,7 @@ import Link from "next/link";
 import ServicesCard from "@/components/ServicesCard";
 import NewsCard from "@/components/NewsCard";
 import DonateListItem from "@/components/DonateListItem";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   const [windowHeight, setWindowHeight] = useState(0);
@@ -243,18 +245,23 @@ export default function Home() {
           className="w-full h-auto object-contain"
         />
         <SectionWrapper title="Our Partners" backgroundColor="white">
-          <div></div>
+          <div className="overflow-hidden w-full mt-10">
+            <div className="flex gap-2 w-max animate-marquee">
+              {[...partners, ...partners].map((src, index) => (
+                <Image
+                  key={index}
+                  src={src}
+                  alt={`gallery ${index + 1}`}
+                  width={300}
+                  height={100}
+                  className="flex-shrink-0 h-20 object-contain"
+                />
+              ))}
+            </div>
+          </div>
         </SectionWrapper>
       </main>
-      <footer className="flex w-full bg-secondary items-center justify-center">
-        <div className="flex flex-col items-start justify-start gap-12 py-16 max-w-7xl w-full text-white">
-          <h1 className="text-5xl font-afacad font-bold">Contact Us</h1>
-          <p className="text-lg font-lato font-light text-justify">
-            CSF Global, 123 Main Street, City, Country | Phone: +123 456 7890 |
-            Email: info@csfglobal.org
-          </p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

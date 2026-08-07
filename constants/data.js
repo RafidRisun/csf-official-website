@@ -144,3 +144,19 @@ export const donateItems = [
       "Gift a white cane or a pair of corrective eyeglasses to instantly improve a child's daily navigation, safety, and confidence.",
   },
 ];
+
+export const partners = [
+  "/images/partners/AIDD.gif",
+  "/images/partners/cbm.png",
+  "/images/partners/CPAlliance.png",
+  "/images/partners/CQU.png",
+  "/images/partners/eyehealth.png",
+  "/images/partners/FINAL-GLM-CPR-LOGO.avif",
+  "/images/partners/fred.png",
+  "/images/partners/International.png",
+  "/images/partners/Light.png",
+  "/images/partners/londonschool.png",
+  "/images/partners/muslimaid.png",
+  "/images/partners/USAID.png",
+  "/images/partners/Vision2020.png",
+];
