@@ -5,23 +5,13 @@ import Link from "next/link";
 import React, { useEffect, useState } from "react";
 
 export default function SlideShow() {
-  const [windowHeight, setWindowHeight] = useState(
-    typeof window !== "undefined" ? window.innerHeight : 800,
-  );
   const [windowWidth, setWindowWidth] = useState(0);
   const [currentSlide, setCurrentSlide] = useState(0);
 
   useEffect(() => {
-    const updateHeight = () => {
-      setWindowHeight(window.innerHeight);
-    };
-
     const updateWidth = () => {
       setWindowWidth(window.innerWidth);
     };
-
-    updateHeight();
-    window.addEventListener("resize", updateHeight);
 
     updateWidth();
     window.addEventListener("resize", updateWidth);
@@ -32,7 +22,6 @@ export default function SlideShow() {
 
     return () => {
       window.clearInterval(interval);
-      window.removeEventListener("resize", updateHeight);
       window.removeEventListener("resize", updateWidth);
     };
   }, []);

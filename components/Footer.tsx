@@ -4,7 +4,7 @@ import React from "react";
 
 export default function Footer() {
   return (
-    <footer className="flex flex-col w-full bg-secondary items-center justify-center">
+    <footer className="flex flex-col w-full bg-black items-center justify-center">
       <div className="flex flex-col items-center justify-center w-full gap-12 py-28 relative">
         <Image
           src="/images/gallery/9.jpg"

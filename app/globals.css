@@ -14,6 +14,7 @@
   --font-mono: var(--font-geist-mono);
   --color-primary: #ec1b23;
   --color-secondary: #211e20;
+  --color-accent: #fbfbfb;
   --animate-marquee: marquee 60s linear infinite;
 }
 
