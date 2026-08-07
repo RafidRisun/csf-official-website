@@ -39,7 +39,6 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center justify-center text-black">
-      <Navbar />
       <main className="flex w-full flex-col items-center justify-start bg-white pb-20">
         <SlideShow />
         <div className="flex w-full relative items-center justify-center">
@@ -261,7 +260,6 @@ export default function Home() {
           </div>
         </SectionWrapper>
       </main>
-      <Footer />
     </div>
   );
 }

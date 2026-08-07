@@ -16,7 +16,7 @@ export default function Footer() {
           <h1 className="text-5xl font-afacad font-bold text-primary z-10">
             Newsletter
           </h1>
-          <div className="flex flex-col items-center justify-center gap-6 z-10 py-14 bg-white w-full max-w-7xl rounded-md">
+          <div className="flex flex-col items-center justify-center gap-6 z-10 py-14 bg-white w-full max-w-7xl rounded-md text-black">
             <h3 className="text-2xl font-lato font-semibold text-center">
               Subscribe to our Newletter
             </h3>
@@ -28,7 +28,7 @@ export default function Footer() {
               <input
                 type="email"
                 placeholder="Enter your email"
-                className="px-4 py-2 outline-1 outline-gray-300 bg-[#F9F9F9] w-120"
+                className="px-4 py-2 outline-1 outline-gray-300 bg-[#F9F9F9] w-120 text-gray-700"
               />
               <button className="px-4 py-2 bg-primary text-white">
                 Subscribe

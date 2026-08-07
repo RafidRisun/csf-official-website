@@ -15,13 +15,15 @@ export default function Navbar() {
   return (
     <nav className="flex w-full bg-white justify-center sticky top-0 z-50 shadow-md">
       <div className="flex w-full max-w-7xl justify-between">
-        <Image
-          src="/logo.png"
-          alt="CSF Logo"
-          width={200}
-          height={200}
-          className="h-23 w-auto object-contain"
-        />
+        <Link href="/">
+          <Image
+            src="/logo.png"
+            alt="CSF Logo"
+            width={200}
+            height={200}
+            className="h-23 w-auto object-contain"
+          />
+        </Link>
         <div className="flex items-center justify-center text-black font-lato font-light">
           {navLinks.map(({ href, label }) => (
             <Link
