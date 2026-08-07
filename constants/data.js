@@ -5,6 +5,7 @@ export const slideImages = [
   "/Images/SlideShow/5.jpg",
   "/Images/SlideShow/6.jpg",
   "/Images/SlideShow/7.jpg",
+  "/Images/SlideShow/8.JPG",
 ];
 
 export const gallery = [
@@ -108,5 +109,38 @@ export const newsData = [
     image: "/images/news/7.jpg",
     date: "29th March 2009",
     title: "Dr. M A Muhit has been awarded (Bangla)",
+  },
+];
+
+export const donateItems = [
+  {
+    url: "/svg/icons/Eyeglasses.svg",
+    title: "Restore the Gift of Sight — $75",
+    description:
+      "Fund a life-changing cataract surgery that rescues a child from avoidable blindness and opens up a world of visual possibilities.",
+  },
+  {
+    url: "/svg/icons/Wheelchair.svg",
+    title: "Give the Gift of Mobility — $165",
+    description:
+      "Provide a custom, special-needs wheelchair to help a child move safely, escape isolation, and engage with the world around them.",
+  },
+  {
+    url: "/svg/icons/Ear.svg",
+    title: "Empower a Child to Hear — $100",
+    description:
+      "Donate a high-quality hearing aid, bridging the gap to communication, language, and deeper connection with family and teachers.",
+  },
+  {
+    url: "/svg/icons/Book.svg",
+    title: "Open the Door to Literacy — $35",
+    description:
+      "Provide a specialized Braille book, giving a visually impaired student the vital tools they need to read, learn, and excel in the classroom.",
+  },
+  {
+    url: "/svg/icons/PersonSimpleWalk.svg",
+    title: "Provide Essential Tools for Independence — $5",
+    description:
+      "Gift a white cane or a pair of corrective eyeglasses to instantly improve a child's daily navigation, safety, and confidence.",
   },
 ];
