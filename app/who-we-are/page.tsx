@@ -59,7 +59,7 @@ export default function WhoWeAre() {
             </h3>
           </div>
         </div>
-        <p className="text-base font-lato text-justify mt-8">
+        <p className="text-lg font-lato text-justify mt-8">
           Established in 2000 (formerly known as the Child Sight Foundation),
           CSF Global is an independent notforprofit organization dedicated to
           fostering an inclusive, rights-based society for children with

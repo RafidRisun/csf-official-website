@@ -13,7 +13,7 @@ export default function Navbar() {
     { href: "/resources", label: "Resources" },
   ];
   return (
-    <nav className="flex w-full bg-white justify-center sticky top-0 z-50 shadow-md">
+    <nav className="flex flex-col w-full bg-white items-center sticky top-0 z-50 shadow-md">
       <div className="flex w-full max-w-7xl justify-between">
         <Link href="/">
           <Image
@@ -38,6 +38,28 @@ export default function Navbar() {
           ))}
         </div>
       </div>
+      {pathname === "/who-we-are" && (
+        <div className="flex w-full h-18 max-w-7xl justify-end text-black font-lato font-light">
+          <Link
+            href="/donate"
+            className={`flex items-center justify-center h-full px-6 hover:bg-primary hover:text-white transition-colors duration-300 font-lato font-light`}
+          >
+            Our History
+          </Link>
+          <Link
+            href="/donate"
+            className={`flex items-center justify-center h-full px-6 hover:bg-primary hover:text-white transition-colors duration-300 font-lato font-light`}
+          >
+            Where We Work
+          </Link>
+          <Link
+            href="/donate"
+            className={`flex items-center justify-center h-full px-6 hover:bg-primary hover:text-white transition-colors duration-300 font-lato font-light`}
+          >
+            Our Network
+          </Link>
+        </div>
+      )}
     </nav>
   );
 }
