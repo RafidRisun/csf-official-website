@@ -193,7 +193,7 @@ export default function Home() {
           <h3 className="font-lato font-bold text-2xl text-white">
             Help Us Transform The Children’s Lives!
           </h3>
-          <p className="text-lg font-lato font-light text-justify leading-10 text-white">
+          <p className="text-lg font-lato font-normal text-justify leading-10 text-white">
             Every child deserves the chance to see, hear, learn, and move
             freely. Your donation directly funds life-changing medical
             interventions and essential assistive devices—from sight-restoring

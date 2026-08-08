@@ -206,7 +206,7 @@ export const researchData = [
     title: "Rapid Assessment of Avoidable Blindness (RAAB)",
     description:
       "Rapid Assessment of Avoidable Blindness (RAAB) is a simple and rapid survey methodology that can provide data on the prevalence and causes of avoidable blindness.",
-    image: "/images/research/2.jpg",
+    image: "/images/research/3.jpg",
   },
 ];
 
@@ -228,5 +228,26 @@ export const assistiveDevicesData = [
     title: "Specialized Pediatric Wheelchair",
     description:
       "A wheelchair equipped with specialized postural support, safety straps, and a built-in activity tray. It provides crucial mobility and independence, enabling children with disabilities to comfortably navigate and participate in daily activities.",
+  },
+];
+
+export const openingData = [
+  {
+    url: "https://www.cbm.org/",
+    title: "Community Field Officer (Key Informant Network)",
+    location: "Sirajganj / Remote Project Sites",
+    type: "Field-based / Flexible",
+  },
+  {
+    url: "https://www.cbm.org/",
+    title: "Pediatric Disability Data & Research Assistant",
+    location: "Hybrid (Dhaka Office / Remote)",
+    type: "Part-time / Project-based",
+  },
+  {
+    url: "https://www.cbm.org/",
+    title: "Inclusive Education & Therapy Support Aide",
+    location: "Shishu Shorgo Centre (Shahjadpur, Sirajganj)",
+    type: "On-site / Full or Part-time",
   },
 ];

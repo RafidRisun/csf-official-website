@@ -30,7 +30,7 @@ export default function ServicesCard({
           <h2 className="text-2xl font-afacad font-bold text-black group-hover:text-white transition-colors duration-300">
             {title}
           </h2>
-          <p className="text-sm font-lato font-light text-justify text-black group-hover:text-white transition-colors duration-300">
+          <p className="text-sm font-lato font-normal text-justify text-black group-hover:text-white transition-colors duration-300">
             {truncate(description, 117)}
           </p>
         </div>

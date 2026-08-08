@@ -14,7 +14,7 @@ export default function CoresCard({
         <h3 className="text-3xl font-lato font-extrabold text-secondary">
           {title}
         </h3>
-        <p className="text-base text-justify font-lato font-light text-secondary">
+        <p className="text-base text-justify font-lato font-normal text-secondary">
           {description}
         </p>
       </div>
