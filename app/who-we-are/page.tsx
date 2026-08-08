@@ -1,7 +1,10 @@
 "use client";
 import InteractiveMap from "@/components/InteractiveMap";
+import NetworkCard from "@/components/NetworkCard";
+import NewsCard from "@/components/NewsCard";
 import PageHeader from "@/components/PageHeader";
 import SectionWrapper from "@/components/SectionWrapper";
+import { networksData, newsData, partners } from "@/constants/data";
 import Image from "next/image";
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
@@ -168,7 +171,114 @@ export default function WhoWeAre() {
           <div className="w-1/2">
             <InteractiveMap />
           </div>
-          <div className="w-1/2" />
+          <div className="w-1/2 flex flex-col justify-between gap-4">
+            <div className="flex flex-col gap-8">
+              <p className="font-lato text-justify text-lg">
+                CSF Global operates an internationally recognized,
+                evidence-based network dedicated to eliminating preventable
+                childhood disabilities and fostering rights-based inclusion.
+                Bridging the gap between cutting-edge scientific research and
+                grassroots community mobilization, the organization develops
+                globally endorsed manuals, pioneers cost-effective early
+                detection methods like the Key Informant Method (KIM), and
+                delivers integrated health, rehabilitation, and livelihood
+                services designed to empower marginalized children and their
+                families.
+              </p>
+              <div className="flex flex-col gap-4">
+                <span className="font-lato font-bold text-xl">
+                  CSF Global is currently operating in:
+                </span>
+                <ul className="list-disc list-inside font-lato text-xl">
+                  <li>Bangladesh</li>
+                  <li>Nepal</li>
+                  <li>Indonesia</li>
+                  <li>Australia</li>
+                </ul>
+              </div>
+            </div>
+            <div className="flex w-full items-center justify-end">
+              <Link
+                href="/donate"
+                className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
+              >
+                Learn More →
+              </Link>
+            </div>
+          </div>
+        </div>
+      </SectionWrapper>
+      <SectionWrapper title="Our History" backgroundColor="white">
+        <p className="font-lato text-justify text-lg">
+          Born out of pioneering research into childhood blindness in 2000, CSF
+          Global began by mapping visual health across all 64 districts of
+          Bangladesh. Over the last two decades, we have evolved from a
+          specialized pediatric eye care initiative into an international leader
+          in disability-inclusive development. By innovating the Key Informant
+          Method, establishing the nation's first Cerebral Palsy Register, and
+          opening dedicated therapy centers, we continue to transform rural
+          healthcare and build a barrier-free world.
+        </p>
+        <div className="flex w-full items-center justify-center py-8">
+          <Image
+            src="/svg/history.svg"
+            alt="History"
+            width={800}
+            height={400}
+            className="h-240 object-contain"
+          />
+        </div>
+      </SectionWrapper>
+      <Image
+        src="/svg/wave-grey.svg"
+        alt="slide-show-svg"
+        width={windowWidth}
+        height={0}
+        className="w-full h-auto object-contain"
+      />
+      <SectionWrapper title="Our Network" backgroundColor="grey">
+        <div className="grid grid-cols-4 gap-2 w-full">
+          {networksData.slice(0, 4).map((news, index) => (
+            <NetworkCard
+              key={index}
+              url={news.url}
+              title={news.title}
+              description={news.description}
+            />
+          ))}
+        </div>
+        <div className="flex w-full items-center justify-end">
+          <Link
+            href="/donate"
+            className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
+          >
+            See All Networks →
+          </Link>
+        </div>
+      </SectionWrapper>
+      <Image
+        src="/svg/wave-grey-flipped.svg"
+        alt="slide-show-svg"
+        width={windowWidth}
+        height={0}
+        className="w-full h-auto object-contain"
+      />
+      <SectionWrapper title="Our Partners" backgroundColor="white">
+        <div className="grid grid-cols-6 gap-2 w-full">
+          {partners.map((partner, index) => (
+            <div
+              key={index}
+              className="flex items-center justify-center p-4 bg-gray-100 rounded-sm"
+            >
+              <Image
+                src={partner}
+                alt="partner"
+                width={100}
+                height={100}
+                className="object-contain"
+              />
+            </div>
+          ))}
         </div>
       </SectionWrapper>
     </div>

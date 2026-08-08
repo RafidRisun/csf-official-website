@@ -12,6 +12,12 @@ export default function Navbar() {
     { href: "/work-with-us", label: "Work With Us" },
     { href: "/resources", label: "Resources" },
   ];
+  const aboutUsLinks = [
+    { href: "/who-we-are/our-people", label: "Our People" },
+    { href: "/who-we-are/our-history", label: "Our History" },
+    { href: "/who-we-are/where-we-work", label: "Where We Work" },
+    { href: "/who-we-are/our-network", label: "Our Network" },
+  ];
   return (
     <nav className="flex flex-col w-full bg-white items-center sticky top-0 z-50 shadow-md">
       <div className="flex w-full max-w-7xl justify-between">
@@ -40,24 +46,15 @@ export default function Navbar() {
       </div>
       {pathname === "/who-we-are" && (
         <div className="flex w-full h-18 max-w-7xl justify-end text-black font-lato font-light">
-          <Link
-            href="/donate"
-            className={`flex items-center justify-center h-full px-6 hover:bg-primary hover:text-white transition-colors duration-300 font-lato font-light`}
-          >
-            Our History
-          </Link>
-          <Link
-            href="/donate"
-            className={`flex items-center justify-center h-full px-6 hover:bg-primary hover:text-white transition-colors duration-300 font-lato font-light`}
-          >
-            Where We Work
-          </Link>
-          <Link
-            href="/donate"
-            className={`flex items-center justify-center h-full px-6 hover:bg-primary hover:text-white transition-colors duration-300 font-lato font-light`}
-          >
-            Our Network
-          </Link>
+          {aboutUsLinks.map(({ href, label }) => (
+            <Link
+              key={href}
+              href={href}
+              className={`flex items-center justify-center h-full px-6 hover:bg-primary hover:text-white transition-colors duration-300 font-lato font-light`}
+            >
+              {label}
+            </Link>
+          ))}
         </div>
       )}
     </nav>

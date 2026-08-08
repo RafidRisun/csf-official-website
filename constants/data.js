@@ -160,3 +160,28 @@ export const partners = [
   "/images/partners/USAID.png",
   "/images/partners/Vision2020.png",
 ];
+
+export const networksData = [
+  {
+    url: "https://www.cbm.org/",
+    title: "Child Disability Network (CDN)",
+    description:
+      "Enforcing a barrier-free environment promoting social equity and full participation.",
+  },
+  {
+    url: "https://www.cbm.org/",
+    title: "Asian Childhood Cataracts Special Interest Group (ACC-SIG)",
+    description:
+      "ACC-SIG is a free network of Asian eye care professionals dedicated to standardizing childhood cataract management to eliminate preventable blindness in the region.",
+  },
+  {
+    url: "https://www.cbm.org/",
+    title: "National Forum of Organizations Working with Disabled (NFOWD)",
+    description:
+      "As an active member of the National Forum of Organizations Working with the Disabled (NFOWD), CSF collaborates with civil society organizations to advocate for disability rights, contribute to national policy, and advance inclusive development across Bangladesh.",
+  },
+  {
+    url: "https://www.cbm.org/",
+    title: "Health Alliance Bangladesh (HAB)",
+  },
+];
