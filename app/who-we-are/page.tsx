@@ -1,4 +1,5 @@
 "use client";
+import InteractiveMap from "@/components/InteractiveMap";
 import PageHeader from "@/components/PageHeader";
 import SectionWrapper from "@/components/SectionWrapper";
 import Image from "next/image";
@@ -132,7 +133,7 @@ export default function WhoWeAre() {
               className="object-cover"
             />
           </div>
-          <div className="w-1/2 py-8 flex flex-col items-center gap-8">
+          <div className="w-1/2 pt-8 flex flex-col items-center gap-8">
             <p className="font-lato text-justify text-lg">
               Behind every statistic, research paper, and successful surgery is
               a dedicated team of public health professionals, researchers,
@@ -164,8 +165,10 @@ export default function WhoWeAre() {
       />
       <SectionWrapper title="Where We Work" backgroundColor="white">
         <div className="flex w-full gap-4">
-          <div className="w-1/2 h-20 bg-black" />
-          <div className="w-1/2 h-20 bg-red-400" />
+          <div className="w-1/2">
+            <InteractiveMap />
+          </div>
+          <div className="w-1/2" />
         </div>
       </SectionWrapper>
     </div>
