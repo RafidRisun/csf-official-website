@@ -1,0 +1,31 @@
+import Image from "next/image";
+import React from "react";
+
+export default function AssistiveDeviceCard({
+  image,
+  title,
+  description,
+}: {
+  image: string;
+  title: string;
+  description: string;
+}) {
+  return (
+    <div className="w-full flex flex-col gap-4">
+      <div className="w-full h-90 relative">
+        <Image
+          src={image}
+          alt="Pediatric Standing Frame"
+          fill
+          className="object-cover"
+        />
+      </div>
+      <div className="flex flex-col gap-2 px-4 py-2 items-start justify-center">
+        <h3 className="text-xl font-lato font-bold text-black">{title}</h3>
+        <p className="font-lato font-light text-justify text-black">
+          {description}
+        </p>
+      </div>
+    </div>
+  );
+}

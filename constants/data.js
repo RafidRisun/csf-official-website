@@ -185,3 +185,48 @@ export const networksData = [
     title: "Health Alliance Bangladesh (HAB)",
   },
 ];
+
+export const researchData = [
+  {
+    url: "https://www.cbm.org/",
+    title: "Childhood Blindness Project Bangladesh (CBPB)",
+    description:
+      "The Bangladesh Childhood Blindness Project was an extensive collaborative field research undertaken by a group of ophthalmologists, eye care workers, social workers, experienced eye care program planners and civil society members.",
+    image: "/images/research/1.jpg",
+  },
+  {
+    url: "https://www.cbm.org/",
+    title: "Childhood Disability Study",
+    description:
+      "The priority of this study was to develop a methodology for developing countries like Bangladesh to identify children with disabilities while also gathering useful epidemiological data on childhood disabilities in Bangladesh using the Key Informant Method (KIM).",
+    image: "/images/research/2.jpg",
+  },
+  {
+    url: "https://www.cbm.org/",
+    title: "Rapid Assessment of Avoidable Blindness (RAAB)",
+    description:
+      "Rapid Assessment of Avoidable Blindness (RAAB) is a simple and rapid survey methodology that can provide data on the prevalence and causes of avoidable blindness.",
+    image: "/images/research/2.jpg",
+  },
+];
+
+export const assistiveDevicesData = [
+  {
+    image: "/images/assistive-devices/crutch.jpg",
+    title: "Pediatric Standing Frame",
+    description:
+      "Provides crucial upright support for children unable to stand independently. It promotes bone and muscle development and features a built-in tray for play and learning.",
+  },
+  {
+    image: "/images/assistive-devices/walker.jpg",
+    title: "Pediatric Mobility Walker",
+    description:
+      "A lightweight aluminum frame that provides stable support for independent walking. It helps correct gait, prevents falls, and builds a child's confidence to explore.",
+  },
+  {
+    image: "/images/assistive-devices/wheelchair.jpg",
+    title: "Specialized Pediatric Wheelchair",
+    description:
+      "A wheelchair equipped with specialized postural support, safety straps, and a built-in activity tray. It provides crucial mobility and independence, enabling children with disabilities to comfortably navigate and participate in daily activities.",
+  },
+];

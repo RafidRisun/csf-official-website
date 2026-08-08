@@ -18,6 +18,12 @@ export default function Navbar() {
     { href: "/who-we-are/where-we-work", label: "Where We Work" },
     { href: "/who-we-are/our-network", label: "Our Network" },
   ];
+  const howWeWorkLinks = [
+    { href: "/how-we-work/our-services", label: "Our Services" },
+    { href: "/how-we-work/news-stories", label: "News & Stories" },
+    { href: "/how-we-work/our-research", label: "Our Research" },
+    { href: "/how-we-work/assistive-devices", label: "Assistive Devices" },
+  ];
   return (
     <nav className="flex flex-col w-full bg-white items-center sticky top-0 z-50 shadow-md">
       <div className="flex w-full max-w-7xl justify-between">
@@ -47,6 +53,19 @@ export default function Navbar() {
       {pathname === "/who-we-are" && (
         <div className="flex w-full h-18 max-w-7xl justify-end text-black font-lato font-light">
           {aboutUsLinks.map(({ href, label }) => (
+            <Link
+              key={href}
+              href={href}
+              className={`flex items-center justify-center h-full px-6 hover:bg-primary hover:text-white transition-colors duration-300 font-lato font-light`}
+            >
+              {label}
+            </Link>
+          ))}
+        </div>
+      )}
+      {pathname === "/how-we-work" && (
+        <div className="flex w-full h-18 max-w-7xl justify-end text-black font-lato font-light">
+          {howWeWorkLinks.map(({ href, label }) => (
             <Link
               key={href}
               href={href}
