@@ -135,7 +135,7 @@ export default function Home() {
           className="w-full h-auto object-contain"
         />
         <SectionWrapper title="Our Services" backgroundColor="grey">
-          <div className="grid grid-cols-3 gap-2 w-full">
+          <div className="grid grid-cols-4 gap-2 w-full">
             {servicesData.map((service, index) => (
               <ServicesCard
                 key={index}
@@ -162,8 +162,8 @@ export default function Home() {
           </div>
         </div>
         <SectionWrapper title="News & Stories" backgroundColor="grey">
-          <div className="grid grid-cols-3 gap-2 w-full">
-            {newsData.slice(0, 3).map((news, index) => (
+          <div className="grid grid-cols-4 gap-2 w-full">
+            {newsData.slice(0, 4).map((news, index) => (
               <NewsCard
                 key={index}
                 url={news.url}

@@ -13,7 +13,7 @@ export default function Navbar() {
     { href: "/resources", label: "Resources" },
   ];
   const aboutUsLinks = [
-    { href: "/who-we-are/our-people", label: "Our People" },
+    { href: "/our-people", label: "Our People" },
     { href: "/who-we-are/our-history", label: "Our History" },
     { href: "/where-we-work", label: "Where We Work" },
     { href: "/who-we-are/our-network", label: "Our Network" },

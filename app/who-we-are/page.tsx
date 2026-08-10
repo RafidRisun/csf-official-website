@@ -150,7 +150,7 @@ export default function WhoWeAre() {
             </p>
             <div className="flex w-full items-center justify-end">
               <Link
-                href="/donate"
+                href="/our-people"
                 className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
               >
                 Meet Our People →

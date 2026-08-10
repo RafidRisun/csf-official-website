@@ -41,7 +41,7 @@ export default function Resources() {
     <div className="flex flex-col items-center w-full bg-white">
       <PageHeader imageUrl="/images/wheelchair.jpg" title="Resources" />
       <SectionWrapper title="Our Research" backgroundColor="grey">
-        <div className="grid grid-cols-3 gap-2 w-full">
+        <div className="grid grid-cols-4 gap-2 w-full">
           {researchData.map((service, index) => (
             <ResearchCard
               key={index}

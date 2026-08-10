@@ -27,7 +27,7 @@ export default function ResearchCard({
       </div>
       <div className="flex flex-col h-48 items-start justify-between gap-2 p-4 bg-white group-hover:bg-black group-hover:h-56 transition-all duration-300">
         <div className="flex flex-col gap-2">
-          <h2 className="text-2xl font-afacad font-bold text-black group-hover:text-white transition-colors duration-300">
+          <h2 className="text-xl font-afacad font-bold text-black group-hover:text-white transition-colors duration-300">
             {title}
           </h2>
           {description && (

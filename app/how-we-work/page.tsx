@@ -59,7 +59,7 @@ export default function HowWeWork() {
         className="w-full h-auto object-contain"
       />
       <SectionWrapper title="Our Services" backgroundColor="grey">
-        <div className="grid grid-cols-3 gap-2 w-full">
+        <div className="grid grid-cols-4 gap-2 w-full">
           {servicesData.map((service, index) => (
             <ServicesCard
               key={index}
@@ -72,8 +72,8 @@ export default function HowWeWork() {
         </div>
       </SectionWrapper>
       <SectionWrapper title="News & Stories" backgroundColor="grey">
-        <div className="grid grid-cols-3 gap-2 w-full">
-          {newsData.slice(0, 3).map((news, index) => (
+        <div className="grid grid-cols-4 gap-2 w-full">
+          {newsData.slice(0, 4).map((news, index) => (
             <NewsCard
               key={index}
               url={news.url}
@@ -200,8 +200,8 @@ export default function HowWeWork() {
           accelerates physical development, and empowers children to transition
           seamlessly into mainstream schools and active community life.
         </p>
-        <div className="grid grid-cols-3 gap-2 w-full">
-          {researchData.slice(0, 3).map((service, index) => (
+        <div className="grid grid-cols-4 gap-2 w-full">
+          {researchData.slice(0, 4).map((service, index) => (
             <ResearchCard
               key={index}
               url={service.url}
@@ -210,6 +210,14 @@ export default function HowWeWork() {
               description={service.description}
             />
           ))}
+        </div>
+        <div className="flex w-full items-center justify-end">
+          <Link
+            href="/resources"
+            className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
+          >
+            View All Research
+          </Link>
         </div>
       </SectionWrapper>
       <Image
