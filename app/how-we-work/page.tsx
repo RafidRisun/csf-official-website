@@ -62,8 +62,8 @@ export default function HowWeWork() {
         <div className="grid grid-cols-4 gap-2 w-full">
           {servicesData.map((service, index) => (
             <ServicesCard
+              id={service.id}
               key={index}
-              url={service.url}
               image={service.image}
               title={service.title}
               description={service.description}
@@ -85,7 +85,7 @@ export default function HowWeWork() {
         </div>
         <div className="flex w-full items-center justify-end">
           <Link
-            href="/news"
+            href="/how-we-work/news-stories"
             className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
           >
             View All News
