@@ -15,7 +15,7 @@ export default function Navbar() {
   const aboutUsLinks = [
     { href: "/who-we-are/our-people", label: "Our People" },
     { href: "/who-we-are/our-history", label: "Our History" },
-    { href: "/who-we-are/where-we-work", label: "Where We Work" },
+    { href: "/where-we-work", label: "Where We Work" },
     { href: "/who-we-are/our-network", label: "Our Network" },
   ];
   const howWeWorkLinks = [
@@ -25,7 +25,7 @@ export default function Navbar() {
     { href: "/how-we-work/assistive-devices", label: "Assistive Devices" },
   ];
   const workWithUsLinks = [
-    { href: "/work-with-us/donate", label: "Donate" },
+    { href: "/donate", label: "Donate" },
     { href: "/work-with-us/volunteer", label: "Volunteer" },
     { href: "/work-with-us/internship", label: "Internship" },
   ];

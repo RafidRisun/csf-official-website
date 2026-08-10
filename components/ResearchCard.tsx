@@ -10,7 +10,7 @@ export default function ResearchCard({
   url: string;
   image: string;
   title: string;
-  description: string;
+  description?: string;
 }) {
   function truncate(text: string, maxLength: number) {
     if (text.length <= maxLength) return text;
@@ -30,9 +30,11 @@ export default function ResearchCard({
           <h2 className="text-2xl font-afacad font-bold text-black group-hover:text-white transition-colors duration-300">
             {title}
           </h2>
-          <p className="text-sm font-lato font-light text-justify text-black group-hover:text-white transition-colors duration-300">
-            {truncate(description, 117)}
-          </p>
+          {description && (
+            <p className="text-sm font-lato font-light text-justify text-black group-hover:text-white transition-colors duration-300">
+              {truncate(description, 117)}
+            </p>
+          )}
         </div>
         <span className="text-end w-full text-lg font-lato font-medium text-primary">
           Read More →

@@ -208,6 +208,25 @@ export const researchData = [
       "Rapid Assessment of Avoidable Blindness (RAAB) is a simple and rapid survey methodology that can provide data on the prevalence and causes of avoidable blindness.",
     image: "/images/research/3.jpg",
   },
+  {
+    url: "https://www.cbm.org/",
+    title: "Rapid Assessment of Refractive Error (RARE)",
+    description:
+      "Rapid Assessment of Refractive Error (RARE) is a simple and rapid survey methodology that can provide data on the prevalence and causes of refractive error.",
+    image: "/images/research/4.jpg",
+  },
+  {
+    url: "https://www.cbm.org/",
+    title: "CP Visual Morbidity Study",
+    image: "/images/research/5.jpg",
+  },
+  {
+    url: "https://www.cbm.org/",
+    title: "Bangladesh Cerebral Palsy Register (BCPR)",
+    description:
+      "BCPR is a collaborative project between CSF Global, Cerebral Palsy Alliance Research Foundation and the University of Sydney, Australia.  BCPR aims to develop a platform for a national Cerebral Palsy Register in Bangladesh to facilitate studies on prevalence, severity, aetiology, associated impairments and risk factors for CP in Bangladesh.",
+    image: "/images/research/6.jpg",
+  },
 ];
 
 export const assistiveDevicesData = [
