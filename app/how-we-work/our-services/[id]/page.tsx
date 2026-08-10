@@ -18,10 +18,10 @@ export default function ServiceDetails() {
     <div className="flex flex-col items-center w-full bg-white">
       <div className="flex w-full items-center justify-start pt-4 max-w-7xl">
         <button
-          onClick={() => router.replace("/our-services")}
+          onClick={() => router.back()}
           className="px-4 py-2 bg-primary text-white font-lato font-bold cursor-pointer hover:bg-secondary transition-colors duration-300"
         >
-          Back to Services
+          Return
         </button>
       </div>
       <SectionWrapper

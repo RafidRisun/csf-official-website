@@ -76,7 +76,7 @@ export default function HowWeWork() {
           {newsData.slice(0, 4).map((news, index) => (
             <NewsCard
               key={index}
-              url={news.url}
+              id={news.id}
               image={news.image}
               date={news.date}
               title={news.title}

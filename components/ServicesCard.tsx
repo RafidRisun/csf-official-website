@@ -19,7 +19,7 @@ export default function ServicesCard({
 
   return (
     <Link
-      href={`/our-services/${id}`}
+      href={`/how-we-work/our-services/${id}`}
       className="group flex flex-col shadow-md rounded-sm overflow-hidden cursor-pointer h-120"
     >
       <div className="relative flex-1 min-h-0 transition-all duration-300">

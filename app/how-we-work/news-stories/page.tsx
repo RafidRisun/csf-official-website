@@ -15,7 +15,7 @@ export default function NewsAndStories() {
           {newsData.map((news, index) => (
             <NewsCard
               key={index}
-              url={news.url}
+              id={news.id}
               image={news.image}
               date={news.date}
               title={news.title}

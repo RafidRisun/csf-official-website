@@ -2,14 +2,14 @@
 import SectionWrapper from "@/components/SectionWrapper";
 import BlockRenderer from "@/components/BlockRenderer";
 import React from "react";
-import { servicesDetailsData } from "@/constants/services";
+import { newsDetailsData } from "@/constants/news";
 import { useParams, useRouter } from "next/navigation";
 
 export default function NewsDetails() {
   // Select the active service (e.g., the first service or pass props for selected service)
-  const currentServiceId = useParams().id; // Assuming the service ID is passed as a route parameter
-  const currentService = servicesDetailsData.find(
-    (service) => service.id === currentServiceId,
+  const currentNewsId = useParams().id; // Assuming the service ID is passed as a route parameter
+  const currentNews = newsDetailsData.find(
+    (service) => service.id === currentNewsId,
   );
 
   const router = useRouter();
@@ -18,20 +18,20 @@ export default function NewsDetails() {
     <div className="flex flex-col items-center w-full bg-white">
       <div className="flex w-full items-center justify-start pt-4 max-w-7xl">
         <button
-          onClick={() => router.replace("/our-services")}
+          onClick={() => router.back()}
           className="px-4 py-2 bg-primary text-white font-lato font-bold cursor-pointer hover:bg-secondary transition-colors duration-300"
         >
-          Back to Services
+          Return
         </button>
       </div>
       <SectionWrapper
-        title={currentService?.title || "Service Details"}
+        title={currentNews?.title || "News Details"}
         backgroundColor="white"
       >
-        {currentService?.body ? (
-          <BlockRenderer blocks={currentService.body as any} />
+        {currentNews?.body ? (
+          <BlockRenderer blocks={currentNews.body as any} />
         ) : (
-          <p className="text-gray-500">No service details available.</p>
+          <p className="text-gray-500">No news details available.</p>
         )}
       </SectionWrapper>
     </div>

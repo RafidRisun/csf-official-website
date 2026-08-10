@@ -14,7 +14,7 @@ export default function PeopleCard({
 }) {
   return (
     <Link
-      href={`/our-people/${id}`}
+      href={`/who-we-are/our-people/${id}`}
       className="group flex flex-col shadow-md rounded-sm overflow-hidden cursor-pointer h-120"
     >
       <div className="relative flex-1 min-h-0 transition-all duration-300">

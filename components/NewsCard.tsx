@@ -2,19 +2,19 @@ import Image from "next/image";
 import Link from "next/link";
 
 export default function NewsCard({
-  url,
+  id,
   image,
   date,
   title,
 }: {
-  url: string;
+  id: number;
   image: string;
   date: string;
   title: string;
 }) {
   return (
     <Link
-      href={url}
+      href={`/how-we-work/news-stories/${id}`}
       className="group flex flex-col shadow-md rounded-sm overflow-hidden cursor-pointer h-120"
     >
       <div className="relative flex-1 min-h-0 transition-all duration-300">

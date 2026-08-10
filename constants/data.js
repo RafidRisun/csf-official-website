@@ -74,45 +74,45 @@ export const servicesData = [
 
 export const newsData = [
   {
-    url: "/news/1",
+    id: 1,
     image: "/images/news/1.png",
     date: "29th April 2026",
     title: "CSF Global Celebrated Int. Day of Person with Disabilities",
   },
   {
-    url: "/news/2",
+    id: 2,
     image: "/images/news/2.jpeg",
     date: "04th November 2025",
     title:
       "Youth Volunteers Lead Cerebral Palsy Awareness and Accessibility Petition at Dhaka University",
   },
   {
-    url: "/news/3",
+    id: 3,
     image: "/images/news/3.jpg",
     date: "13th October 2025",
     title: "Celebrated World Sight Day 2025 at Shahjadpur, Sirajganj",
   },
   {
-    url: "/news/4",
+    id: 4,
     image: "/images/news/4.png",
     date: "18th August 2025",
     title:
       "GLM CPR Regional Investigators’ Meeting 2025 | South & East Asia | Hosted in Bangladesh",
   },
   {
-    url: "/news/5",
+    id: 5,
     image: "/images/news/5.jpg",
     date: "16th June 2014",
     title: "How to combat visual impairment",
   },
   {
-    url: "/news/6",
+    id: 6,
     image: "/images/news/6.png",
     date: "10th February 2010",
     title: "CSF in Bangladeshi Private TV Channel",
   },
   {
-    url: "/news/7",
+    id: 7,
     image: "/images/news/7.jpg",
     date: "29th March 2009",
     title: "Dr. M A Muhit has been awarded (Bangla)",
