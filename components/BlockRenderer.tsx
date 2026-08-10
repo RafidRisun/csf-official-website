@@ -1,0 +1,192 @@
+import React from "react";
+
+// ==========================================
+// 1. Block Type Definitions
+// ==========================================
+
+export type HeadingBlock = {
+  type: "heading";
+  level: 1 | 2 | 3 | 4 | 5 | 6;
+  content: string;
+};
+
+export type ParagraphBlock = {
+  type: "paragraph";
+  content: string;
+};
+
+export type CalloutBlock = {
+  type: "callout";
+  variant?: "info" | "warning" | "success";
+  title?: string;
+  content: string;
+};
+
+export type ListBlock = {
+  type: "list";
+  format?: "bullet" | "numbered";
+  items: string[];
+};
+
+export type QuoteBlock = {
+  type: "quote";
+  quoteText: string;
+  author?: string;
+};
+
+export type ImageBlock = {
+  type: "image";
+  src: string;
+  alt: string;
+  caption?: string;
+};
+
+// Discriminated Union representing any valid body block
+export type BodyBlock =
+  | HeadingBlock
+  | ParagraphBlock
+  | CalloutBlock
+  | ListBlock
+  | QuoteBlock
+  | ImageBlock;
+
+interface BlockRendererProps {
+  blocks: BodyBlock[];
+  className?: string;
+}
+
+// ==========================================
+// 2. Component Implementation
+// ==========================================
+
+export default function BlockRenderer({
+  blocks,
+  className = "",
+}: BlockRendererProps) {
+  if (!blocks || blocks.length === 0) {
+    return null;
+  }
+
+  return (
+    <div className={`space-y-6 ${className}`}>
+      {blocks.map((block, index) => {
+        switch (block.type) {
+          case "heading": {
+            // Dynamically assign heading tag (h1, h2, h3, etc.)
+            const HeadingTag =
+              `h${block.level}` as keyof React.JSX.IntrinsicElements;
+
+            // Tailor heading sizes based on the level
+            const headingClasses: Record<number, string> = {
+              1: "text-3xl font-extrabold text-gray-900 mt-10 mb-4",
+              2: "text-2xl font-bold text-gray-900 mt-8 mb-4",
+              3: "text-xl font-semibold text-gray-900 mt-6 mb-3",
+              4: "text-lg font-semibold text-gray-800 mt-4 mb-2",
+              5: "text-base font-semibold text-gray-800 mt-4 mb-2",
+              6: "text-sm font-semibold text-gray-700 mt-2 mb-1",
+            };
+
+            return (
+              <HeadingTag
+                key={index}
+                className={headingClasses[block.level] || headingClasses[2]}
+              >
+                {block.content}
+              </HeadingTag>
+            );
+          }
+
+          case "paragraph":
+            return (
+              <p
+                key={index}
+                className="text-gray-700 leading-relaxed text-base"
+              >
+                {block.content}
+              </p>
+            );
+
+          case "callout": {
+            const variantStyles = {
+              info: "bg-red-50 border-red-600 text-gray-800",
+              warning: "bg-amber-50 border-amber-500 text-amber-900",
+              success: "bg-emerald-50 border-emerald-500 text-emerald-900",
+            };
+
+            const style = variantStyles[block.variant || "info"];
+
+            return (
+              <div
+                key={index}
+                className={`p-4 border-l-4 rounded-r-md my-4 ${style}`}
+              >
+                {block.title && (
+                  <h4 className="font-semibold text-base mb-1">
+                    {block.title}
+                  </h4>
+                )}
+                <p className="text-sm leading-normal">{block.content}</p>
+              </div>
+            );
+          }
+
+          case "list": {
+            const ListTag = block.format === "numbered" ? "ol" : "ul";
+            const listStyle =
+              block.format === "numbered"
+                ? "list-decimal pl-6 space-y-2 text-gray-700"
+                : "list-disc pl-6 space-y-2 text-gray-700";
+
+            return (
+              <ListTag key={index} className={listStyle}>
+                {block.items.map((item, itemIdx) => (
+                  <li key={itemIdx} className="leading-relaxed">
+                    {item}
+                  </li>
+                ))}
+              </ListTag>
+            );
+          }
+
+          case "quote":
+            return (
+              <blockquote
+                key={index}
+                className="italic border-l-4 border-gray-300 pl-4 py-1 my-6 text-gray-600"
+              >
+                <p className="text-lg">"{block.quoteText}"</p>
+                {block.author && (
+                  <footer className="mt-2 text-sm font-semibold text-gray-800 not-italic">
+                    — {block.author}
+                  </footer>
+                )}
+              </blockquote>
+            );
+
+          case "image":
+            return (
+              <figure key={index} className="my-8 flex flex-col items-center">
+                <div className="relative w-full flex justify-center max-h-[450px] overflow-hidden">
+                  <img
+                    src={block.src}
+                    alt={block.alt}
+                    className="w-auto h-full max-h-[450px] object-contain rounded-lg"
+                  />
+                </div>
+                {block.caption && (
+                  <figcaption className="mt-2.5 text-center text-sm text-gray-500 italic">
+                    {block.caption}
+                  </figcaption>
+                )}
+              </figure>
+            );
+          default: {
+            // TypeScript exhaustiveness check (safely ignores unexpected block types)
+            const _exhaustiveCheck: never = block;
+            return null;
+          }
+        }
+      })}
+    </div>
+  );
+}

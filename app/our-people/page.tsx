@@ -37,7 +37,7 @@ export default function OurPeople() {
               .map((person, index) => (
                 <PeopleCard
                   key={index}
-                  url={person.url}
+                  id={person.id}
                   image={person.image}
                   name={person.name}
                   position={person.position}

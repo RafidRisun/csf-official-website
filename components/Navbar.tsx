@@ -14,20 +14,20 @@ export default function Navbar() {
   ];
   const aboutUsLinks = [
     { href: "/our-people", label: "Our People" },
-    { href: "/who-we-are/our-history", label: "Our History" },
+    { href: "/our-history", label: "Our History" },
     { href: "/where-we-work", label: "Where We Work" },
-    { href: "/who-we-are/our-network", label: "Our Network" },
+    { href: "/our-network", label: "Our Network" },
   ];
   const howWeWorkLinks = [
-    { href: "/how-we-work/our-services", label: "Our Services" },
-    { href: "/how-we-work/news-stories", label: "News & Stories" },
-    { href: "/how-we-work/our-research", label: "Our Research" },
-    { href: "/how-we-work/assistive-devices", label: "Assistive Devices" },
+    { href: "/our-services", label: "Our Services" },
+    { href: "/news-stories", label: "News & Stories" },
+    { href: "/our-research", label: "Our Research" },
+    { href: "/assistive-devices", label: "Assistive Devices" },
   ];
   const workWithUsLinks = [
     { href: "/donate", label: "Donate" },
-    { href: "/work-with-us/volunteer", label: "Volunteer" },
-    { href: "/work-with-us/internship", label: "Internship" },
+    { href: "/volunteer", label: "Volunteer" },
+    { href: "/internship", label: "Internship" },
   ];
   return (
     <nav className="flex flex-col w-full bg-white items-center sticky top-0 z-50 shadow-md">

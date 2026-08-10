@@ -199,7 +199,7 @@ export default function WhoWeAre() {
             </div>
             <div className="flex w-full items-center justify-end">
               <Link
-                href="/donate"
+                href="/where-we-work"
                 className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
               >
                 Learn More →
@@ -249,7 +249,7 @@ export default function WhoWeAre() {
         </div>
         <div className="flex w-full items-center justify-end">
           <Link
-            href="/donate"
+            href="/our-network"
             className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
           >
             See All Networks →

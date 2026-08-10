@@ -11,7 +11,7 @@ export default function NewsAndStories() {
   return (
     <div className="flex flex-col items-center w-full bg-white">
       <SectionWrapper title="News & Stories" backgroundColor="grey">
-        <div className="grid grid-cols-3 gap-2 w-full">
+        <div className="grid grid-cols-4 gap-2 w-full">
           {newsData.map((news, index) => (
             <NewsCard
               key={index}

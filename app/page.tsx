@@ -139,7 +139,7 @@ export default function Home() {
             {servicesData.map((service, index) => (
               <ServicesCard
                 key={index}
-                url={service.url}
+                id={service.id}
                 image={service.image}
                 title={service.title}
                 description={service.description}
