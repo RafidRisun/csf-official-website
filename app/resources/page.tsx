@@ -9,7 +9,7 @@ import Link from "next/link";
 export default function Resources() {
   return (
     <div className="flex flex-col items-center w-full bg-white overflow-hidden">
-      <PageHeader imageUrl="/images/wheelchair.jpg" title="Resources" />
+      <PageHeader imageUrl="/images/wheelchair.JPG" title="Resources" />
 
       {/* Our Research Section */}
       <SectionWrapper title="Our Research" backgroundColor="grey">
