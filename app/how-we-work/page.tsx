@@ -201,19 +201,19 @@ export default function HowWeWork() {
           seamlessly into mainstream schools and active community life.
         </p>
         <div className="grid grid-cols-4 gap-2 w-full">
-          {researchData.slice(0, 4).map((service, index) => (
+          {researchData.slice(0, 4).map((research, index) => (
             <ResearchCard
               key={index}
-              url={service.url}
-              image={service.image}
-              title={service.title}
-              description={service.description}
+              id={research.id}
+              image={research.image}
+              title={research.title}
+              description={research.description}
             />
           ))}
         </div>
         <div className="flex w-full items-center justify-end">
           <Link
-            href="/resources"
+            href="/how-we-work/our-research"
             className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
           >
             View All Research
@@ -239,6 +239,7 @@ export default function HowWeWork() {
           {assistiveDevicesData.map((device, index) => (
             <AssistiveDeviceCard
               key={index}
+              id={device.id}
               image={device.image}
               title={device.title}
               description={device.description}

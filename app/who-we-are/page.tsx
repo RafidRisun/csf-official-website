@@ -246,12 +246,12 @@ export default function WhoWeAre() {
       />
       <SectionWrapper title="Our Network" backgroundColor="grey">
         <div className="grid grid-cols-4 gap-2 w-full">
-          {networksData.slice(0, 4).map((news, index) => (
+          {networksData.slice(0, 4).map((network, index) => (
             <NetworkCard
               key={index}
-              url={news.url}
-              title={news.title}
-              description={news.description}
+              id={network.id}
+              title={network.title}
+              description={network.description}
             />
           ))}
         </div>

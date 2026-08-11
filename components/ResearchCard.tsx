@@ -2,12 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 
 export default function ResearchCard({
-  url,
+  id,
   image,
   title,
   description,
 }: {
-  url: string;
+  id: number;
   image: string;
   title: string;
   description?: string;
@@ -19,7 +19,7 @@ export default function ResearchCard({
 
   return (
     <Link
-      href={url}
+      href={`/how-we-work/our-research/${id}`}
       className="group flex flex-col shadow-md rounded-sm overflow-hidden cursor-pointer h-120"
     >
       <div className="relative flex-1 min-h-0 transition-all duration-300">

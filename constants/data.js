@@ -170,65 +170,65 @@ export const partners = [
 
 export const networksData = [
   {
-    url: "https://www.cbm.org/",
+    id: 1,
     title: "Child Disability Network (CDN)",
     description:
       "Enforcing a barrier-free environment promoting social equity and full participation.",
   },
   {
-    url: "https://www.cbm.org/",
+    id: 2,
     title: "Asian Childhood Cataracts Special Interest Group (ACC-SIG)",
     description:
       "ACC-SIG is a free network of Asian eye care professionals dedicated to standardizing childhood cataract management to eliminate preventable blindness in the region.",
   },
   {
-    url: "https://www.cbm.org/",
+    id: 3,
     title: "National Forum of Organizations Working with Disabled (NFOWD)",
     description:
       "As an active member of the National Forum of Organizations Working with the Disabled (NFOWD), CSF collaborates with civil society organizations to advocate for disability rights, contribute to national policy, and advance inclusive development across Bangladesh.",
   },
   {
-    url: "https://www.cbm.org/",
+    id: 4,
     title: "Health Alliance Bangladesh (HAB)",
   },
 ];
 
 export const researchData = [
   {
-    url: "https://www.cbm.org/",
+    id: 1,
     title: "Childhood Blindness Project Bangladesh (CBPB)",
     description:
       "The Bangladesh Childhood Blindness Project was an extensive collaborative field research undertaken by a group of ophthalmologists, eye care workers, social workers, experienced eye care program planners and civil society members.",
     image: "/images/research/1.jpg",
   },
   {
-    url: "https://www.cbm.org/",
+    id: 2,
     title: "Childhood Disability Study",
     description:
       "The priority of this study was to develop a methodology for developing countries like Bangladesh to identify children with disabilities while also gathering useful epidemiological data on childhood disabilities in Bangladesh using the Key Informant Method (KIM).",
     image: "/images/research/2.jpg",
   },
   {
-    url: "https://www.cbm.org/",
+    id: 3,
     title: "Rapid Assessment of Avoidable Blindness (RAAB)",
     description:
       "Rapid Assessment of Avoidable Blindness (RAAB) is a simple and rapid survey methodology that can provide data on the prevalence and causes of avoidable blindness.",
     image: "/images/research/3.jpg",
   },
   {
-    url: "https://www.cbm.org/",
+    id: 4,
     title: "Rapid Assessment of Refractive Error (RARE)",
     description:
       "Rapid Assessment of Refractive Error (RARE) is a simple and rapid survey methodology that can provide data on the prevalence and causes of refractive error.",
     image: "/images/research/4.jpg",
   },
   {
-    url: "https://www.cbm.org/",
+    id: 5,
     title: "CP Visual Morbidity Study",
     image: "/images/research/5.jpg",
   },
   {
-    url: "https://www.cbm.org/",
+    id: 6,
     title: "Bangladesh Cerebral Palsy Register (BCPR)",
     description:
       "BCPR is a collaborative project between CSF Global, Cerebral Palsy Alliance Research Foundation and the University of Sydney, Australia.  BCPR aims to develop a platform for a national Cerebral Palsy Register in Bangladesh to facilitate studies on prevalence, severity, aetiology, associated impairments and risk factors for CP in Bangladesh.",
@@ -238,18 +238,21 @@ export const researchData = [
 
 export const assistiveDevicesData = [
   {
+    id: 1,
     image: "/images/assistive-devices/crutch.jpg",
     title: "Pediatric Standing Frame",
     description:
       "Provides crucial upright support for children unable to stand independently. It promotes bone and muscle development and features a built-in tray for play and learning.",
   },
   {
+    id: 2,
     image: "/images/assistive-devices/walker.jpg",
     title: "Pediatric Mobility Walker",
     description:
       "A lightweight aluminum frame that provides stable support for independent walking. It helps correct gait, prevents falls, and builds a child's confidence to explore.",
   },
   {
+    id: 3,
     image: "/images/assistive-devices/wheelchair.jpg",
     title: "Specialized Pediatric Wheelchair",
     description:

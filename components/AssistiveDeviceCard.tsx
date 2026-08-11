@@ -2,10 +2,12 @@ import Image from "next/image";
 import React from "react";
 
 export default function AssistiveDeviceCard({
+  id,
   image,
   title,
   description,
 }: {
+  id: number;
   image: string;
   title: string;
   description: string;

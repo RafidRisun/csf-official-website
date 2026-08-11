@@ -2,17 +2,17 @@ import Image from "next/image";
 import Link from "next/link";
 
 export default function NetworkCard({
-  url,
+  id,
   title,
   description,
 }: {
-  url: string;
+  id: number;
   title: string;
   description?: string;
 }) {
   return (
     <Link
-      href={url}
+      href={`/who-we-are/our-network/${id}`}
       className="flex flex-col justify-between p-4 shadow-md rounded-sm overflow-hidden cursor-pointer h-85 text-black bg-white hover:text-white hover:bg-secondary transition-colors duration-300"
     >
       <div className="flex flex-col gap-2">
