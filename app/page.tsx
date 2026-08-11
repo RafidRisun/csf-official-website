@@ -39,7 +39,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="flex flex-col items-center justify-center text-black">
+    <div className="flex flex-col items-center justify-center text-black overflow-x-hidden">
       <main className="flex w-full flex-col items-center justify-start bg-white pb-12 md:pb-20">
         <SlideShow />
 
@@ -109,13 +109,16 @@ export default function Home() {
         </div>
 
         {/* Wave Red Divider */}
-        <Image
-          src="/svg/wave-red.svg"
-          alt="slide-show-svg"
-          width={windowWidth || 1920}
-          height={0}
-          className="h-auto w-full object-contain"
-        />
+        <div className="w-full overflow-hidden leading-none">
+          <Image
+            src="/svg/wave-red.svg"
+            alt="divider"
+            width={1920}
+            height={120}
+            priority
+            className="block h-auto min-w-full w-full object-fill"
+          />
+        </div>
 
         {/* Vision Section */}
         <SectionWrapper title="A Vision of Inclusion" backgroundColor="primary">
@@ -136,13 +139,16 @@ export default function Home() {
         </SectionWrapper>
 
         {/* Wave Red Flipped Divider */}
-        <Image
-          src="/svg/wave-red-flipped.svg"
-          alt="slide-show-svg"
-          width={windowWidth || 1920}
-          height={0}
-          className="h-auto w-full object-contain"
-        />
+        <div className="w-full overflow-hidden leading-none">
+          <Image
+            src="/svg/wave-red-flipped.svg"
+            alt="divider"
+            width={1920}
+            height={120}
+            priority
+            className="block h-auto min-w-full w-full object-fill"
+          />
+        </div>
 
         {/* Our Services Section */}
         <SectionWrapper title="Our Services" backgroundColor="grey">
@@ -199,13 +205,16 @@ export default function Home() {
         </SectionWrapper>
 
         {/* Wave Black Divider */}
-        <Image
-          src="/svg/wave-black.svg"
-          alt="slide-show-svg"
-          width={windowWidth || 1920}
-          height={0}
-          className="h-auto w-full object-contain"
-        />
+        <div className="w-full overflow-hidden leading-none">
+          <Image
+            src="/svg/wave-black.svg"
+            alt="divider"
+            width={1920}
+            height={120}
+            priority
+            className="block h-auto min-w-full w-full object-fill"
+          />
+        </div>
 
         {/* Donate Section */}
         <SectionWrapper title="Donate" backgroundColor="secondary">
@@ -259,13 +268,16 @@ export default function Home() {
         </SectionWrapper>
 
         {/* Wave Black Flipped Divider */}
-        <Image
-          src="/svg/wave-black-flipped.svg"
-          alt="slide-show-svg"
-          width={windowWidth || 1920}
-          height={0}
-          className="h-auto w-full object-contain"
-        />
+        <div className="w-full overflow-hidden leading-none">
+          <Image
+            src="/svg/wave-black-flipped.svg"
+            alt="divider"
+            width={1920}
+            height={120}
+            priority
+            className="block h-auto min-w-full w-full object-fill"
+          />
+        </div>
 
         {/* Partners Section */}
         <SectionWrapper title="Our Partners" backgroundColor="white">
