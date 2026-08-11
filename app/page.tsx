@@ -146,7 +146,7 @@ export default function Home() {
 
         {/* Our Services Section */}
         <SectionWrapper title="Our Services" backgroundColor="grey">
-          <div className="grid w-full grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid w-full grid-cols-2 gap-2 lg:grid-cols-4">
             {servicesData.map((service, index) => (
               <ServicesCard
                 key={index}
@@ -177,7 +177,7 @@ export default function Home() {
 
         {/* News & Stories Section */}
         <SectionWrapper title="News & Stories" backgroundColor="grey">
-          <div className="grid w-full grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid w-full grid-cols-2 gap-2 lg:grid-cols-4">
             {newsData.slice(0, 4).map((news, index) => (
               <NewsCard
                 key={index}

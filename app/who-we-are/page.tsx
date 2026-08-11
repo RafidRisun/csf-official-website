@@ -271,7 +271,7 @@ export default function WhoWeAre() {
       {/* Our Network Section */}
       <SectionWrapper title="Our Network" backgroundColor="grey">
         <div className="flex flex-col gap-6 w-full">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 w-full">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 w-full">
             {networksData.slice(0, 4).map((network) => (
               <NetworkCard
                 key={network.id}
@@ -305,7 +305,7 @@ export default function WhoWeAre() {
 
       {/* Our Partners Section */}
       <SectionWrapper title="Our Partners" backgroundColor="white">
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4 w-full">
+        <div className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4 w-full">
           {partners.map((partner, index) => (
             <div
               key={index}

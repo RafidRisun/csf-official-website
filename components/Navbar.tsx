@@ -64,7 +64,7 @@ export default function Navbar() {
             width={200}
             height={200}
             priority
-            className="h-14 w-auto object-contain sm:h-18 lg:h-20"
+            className="h-12 w-auto object-contain sm:h-16 lg:h-20"
           />
         </Link>
 
@@ -97,7 +97,6 @@ export default function Navbar() {
             aria-label="Toggle Navigation Menu"
           >
             {mobileMenuOpen ? (
-              // Close Icon
               <svg
                 className="h-6 w-6"
                 fill="none"
@@ -112,7 +111,6 @@ export default function Navbar() {
                 />
               </svg>
             ) : (
-              // Hamburger Icon
               <svg
                 className="h-6 w-6"
                 fill="none"
@@ -131,71 +129,50 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Desktop Secondary Sub-Nav Bar */}
+      {/* Universal Secondary Sub-Nav Bar (Visible on Desktop AND Mobile) */}
       {activeSubLinks && (
-        <div className="hidden w-full border-t border-gray-100 bg-gray-50/50 lg:flex lg:justify-end">
-          <div className="mx-auto flex h-14 w-full max-w-7xl justify-end px-4 font-lato font-light text-black sm:px-6 lg:px-8">
-            {activeSubLinks.map(({ href, label }) => {
-              const isActive = pathname.startsWith(href);
-              return (
-                <Link
-                  key={href}
-                  href={href}
-                  className={`flex h-full items-center justify-center px-5 text-sm transition-colors duration-300 hover:bg-primary hover:text-white ${
-                    isActive ? "bg-primary font-medium text-white" : ""
-                  }`}
-                >
-                  {label}
-                </Link>
-              );
-            })}
+        <div className="w-full border-t border-gray-100 bg-gray-50/90 backdrop-blur-sm">
+          <div className="mx-auto flex h-12 sm:h-14 w-full max-w-7xl items-center justify-start lg:justify-end overflow-x-auto no-scrollbar px-4 sm:px-6 lg:px-8 font-lato font-light text-black">
+            <div className="flex h-full items-center gap-1 sm:gap-2">
+              {activeSubLinks.map(({ href, label }) => {
+                const isActive = pathname.startsWith(href);
+                return (
+                  <Link
+                    key={href}
+                    href={href}
+                    className={`flex h-full shrink-0 items-center justify-center px-3 sm:px-5 text-xs sm:text-sm whitespace-nowrap transition-colors duration-300 hover:bg-primary hover:text-white ${
+                      isActive ? "bg-primary font-medium text-white" : ""
+                    }`}
+                  >
+                    {label}
+                  </Link>
+                );
+              })}
+            </div>
           </div>
         </div>
       )}
 
-      {/* Mobile Menu Panel */}
+      {/* Mobile Main Navigation Drawer */}
       {mobileMenuOpen && (
         <div className="border-t border-gray-200 bg-white shadow-lg lg:hidden">
-          <div className="space-y-1 px-4 pb-4 pt-2 font-lato">
+          <div className="space-y-1 px-4 py-3 font-lato">
             {navLinks.map(({ href, label }) => {
               const isActive =
                 href === "/" ? pathname === "/" : pathname.startsWith(href);
 
               return (
-                <div key={href} className="flex flex-col">
-                  <Link
-                    href={href}
-                    className={`block rounded-md px-3 py-2 text-base font-medium transition-colors ${
-                      isActive
-                        ? "bg-black text-white"
-                        : "text-gray-800 hover:bg-gray-100 hover:text-primary"
-                    }`}
-                  >
-                    {label}
-                  </Link>
-
-                  {/* Render nested sub-links inside mobile drawer when section is active */}
-                  {isActive && activeSubLinks && (
-                    <div className="my-1 ml-4 space-y-1 border-l-2 border-primary/30 pl-3">
-                      {activeSubLinks.map((subLink) => {
-                        const isSubActive = pathname.startsWith(subLink.href);
-                        return (
-                          <Link
-                            key={subLink.href}
-                            href={subLink.href}
-                            className={`block rounded-md px-3 py-1.5 text-sm transition-colors ${
-                              isSubActive
-                                ? "bg-primary font-medium text-white"
-                                : "text-gray-600 hover:bg-gray-100"
-                            }`}
-                          >
-                            {subLink.label}
-                          </Link>
-                        );
-                      })}
-                    </div>
-                  )}
-                </div>
+                <Link
+                  key={href}
+                  href={href}
+                  className={`block rounded-md px-3 py-2 text-base font-medium transition-colors ${
+                    isActive
+                      ? "bg-black text-white"
+                      : "text-gray-800 hover:bg-gray-100 hover:text-primary"
+                  }`}
+                >
+                  {label}
+                </Link>
               );
             })}
           </div>

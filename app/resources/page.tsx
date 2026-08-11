@@ -13,7 +13,7 @@ export default function Resources() {
 
       {/* Our Research Section */}
       <SectionWrapper title="Our Research" backgroundColor="grey">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
           {researchData.map((research) => (
             <ResearchCard
               key={research.id}

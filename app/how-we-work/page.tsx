@@ -48,7 +48,7 @@ export default function HowWeWork() {
 
       {/* Our Services */}
       <SectionWrapper title="Our Services" backgroundColor="grey">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
           {servicesData.map((service) => (
             <ServicesCard
               key={service.id}
@@ -63,7 +63,7 @@ export default function HowWeWork() {
 
       {/* News & Stories */}
       <SectionWrapper title="News & Stories" backgroundColor="grey">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
           {newsData.slice(0, 4).map((news) => (
             <NewsCard
               key={news.id}
@@ -206,7 +206,7 @@ export default function HowWeWork() {
           accelerates physical development, and empowers children to transition
           seamlessly into mainstream schools and active community life.
         </p>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
           {researchData.slice(0, 4).map((research) => (
             <ResearchCard
               key={research.id}

@@ -38,7 +38,7 @@ export default function OurPeople() {
           </div>
 
           {/* Responsive Grid Layout */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full">
             {peopleData
               .filter((person) => person.place === tab)
               .map((person) => (
