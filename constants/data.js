@@ -1,11 +1,11 @@
 export const slideImages = [
-  "/Images/SlideShow/1.jpg",
-  "/Images/SlideShow/2.jpg",
-  "/Images/SlideShow/4.jpg",
-  "/Images/SlideShow/5.jpg",
-  "/Images/SlideShow/6.jpg",
-  "/Images/SlideShow/7.jpg",
-  "/Images/SlideShow/8.JPG",
+  "/images/SlideShow/1.jpg",
+  "/images/SlideShow/2.jpg",
+  "/images/SlideShow/4.jpg",
+  "/images/SlideShow/5.jpg",
+  "/images/SlideShow/6.jpg",
+  "/images/SlideShow/7.jpg",
+  "/images/SlideShow/8.JPG",
 ];
 
 export const gallery = [
