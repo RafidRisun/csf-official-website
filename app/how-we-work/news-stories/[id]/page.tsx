@@ -19,7 +19,7 @@ export default function NewsDetails() {
       <div className="flex w-full items-center justify-start pt-6 px-4 sm:px-6 lg:px-8 max-w-7xl">
         <button
           onClick={() => router.back()}
-          className="px-5 py-2.5 bg-primary text-white font-lato font-bold hover:bg-secondary transition-colors duration-300 rounded-sm cursor-pointer text-sm sm:text-base"
+          className="px-5 py-2.5 bg-primary text-white font-lato font-bold hover:bg-secondary transition-colors duration-300 cursor-pointer text-sm sm:text-base"
         >
           ← Return
         </button>

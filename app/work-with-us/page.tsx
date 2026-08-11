@@ -75,7 +75,7 @@ export default function WorkWithUs() {
           <div className="mt-6 flex w-full items-center justify-end">
             <Link
               href="/donate"
-              className="inline-block rounded-md bg-primary px-8 py-3 font-lato text-base font-medium text-white transition-colors duration-300 hover:bg-secondary"
+              className="inline-block bg-primary px-8 py-3 font-lato text-base font-medium text-white transition-colors duration-300 hover:bg-secondary"
             >
               Donate Now
             </Link>

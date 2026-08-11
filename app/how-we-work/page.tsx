@@ -77,7 +77,7 @@ export default function HowWeWork() {
         <div className="flex w-full items-center justify-end mt-4">
           <Link
             href="/how-we-work/news-stories"
-            className="px-5 sm:px-6 py-2.5 sm:py-3 bg-primary text-white font-normal text-base sm:text-lg hover:bg-secondary transition-colors duration-300 rounded-sm"
+            className="px-5 sm:px-6 py-2.5 sm:py-3 bg-primary text-white font-normal text-base sm:text-lg hover:bg-secondary transition-colors duration-300"
           >
             View All News
           </Link>
@@ -146,7 +146,7 @@ export default function HowWeWork() {
             </div>
             <div className="w-full h-64 sm:h-80 relative rounded-sm overflow-hidden min-h-[260px] order-3 md:order-4">
               <Image
-                src="/images/how-we-work/social-inclusion.jpg"
+                src="/images/how-we-work/social-inclusion.JPG"
                 alt="Social inclusion activity"
                 fill
                 className="object-cover"
@@ -220,7 +220,7 @@ export default function HowWeWork() {
         <div className="flex w-full items-center justify-end mt-4">
           <Link
             href="/how-we-work/our-research"
-            className="px-5 sm:px-6 py-2.5 sm:py-3 bg-primary text-white font-normal text-base sm:text-lg hover:bg-secondary transition-colors duration-300 rounded-sm"
+            className="px-5 sm:px-6 py-2.5 sm:py-3 bg-primary text-white font-normal text-base sm:text-lg hover:bg-secondary transition-colors duration-300"
           >
             View All Research
           </Link>
