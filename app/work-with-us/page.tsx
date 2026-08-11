@@ -33,7 +33,7 @@ export default function WorkWithUs() {
           </p>
 
           <div className="mt-4 flex flex-col gap-8 lg:flex-row lg:items-start lg:gap-10">
-            <div className="relative aspect-[4/3] w-full lg:w-1/2 overflow-hidden rounded-lg shadow-sm">
+            <div className="relative aspect-[4/3] w-full lg:w-1/2 overflow-hidden">
               <Image
                 src="/images/SlideShow/8.JPG"
                 alt="Donate to support children"

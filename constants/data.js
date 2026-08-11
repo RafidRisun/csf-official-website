@@ -253,7 +253,7 @@ export const assistiveDevicesData = [
   },
   {
     id: 3,
-    image: "/images/assistive-devices/wheelchair.jpg",
+    image: "/images/assistive-devices/wheelchair.JPG",
     title: "Specialized Pediatric Wheelchair",
     description:
       "A wheelchair equipped with specialized postural support, safety straps, and a built-in activity tray. It provides crucial mobility and independence, enabling children with disabilities to comfortably navigate and participate in daily activities.",

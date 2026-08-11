@@ -81,7 +81,7 @@ export default function WhoWeAre() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 w-full mt-4 sm:mt-8 items-center">
           <div className="w-full h-64 sm:h-80 relative overflow-hidden">
             <Image
-              src="/images/gallery/15.jpg"
+              src="/images/gallery/15.JPG"
               alt="Gallery Image 15"
               fill
               className="object-cover"
