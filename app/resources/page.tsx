@@ -42,13 +42,13 @@ export default function Resources() {
       <PageHeader imageUrl="/images/wheelchair.jpg" title="Resources" />
       <SectionWrapper title="Our Research" backgroundColor="grey">
         <div className="grid grid-cols-4 gap-2 w-full">
-          {researchData.map((service, index) => (
+          {researchData.map((research, index) => (
             <ResearchCard
               key={index}
-              url={service.url}
-              image={service.image}
-              title={service.title}
-              description={service.description}
+              id={research.id}
+              image={research.image}
+              title={research.title}
+              description={research.description}
             />
           ))}
         </div>

@@ -2,19 +2,19 @@ import Image from "next/image";
 import Link from "next/link";
 
 export default function OpeningCard({
-  url,
+  id,
   title,
   location,
   type,
 }: {
-  url: string;
+  id: number;
   title: string;
   location: string;
   type: string;
 }) {
   return (
     <Link
-      href={url}
+      href={`/work-with-us/volunteering/${id}`}
       className="group flex flex-col justify-between p-4 shadow-md rounded-sm overflow-hidden cursor-pointer h-85 bg-white hover:bg-secondary transition-colors duration-300"
     >
       <div className="flex flex-col gap-2">

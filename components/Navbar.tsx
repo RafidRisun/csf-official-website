@@ -25,8 +25,8 @@ export default function Navbar() {
     { href: "/how-we-work/assistive-devices", label: "Assistive Devices" },
   ];
   const workWithUsLinks = [
-    { href: "/work-with-us/donate", label: "Donate" },
-    { href: "/work-with-us/volunteer", label: "Volunteer" },
+    { href: "/donate", label: "Donate" },
+    { href: "/work-with-us/volunteering", label: "Volunteer" },
     { href: "/work-with-us/internship", label: "Internship" },
   ];
   return (

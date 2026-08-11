@@ -122,15 +122,19 @@ export default function WorkWithUs() {
           Current Volunteer Opportunities
         </h2>
         <div className="grid grid-cols-3 gap-2 w-full">
-          {openingData.slice(0, 3).map((service, index) => (
-            <OpeningCard
-              key={index}
-              url={service.url}
-              title={service.title}
-              location={service.location}
-              type={service.type}
-            />
-          ))}
+          {openingData.length > 0 ? (
+            openingData.map((opening, index) => (
+              <OpeningCard
+                key={index}
+                id={opening.id}
+                title={opening.title}
+                location={opening.location}
+                type={opening.type}
+              />
+            ))
+          ) : (
+            <p>No current volunteer opportunities available.</p>
+          )}
         </div>
       </SectionWrapper>
       <Image
