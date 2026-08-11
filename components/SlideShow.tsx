@@ -11,7 +11,7 @@ export default function SlideShow() {
   useEffect(() => {
     const interval = window.setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % slideImages.length);
-    }, 10000);
+    }, 6000);
 
     return () => {
       window.clearInterval(interval);
