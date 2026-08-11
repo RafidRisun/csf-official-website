@@ -18,7 +18,7 @@ export const gallery = [
   "/images/gallery/10.jpg",
   "/images/gallery/11.jpg",
   "/images/gallery/14.jpg",
-  "/images/gallery/15.jpg",
+  "/images/gallery/15.JPG",
   "/images/gallery/16.jpg",
   "/images/gallery/5.jpg",
   "/images/gallery/6.jpg",

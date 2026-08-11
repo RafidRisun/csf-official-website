@@ -7,48 +7,57 @@ import NetworkCard from "@/components/NetworkCard";
 import PageHeader from "@/components/PageHeader";
 import SectionWrapper from "@/components/SectionWrapper";
 import { networksData, partners } from "@/constants/data";
+import Counter from "@/components/Counter";
+
+const statsData = [
+  {
+    target: 5000,
+    suffix: "+",
+    label: "CHILDREN WITH CP REGISTERED",
+  },
+  {
+    target: 1250,
+    suffix: "+",
+    label: "FAMILIES PARTICIPATED IN REHABILITATION TRAINING",
+  },
+  {
+    target: 25000,
+    suffix: "+",
+    label: "CHILDREN SCREENED",
+  },
+  {
+    target: 100,
+    suffix: "%",
+    label: "EVIDENCE-BASED PROGRAMS",
+  },
+];
 
 export default function WhoWeAre() {
   return (
     <div className="flex w-full flex-col items-center bg-white overflow-hidden">
       <PageHeader imageUrl="/images/school.jpg" title="Who We Are" />
 
-      {/* Stats and Intro Section */}
+      {/* Stats Section */}
       <div className="flex w-full max-w-7xl flex-col items-center justify-center gap-8 py-10 px-4 sm:px-6 lg:px-8 lg:py-16 text-black">
-        {/* Statistics Grid */}
+        {/* Animated Statistics Grid */}
         <div className="grid grid-cols-2 gap-6 w-full lg:grid-cols-4 lg:gap-4 px-2 sm:px-6">
-          <div className="flex flex-col items-center justify-center gap-2 text-center">
-            <h1 className="font-lato text-3xl sm:text-4xl lg:text-5xl font-extrabold text-primary">
-              5,000+
-            </h1>
-            <h3 className="font-lato text-xs sm:text-sm font-medium">
-              CHILDREN WITH CP REGISTERED
-            </h3>
-          </div>
-          <div className="flex flex-col items-center justify-center gap-2 text-center">
-            <h1 className="font-lato text-3xl sm:text-4xl lg:text-5xl font-extrabold text-primary">
-              1,250+
-            </h1>
-            <h3 className="font-lato text-xs sm:text-sm font-medium">
-              FAMILIES PARTICIPATED IN REHABILITATION TRAINING
-            </h3>
-          </div>
-          <div className="flex flex-col items-center justify-center gap-2 text-center">
-            <h1 className="font-lato text-3xl sm:text-4xl lg:text-5xl font-extrabold text-primary">
-              25,000+
-            </h1>
-            <h3 className="font-lato text-xs sm:text-sm font-medium">
-              CHILDREN SCREENED
-            </h3>
-          </div>
-          <div className="flex flex-col items-center justify-center gap-2 text-center">
-            <h1 className="font-lato text-3xl sm:text-4xl lg:text-5xl font-extrabold text-primary">
-              100%
-            </h1>
-            <h3 className="font-lato text-xs sm:text-sm font-medium">
-              EVIDENCE-BASED PROGRAMS
-            </h3>
-          </div>
+          {statsData.map((stat, index) => (
+            <div
+              key={index}
+              className="flex flex-col items-center justify-center gap-2 text-center"
+            >
+              <h1 className="font-lato text-3xl sm:text-4xl lg:text-5xl font-extrabold text-primary">
+                <Counter
+                  end={stat.target}
+                  suffix={stat.suffix}
+                  duration={2200}
+                />
+              </h1>
+              <h3 className="font-lato text-xs sm:text-sm font-medium">
+                {stat.label}
+              </h3>
+            </div>
+          ))}
         </div>
 
         {/* Intro Paragraph */}
