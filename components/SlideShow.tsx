@@ -59,7 +59,7 @@ export default function SlideShow() {
             {/* CTA Buttons */}
             <div className="flex flex-wrap items-center gap-3 sm:gap-4">
               <Link
-                href="/services"
+                href="/how-we-work/our-services"
                 className="bg-primary px-5 py-2.5 text-sm font-normal text-white transition-colors duration-300 hover:bg-secondary sm:px-6 sm:py-3 sm:text-lg"
               >
                 Services
