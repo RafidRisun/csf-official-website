@@ -228,6 +228,14 @@ export default function WhoWeAre() {
             className="h-240 object-contain"
           />
         </div>
+        <div className="flex w-full items-center justify-end">
+          <Link
+            href="/who-we-are/our-history"
+            className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
+          >
+            Learn More
+          </Link>
+        </div>
       </SectionWrapper>
       <Image
         src="/svg/wave-grey.svg"

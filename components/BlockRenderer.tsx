@@ -41,6 +41,13 @@ export type ImageBlock = {
   caption?: string;
 };
 
+export type VideoBlock = {
+  type: "video";
+  url: string; // YouTube embed URL or standard watch URL
+  title?: string;
+  caption?: string;
+};
+
 // Discriminated Union representing any valid body block
 export type BodyBlock =
   | HeadingBlock
@@ -48,7 +55,8 @@ export type BodyBlock =
   | CalloutBlock
   | ListBlock
   | QuoteBlock
-  | ImageBlock;
+  | ImageBlock
+  | VideoBlock;
 
 interface BlockRendererProps {
   blocks: BodyBlock[];
@@ -180,6 +188,38 @@ export default function BlockRenderer({
                 )}
               </figure>
             );
+
+          case "video": {
+            // Helper to ensure we get a valid YouTube embed URL
+            const getEmbedUrl = (url: string) => {
+              if (url.includes("embed/")) return url;
+              const videoId =
+                url.split("v=")[1]?.split("&")[0] || url.split("/").pop();
+              return `https://www.youtube.com/embed/${videoId}`;
+            };
+
+            return (
+              <figure
+                key={index}
+                className="my-8 flex flex-col items-center w-full"
+              >
+                <div className="relative w-full aspect-video overflow-hidden rounded-lg shadow-md bg-black">
+                  <iframe
+                    src={getEmbedUrl(block.url)}
+                    title={block.title || "YouTube video player"}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                    className="absolute top-0 left-0 w-full h-full border-0"
+                  />
+                </div>
+                {block.caption && (
+                  <figcaption className="mt-2.5 text-center text-sm text-gray-500 italic">
+                    {block.caption}
+                  </figcaption>
+                )}
+              </figure>
+            );
+          }
           default: {
             // TypeScript exhaustiveness check (safely ignores unexpected block types)
             const _exhaustiveCheck: never = block;
