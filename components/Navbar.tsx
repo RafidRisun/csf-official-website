@@ -133,7 +133,7 @@ export default function Navbar() {
       {activeSubLinks && (
         <div className="w-full border-t border-gray-100 bg-gray-50/90 backdrop-blur-sm">
           <div className="mx-auto flex h-12 sm:h-14 w-full max-w-7xl items-center justify-start lg:justify-end overflow-x-auto no-scrollbar px-4 sm:px-6 lg:px-8 font-lato font-light text-black">
-            <div className="flex h-full items-center gap-1 sm:gap-2">
+            <div className="flex h-full items-center">
               {activeSubLinks.map(({ href, label }) => {
                 const isActive = pathname.startsWith(href);
                 return (
