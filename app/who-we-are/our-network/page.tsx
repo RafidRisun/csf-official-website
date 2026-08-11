@@ -1,17 +1,17 @@
 "use client";
+
 import NetworkCard from "@/components/NetworkCard";
-import ResearchCard from "@/components/ResearchCard";
 import SectionWrapper from "@/components/SectionWrapper";
-import { networksData, researchData } from "@/constants/data";
+import { networksData } from "@/constants/data";
 
 export default function OurNetwork() {
   return (
-    <div className="flex flex-col items-center w-full bg-white">
+    <div className="flex flex-col items-center w-full bg-white overflow-hidden">
       <SectionWrapper title="Our Network" backgroundColor="grey">
-        <div className="grid grid-cols-4 gap-2 w-full">
-          {networksData.map((service, index) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-2 w-full items-stretch">
+          {networksData.map((service) => (
             <NetworkCard
-              key={index}
+              key={service.id}
               id={service.id}
               title={service.title}
               description={service.description}

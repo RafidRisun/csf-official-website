@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 export default function NetworkCard({
@@ -13,16 +12,23 @@ export default function NetworkCard({
   return (
     <Link
       href={`/who-we-are/our-network/${id}`}
-      className="flex flex-col justify-between p-4 shadow-md rounded-sm overflow-hidden cursor-pointer h-85 text-black bg-white hover:text-white hover:bg-secondary transition-colors duration-300"
+      className="group flex flex-col justify-between min-h-[16rem] sm:min-h-[18rem] w-full p-5 sm:p-6 shadow-md rounded-sm overflow-hidden bg-white hover:bg-secondary transition-all duration-300 hover:shadow-xl cursor-pointer"
     >
-      <div className="flex flex-col gap-2">
-        <h2 className="text-2xl font-afacad font-bold">{title}</h2>
+      {/* Content Section */}
+      <div className="flex flex-col gap-2.5 sm:gap-3">
+        <h2 className="text-xl sm:text-2xl font-afacad font-bold text-black group-hover:text-white transition-colors duration-300 line-clamp-2">
+          {title}
+        </h2>
         {description && (
-          <p className="text-sm font-lato font-medium">{description}</p>
+          <p className="text-xs sm:text-sm font-lato font-normal sm:font-medium text-gray-700 group-hover:text-white/90 transition-colors duration-300 line-clamp-4">
+            {description}
+          </p>
         )}
       </div>
-      <span className="text-end w-full text-lg font-lato font-medium text-primary">
-        Read More →
+
+      {/* Action CTA */}
+      <span className="text-right w-full text-base sm:text-lg font-lato font-medium text-primary group-hover:text-white transition-colors duration-300 pt-4">
+        Read More &rarr;
       </span>
     </Link>
   );

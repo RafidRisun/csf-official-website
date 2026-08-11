@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 export default function OpeningCard({
@@ -15,20 +14,26 @@ export default function OpeningCard({
   return (
     <Link
       href={`/work-with-us/volunteering/${id}`}
-      className="group flex flex-col justify-between p-4 shadow-md rounded-sm overflow-hidden cursor-pointer h-85 bg-white hover:bg-secondary transition-colors duration-300"
+      className="group flex flex-col justify-between min-h-[16rem] sm:min-h-[18rem] w-full p-5 sm:p-6 shadow-md rounded-sm overflow-hidden bg-white hover:bg-secondary transition-all duration-300 hover:shadow-xl"
     >
-      <div className="flex flex-col gap-2">
-        <h2 className="text-2xl font-afacad font-bold text-primary">{title}</h2>
-        <p className="text-sm font-lato font-medium text-black group-hover:text-white">
-          <span className="font-bold">Location:</span> {location}
-        </p>
-        <p className="text-sm font-lato font-medium text-black group-hover:text-white">
-          <span className="font-bold">Type:</span>
-          {type}
-        </p>
+      {/* Position Details */}
+      <div className="flex flex-col gap-3">
+        <h2 className="text-xl sm:text-2xl font-afacad font-bold text-primary group-hover:text-white transition-colors duration-300 line-clamp-3">
+          {title}
+        </h2>
+        <div className="flex flex-col gap-1 text-sm sm:text-base font-lato font-medium text-gray-900 group-hover:text-white transition-colors duration-300">
+          <p>
+            <span className="font-bold">Location:</span> {location}
+          </p>
+          <p>
+            <span className="font-bold">Type:</span> {type}
+          </p>
+        </div>
       </div>
-      <span className="text-end w-full text-lg font-lato font-medium text-primary">
-        Read More →
+
+      {/* Action CTA */}
+      <span className="text-right w-full text-base sm:text-lg font-lato font-medium text-primary group-hover:text-white transition-colors duration-300 pt-4">
+        Read More &rarr;
       </span>
     </Link>
   );

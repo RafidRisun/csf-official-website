@@ -1,23 +1,18 @@
 "use client";
+
 import AssistiveDeviceCard from "@/components/AssistiveDeviceCard";
-import NewsCard from "@/components/NewsCard";
-import PageHeader from "@/components/PageHeader";
 import SectionWrapper from "@/components/SectionWrapper";
-import ServicesCard from "@/components/ServicesCard";
-import { assistiveDevicesData, newsData, servicesData } from "@/constants/data";
-import Image from "next/image";
-import Link from "next/link";
-import React, { useEffect, useState } from "react";
+import { assistiveDevicesData } from "@/constants/data";
 
 export default function AssistiveDevices() {
   return (
-    <div className="flex flex-col items-center w-full bg-white">
+    <div className="flex flex-col items-center w-full bg-white overflow-hidden min-h-screen">
       <SectionWrapper title="Our Assistive Devices" backgroundColor="white">
-        <div className="grid grid-cols-4 gap-2 w-full">
-          {assistiveDevicesData.map((device, index) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
+          {assistiveDevicesData.map((device) => (
             <AssistiveDeviceCard
+              key={device.id}
               id={device.id}
-              key={index}
               image={device.image}
               title={device.title}
               description={device.description}

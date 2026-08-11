@@ -1,4 +1,5 @@
 "use client";
+
 import Navbar from "@/components/Navbar";
 import Image from "next/image";
 import { useEffect, useState } from "react";
@@ -39,21 +40,26 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center justify-center text-black">
-      <main className="flex w-full flex-col items-center justify-start bg-white pb-20">
+      <main className="flex w-full flex-col items-center justify-start bg-white pb-12 md:pb-20">
         <SlideShow />
-        <div className="flex w-full relative items-center justify-center">
-          <div className="flex flex-col items-start justify-start gap-8 py-16 max-w-7xl w-full text-black">
-            <h1 className="text-5xl font-afacad font-bold text-primary z-10">
+
+        {/* Cores Section */}
+        <div className="relative flex w-full items-center justify-center px-4 sm:px-6 lg:px-8">
+          <div className="flex w-full max-w-7xl flex-col items-start justify-start gap-8 py-10 text-black md:py-16">
+            <h1 className="z-10 font-afacad text-3xl font-bold text-primary sm:text-4xl md:text-5xl">
               Together for Children, Together for Change
             </h1>
-            <div className="flex flex-col w-full gap-4 flex-1 z-10">
-              <div className="flex gap-4 w-full">
-                <div className="flex-1 h-90 relative">
+
+            {/* Core Cards Container */}
+            <div className="z-10 flex w-full flex-1 flex-col gap-4">
+              {/* Row 1 */}
+              <div className="flex w-full flex-col gap-4 md:flex-row">
+                <div className="relative h-64 w-full flex-1 md:h-auto">
                   <Image
                     src="/images/home/1.jpg"
                     alt="Mission"
                     fill
-                    className="object-cover"
+                    className="object-cover rounded-md md:rounded-none"
                   />
                 </div>
                 <CoresCard
@@ -64,55 +70,56 @@ export default function Home() {
                 <CoresCard
                   type="Advocacy"
                   title="Inclusive Education & Advocacy"
-                  description="Guided by the UNCRPD, we dismantle social barriers and
-                      champion inclusive education, focusing heavily on
-                      marginalized girls and children in remote rural areas."
+                  description="Guided by the UNCRPD, we dismantle social barriers and champion inclusive education, focusing heavily on marginalized girls and children in remote rural areas."
                 />
               </div>
-              <div className="flex gap-4 w-full">
+
+              {/* Row 2 */}
+              <div className="flex w-full flex-col gap-4 md:flex-row">
                 <CoresCard
                   type="Reseach"
                   title="Pioneering Research & Evidence"
-                  description="As a leading research institution, we translate field data
-                      into critical evidence to shape national policies and
-                      author internationally endorsed program manuals."
+                  description="As a leading research institution, we translate field data into critical evidence to shape national policies and author internationally endorsed program manuals."
                 />
                 <CoresCard
                   type="Training and Learning"
                   title="Family & Community Empowerment"
-                  description="We build resilient support networks by providing
-                      caregivers with livelihood support, establishing family
-                      self-help groups, and ensuring deep community
-                      participation."
+                  description="We build resilient support networks by providing caregivers with livelihood support, establishing family self-help groups, and ensuring deep community participation."
                 />
-                <div className="flex-1 h-90 relative">
+                <div className="relative h-64 w-full flex-1 md:h-auto">
                   <Image
                     src="/images/home/2.jpg"
                     alt="Mission"
                     fill
-                    className="object-cover"
+                    className="object-cover rounded-md md:rounded-none"
                   />
                 </div>
               </div>
             </div>
+
+            {/* Background Pattern Image */}
             <Image
               src="/images/home/background.png"
               alt="Mission"
-              width={windowWidth}
-              height={windowHeight * 0.5}
-              className="w-full h-auto object-cover absolute inset-0 z-0"
+              width={windowWidth || 1920}
+              height={windowHeight * 0.5 || 500}
+              className="absolute inset-0 z-0 h-full w-full object-cover"
             />
           </div>
         </div>
+
+        {/* Wave Red Divider */}
         <Image
           src="/svg/wave-red.svg"
           alt="slide-show-svg"
-          width={windowWidth}
+          width={windowWidth || 1920}
           height={0}
-          className="w-full h-auto object-contain"
+          className="h-auto w-full object-contain"
         />
+
+        {/* Vision Section */}
         <SectionWrapper title="A Vision of Inclusion" backgroundColor="primary">
-          <p className="text-lg font-lato font-light text-justify leading-10 text-white">
+          <p className="font-lato text-base font-light text-left md:text-justify leading-7 md:leading-10 text-white sm:text-lg">
             Established in 2000, CSF Global is deeply dedicated to building a
             rights-based, fully inclusive society where no child suffers from
             preventable or treatable disabilities. Guided by the UN Convention
@@ -127,15 +134,19 @@ export default function Home() {
             equally in society.
           </p>
         </SectionWrapper>
+
+        {/* Wave Red Flipped Divider */}
         <Image
           src="/svg/wave-red-flipped.svg"
           alt="slide-show-svg"
-          width={windowWidth}
+          width={windowWidth || 1920}
           height={0}
-          className="w-full h-auto object-contain"
+          className="h-auto w-full object-contain"
         />
+
+        {/* Our Services Section */}
         <SectionWrapper title="Our Services" backgroundColor="grey">
-          <div className="grid grid-cols-4 gap-2 w-full">
+          <div className="grid w-full grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
             {servicesData.map((service, index) => (
               <ServicesCard
                 key={index}
@@ -147,8 +158,10 @@ export default function Home() {
             ))}
           </div>
         </SectionWrapper>
-        <div className="overflow-hidden w-full">
-          <div className="flex gap-2 w-max animate-marquee">
+
+        {/* Gallery Marquee Section */}
+        <div className="w-full overflow-hidden">
+          <div className="flex w-max animate-marquee gap-2">
             {[...gallery, ...gallery].map((src, index) => (
               <Image
                 key={index}
@@ -156,13 +169,15 @@ export default function Home() {
                 alt={`gallery ${index + 1}`}
                 width={400}
                 height={100}
-                className="flex-shrink-0 h-50 object-cover"
+                className="h-36 sm:h-44 md:h-50 flex-shrink-0 object-cover"
               />
             ))}
           </div>
         </div>
+
+        {/* News & Stories Section */}
         <SectionWrapper title="News & Stories" backgroundColor="grey">
-          <div className="grid grid-cols-4 gap-2 w-full">
+          <div className="grid w-full grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
             {newsData.slice(0, 4).map((news, index) => (
               <NewsCard
                 key={index}
@@ -173,27 +188,31 @@ export default function Home() {
               />
             ))}
           </div>
-          <div className="flex w-full items-center justify-end">
+          <div className="flex w-full items-center justify-end pt-4">
             <Link
               href="/how-we-work/news-stories"
-              className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
+              className="bg-primary px-6 py-3 font-lato text-base font-normal text-white transition-colors duration-300 hover:bg-secondary sm:text-lg"
             >
               View All News
             </Link>
           </div>
         </SectionWrapper>
+
+        {/* Wave Black Divider */}
         <Image
           src="/svg/wave-black.svg"
           alt="slide-show-svg"
-          width={windowWidth}
+          width={windowWidth || 1920}
           height={0}
-          className="w-full h-auto object-contain"
+          className="h-auto w-full object-contain"
         />
+
+        {/* Donate Section */}
         <SectionWrapper title="Donate" backgroundColor="secondary">
-          <h3 className="font-lato font-bold text-2xl text-white">
+          <h3 className="font-lato text-xl font-bold text-white sm:text-2xl">
             Help Us Transform The Children’s Lives!
           </h3>
-          <p className="text-lg font-lato font-normal text-justify leading-10 text-white">
+          <p className="font-lato text-base font-normal text-left md:text-justify leading-7 md:leading-10 text-white sm:text-lg">
             Every child deserves the chance to see, hear, learn, and move
             freely. Your donation directly funds life-changing medical
             interventions and essential assistive devices—from sight-restoring
@@ -203,16 +222,17 @@ export default function Home() {
             vital tools they need to break free from isolation, access
             education, and step into a barrier-free future.
           </p>
-          <div className="flex w-full gap-9">
+
+          <div className="flex w-full flex-col gap-6 lg:flex-row lg:gap-9">
             <Image
               src="/images/SlideShow/8.JPG"
               alt="donate"
               width={400}
               height={300}
-              className="w-1/2 h-auto object-cover"
+              className="h-64 sm:h-80 lg:h-auto w-full lg:w-1/2 object-cover rounded-md lg:rounded-none"
             />
-            <div className="flex flex-col gap-4 w-1/2">
-              <h3 className="font-lato font-semibold text-2xl text-white">
+            <div className="flex w-full flex-col gap-4 lg:w-1/2">
+              <h3 className="font-lato text-xl font-semibold text-white sm:text-2xl">
                 How you can help
               </h3>
               <div className="flex flex-col gap-6">
@@ -227,33 +247,38 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div className="flex w-full items-center justify-end">
+
+          <div className="flex w-full items-center justify-end pt-4">
             <Link
               href="/donate"
-              className="px-6 py-3 bg-primary text-white font-normal text-lg hover:bg-secondary transition-colors duration-300"
+              className="bg-primary px-6 py-3 font-lato text-base font-normal text-white transition-colors duration-300 hover:bg-secondary sm:text-lg"
             >
               Donate
             </Link>
           </div>
         </SectionWrapper>
+
+        {/* Wave Black Flipped Divider */}
         <Image
           src="/svg/wave-black-flipped.svg"
           alt="slide-show-svg"
-          width={windowWidth}
+          width={windowWidth || 1920}
           height={0}
-          className="w-full h-auto object-contain"
+          className="h-auto w-full object-contain"
         />
+
+        {/* Partners Section */}
         <SectionWrapper title="Our Partners" backgroundColor="white">
-          <div className="overflow-hidden w-full mt-10">
-            <div className="flex gap-2 w-max animate-marquee">
+          <div className="mt-6 w-full overflow-hidden md:mt-10">
+            <div className="flex w-max animate-marquee gap-2">
               {[...partners, ...partners].map((src, index) => (
                 <Image
                   key={index}
                   src={src}
-                  alt={`gallery ${index + 1}`}
+                  alt={`partner ${index + 1}`}
                   width={300}
                   height={100}
-                  className="flex-shrink-0 h-20 object-contain"
+                  className="h-14 sm:h-16 md:h-20 flex-shrink-0 object-contain"
                 />
               ))}
             </div>

@@ -1,38 +1,49 @@
 "use client";
-import SectionWrapper from "@/components/SectionWrapper";
+
 import BlockRenderer from "@/components/BlockRenderer";
-import React from "react";
+import SectionWrapper from "@/components/SectionWrapper";
 import { newsDetailsData } from "@/constants/news";
 import { useParams, useRouter } from "next/navigation";
 
 export default function NewsDetails() {
-  // Select the active service (e.g., the first service or pass props for selected service)
-  const currentNewsId = useParams().id; // Assuming the service ID is passed as a route parameter
-  const currentNews = newsDetailsData.find(
-    (service) => service.id === currentNewsId,
-  );
-
+  const params = useParams();
   const router = useRouter();
 
+  // Safely extract and locate news item by ID
+  const currentNewsId = params?.id;
+  const currentNews = newsDetailsData.find((news) => news.id === currentNewsId);
+
   return (
-    <div className="flex flex-col items-center w-full bg-white">
-      <div className="flex w-full items-center justify-start pt-4 max-w-7xl">
+    <div className="flex flex-col items-center w-full bg-white overflow-hidden min-h-screen">
+      {/* Top Action Bar / Back Button */}
+      <div className="flex w-full items-center justify-start pt-6 px-4 sm:px-6 lg:px-8 max-w-7xl">
         <button
           onClick={() => router.back()}
-          className="px-4 py-2 bg-primary text-white font-lato font-bold cursor-pointer hover:bg-secondary transition-colors duration-300"
+          className="px-5 py-2.5 bg-primary text-white font-lato font-bold hover:bg-secondary transition-colors duration-300 rounded-sm cursor-pointer text-sm sm:text-base"
         >
-          Return
+          ← Return
         </button>
       </div>
+
+      {/* News Main Content */}
       <SectionWrapper
         title={currentNews?.title || "News Details"}
         backgroundColor="white"
       >
-        {currentNews?.body ? (
-          <BlockRenderer blocks={currentNews.body as any} />
-        ) : (
-          <p className="text-gray-500">No news details available.</p>
-        )}
+        <div className="w-full">
+          {currentNews?.body ? (
+            <BlockRenderer blocks={currentNews.body as any} />
+          ) : (
+            <div className="flex flex-col items-center justify-center py-16 text-center w-full">
+              <p className="text-gray-500 font-lato text-lg">
+                No news details available.
+              </p>
+              <p className="text-gray-400 font-lato text-sm mt-1">
+                The requested news story or article could not be found.
+              </p>
+            </div>
+          )}
+        </div>
       </SectionWrapper>
     </div>
   );

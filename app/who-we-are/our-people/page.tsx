@@ -1,42 +1,49 @@
 "use client";
-import NewsCard from "@/components/NewsCard";
+
 import PeopleCard from "@/components/people/PeopleCard";
-import SectionWrapper from "@/components/SectionWrapper";
-import { newsData, peopleData } from "@/constants/data";
+import { peopleData } from "@/constants/data";
 import { useState } from "react";
 
+type TabType = "Executive Board" | "Staff" | "Volunteer";
+
 export default function OurPeople() {
-  const [tab, setTab] = useState<"Executive Board" | "Staff" | "Volunteer">(
-    "Executive Board",
-  );
+  const [tab, setTab] = useState<TabType>("Executive Board");
+
+  const tabs: TabType[] = ["Executive Board", "Staff", "Volunteer"];
+
   return (
-    <div className="flex flex-col items-center w-full bg-white">
-      <div className="flex w-full relative items-center justify-center bg-white">
-        <div className="flex flex-col items-start justify-start gap-8 py-16 max-w-7xl w-full text-black">
-          <div className="flex w-full items-center justify-between">
-            <h1 className="text-5xl font-afacad font-bold text-primary">
+    <div className="flex flex-col items-center w-full bg-white overflow-hidden">
+      <div className="flex w-full relative items-center justify-center bg-white px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col items-start justify-start gap-8 py-10 lg:py-16 max-w-7xl w-full text-black">
+          {/* Header & Filter Tabs */}
+          <div className="flex flex-col sm:flex-row w-full items-start sm:items-center justify-between gap-4 border-b border-gray-200 pb-4 sm:pb-0 sm:border-b-0">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-afacad font-bold text-primary">
               Our People
             </h1>
-            <div className="flex gap-2">
-              {["Executive Board", "Staff", "Volunteer"].map((t) => (
+            <div className="flex flex-wrap gap-2 w-full sm:w-auto">
+              {tabs.map((t) => (
                 <button
                   key={t}
-                  className={`px-4 py-2 font-lato font-bold text-lg cursor-pointer ${tab === t ? "bg-primary text-white" : "text-black font-normal border-b-2 border-primary hover:bg-gray-300 transition-colors duration-300"}`}
-                  onClick={() =>
-                    setTab(t as "Executive Board" | "Staff" | "Volunteer")
-                  }
+                  className={`px-3 sm:px-4 py-2 font-lato text-sm sm:text-base lg:text-lg cursor-pointer transition-colors duration-300 ${
+                    tab === t
+                      ? "bg-primary text-white font-bold"
+                      : "text-black font-normal border-b-2 border-primary hover:bg-gray-100"
+                  }`}
+                  onClick={() => setTab(t)}
                 >
                   {t}
                 </button>
               ))}
             </div>
           </div>
-          <div className="grid grid-cols-4 gap-2 w-full">
+
+          {/* Responsive Grid Layout */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full">
             {peopleData
               .filter((person) => person.place === tab)
-              .map((person, index) => (
+              .map((person) => (
                 <PeopleCard
-                  key={index}
+                  key={person.id}
                   id={person.id}
                   image={person.image}
                   name={person.name}
