@@ -9,7 +9,7 @@ export default function PageHeader({
   title: string;
 }) {
   return (
-    <div className="relative flex h-64 w-full items-center justify-center overflow-hidden bg-black sm:h-80 md:h-96 lg:h-[27.5rem]">
+    <div className="relative flex h-64 w-screen left-1/2 -translate-x-1/2 items-center justify-center overflow-hidden bg-black sm:h-80 md:h-96 lg:h-[27.5rem]">
       {/* Background Image */}
       <Image
         src={imageUrl || "/images/school.jpg"}
@@ -31,14 +31,14 @@ export default function PageHeader({
       </div>
 
       {/* Bottom Wave Decorative SVG */}
-      <div className="pointer-events-none absolute bottom-0 left-0 z-30 w-full overflow-hidden leading-none">
+      <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-30 w-full overflow-hidden leading-none">
         <Image
           src="/svg/wave-white.svg"
           alt="header-wave"
           width={1920}
           height={120}
           priority
-          className="block h-auto min-w-full w-full object-fill"
+          className="block h-auto w-full min-w-full object-fill"
         />
       </div>
     </div>
