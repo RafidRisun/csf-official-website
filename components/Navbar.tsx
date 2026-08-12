@@ -55,7 +55,7 @@ export default function Navbar() {
   return (
     <nav className="sticky top-0 z-50 flex w-full flex-col bg-white shadow-md">
       {/* Primary Top Bar */}
-      <div className="mx-auto flex w-full max-w-7xl items-center justify-between">
+      <div className="mx-auto flex w-full max-w-7xl items-center justify-between sm:px-6 lg:px-0">
         {/* Logo */}
         <Link href="/" className="flex items-center">
           <Image
