@@ -68,19 +68,19 @@ export default function Footer() {
         <div className="flex flex-col items-start justify-start gap-3">
           <h3 className="text-lg font-bold text-primary">Quick Links</h3>
           <Link
-            href="/"
+            href="/who-we-are"
             className="text-sm font-light transition-colors hover:underline sm:text-base"
           >
             About Us
           </Link>
           <Link
-            href="/"
+            href="/work-with-us/volunteering"
             className="text-sm font-light transition-colors hover:underline sm:text-base"
           >
             Career
           </Link>
           <Link
-            href="/"
+            href="/donate"
             className="text-sm font-light transition-colors hover:underline sm:text-base"
           >
             Donate
@@ -91,13 +91,13 @@ export default function Footer() {
         <div className="flex flex-col items-start justify-start gap-3">
           <h3 className="text-lg font-bold text-primary">Resources</h3>
           <Link
-            href="/"
+            href="/how-we-work/our-research"
             className="text-sm font-light transition-colors hover:underline sm:text-base"
           >
             Our Research
           </Link>
           <Link
-            href="/"
+            href="/resources"
             className="text-sm font-light transition-colors hover:underline sm:text-base"
           >
             Brochure
