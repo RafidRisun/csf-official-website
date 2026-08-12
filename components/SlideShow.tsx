@@ -76,7 +76,7 @@ export default function SlideShow() {
       </div>
 
       {/* Bottom Wave Decorative SVG */}
-      <div className="absolute bottom-0 left-0 z-30 w-full pointer-events-none">
+      <div className="absolute bottom-0 left-0 z-30 w-full pointer-events-none hidden lg:block">
         <Image
           src="/svg/wave-white.svg"
           alt="slide-show-wave"

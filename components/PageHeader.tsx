@@ -31,7 +31,7 @@ export default function PageHeader({
       </div>
 
       {/* Bottom Wave Decorative SVG */}
-      <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-30 w-full overflow-hidden leading-none">
+      <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-30 w-full overflow-hidden leading-none hidden lg:block">
         <Image
           src="/svg/wave-white.svg"
           alt="header-wave"
