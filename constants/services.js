@@ -178,9 +178,8 @@ export const servicesDetailsData = [
       {
         type: "image",
         src: "/images/gallery/1.jpg",
-        alt: "Young girl wearing an eye patch after receiving cataract surgery.",
-        caption:
-          "Young girl wearing an eye patch after receiving cataract surgery.",
+        alt: "Group Therapy Session.",
+        caption: "Group therapy session for children with cerebral palsy.",
       },
       {
         type: "paragraph",
