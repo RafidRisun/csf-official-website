@@ -85,7 +85,7 @@ export default function HowWeWork() {
       </SectionWrapper>
 
       {/* Our Approach Hero Banner */}
-      <div className="flex w-full items-center justify-center relative bg-black px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <div className="flex w-full items-center justify-center relative bg-black px-4 sm:px-6 lg:px-4 py-16 sm:py-24">
         <Image
           src="/images/momandson.jpg"
           alt="Mother and child"
@@ -108,7 +108,7 @@ export default function HowWeWork() {
       </div>
 
       {/* Pillar Feature Grid (Service, Inclusion, Research) */}
-      <div className="flex w-full relative items-center justify-center px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
+      <div className="flex w-full relative items-center justify-center px-4 sm:px-6 lg:px-4 py-10 sm:py-16">
         <div className="flex flex-col items-start justify-start max-w-7xl w-full text-black">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-2 w-full">
             {/* Service Block */}

@@ -35,7 +35,7 @@ export default function SectionWrapper({
     <section
       className={`relative flex w-full items-center justify-center ${currentBgClass}`}
     >
-      <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-start gap-4 sm:gap-6 lg:gap-8 py-8  sm:py-12 lg:py-16 sm:px-6 lg:px-0 text-black">
+      <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-start gap-4 sm:gap-6 lg:gap-8 py-8  sm:py-12 lg:py-16 sm:px-6 lg:px-4 text-black">
         {title && (
           <h1
             className={`font-afacad text-2xl font-bold sm:text-3xl md:text-4xl lg:text-5xl ${currentTitleColorClass}`}
