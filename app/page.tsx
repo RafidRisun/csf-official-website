@@ -109,7 +109,7 @@ export default function Home() {
         </div>
 
         {/* Wave Red Divider */}
-        <div className="w-full overflow-hidden leading-none">
+        <div className="hidden md:block w-full overflow-hidden leading-none">
           <Image
             src="/svg/wave-red.svg"
             alt="divider"
