@@ -139,7 +139,7 @@ export default function Home() {
         </SectionWrapper>
 
         {/* Wave Red Flipped Divider */}
-        <div className="w-full overflow-hidden leading-none bg-black hidden lg:block">
+        <div className="w-full overflow-hidden leading-none hidden lg:block">
           <Image
             src="/svg/wave-red-flipped.svg"
             alt="divider"
