@@ -46,7 +46,7 @@ export default function Home() {
         {/* Cores Section */}
         <div className="relative flex w-full items-center justify-center">
           <div className="flex w-full max-w-7xl flex-col items-start justify-start gap-8 py-10 text-black md:py-16 px-4 sm:px-6 lg:px-4">
-            <h1 className="z-10 font-afacad text-3xl font-bold text-primary sm:text-4xl md:text-5xl">
+            <h1 className="z-10 font-afacad text-2xl font-bold text-primary sm:text-4xl md:text-5xl">
               Together for Children, Together for Change
             </h1>
 
