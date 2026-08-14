@@ -19,7 +19,7 @@ export default function SlideShow() {
   }, []);
 
   return (
-    <div className="relative w-full overflow-hidden bg-black min-h-[500px] sm:min-h-[600px] h-[calc(100vh-160px)] md:h-[calc(100vh-280px)]">
+    <div className="relative w-full overflow-hidden bg-black min-h-[300px] h-[55vh] sm:min-h-[600px] md:h-[calc(100vh-280px)]">
       {/* Background Images */}
       {slideImages.map((src, index) => (
         <Image
@@ -35,22 +35,22 @@ export default function SlideShow() {
       ))}
 
       {/* Dark overlay gradient to ensure text contrast across viewports */}
-      <div className="absolute inset-0 z-15 bg-gradient-to-t from-black/60 via-black/30 to-black/40 lg:bg-none" />
+      <div className="absolute inset-0 z-15 bg-gradient-to-t from-black/70 via-black/40 to-black/50 lg:bg-none" />
 
       {/* Hero Content Overlay */}
       <div className="absolute inset-0 z-20 flex w-full items-center justify-center">
-        <div className="mx-auto flex h-full w-full max-w-7xl flex-col items-start justify-center p-4 sm:p-8 lg:p-12">
-          <div className="flex flex-col items-start justify-center gap-6 sm:gap-10 md:gap-16">
+        <div className="mx-auto flex h-full w-full max-w-7xl flex-col items-start justify-center p-5 sm:p-8 lg:p-12">
+          <div className="flex flex-col items-start justify-center gap-4 sm:gap-10 md:gap-16">
             {/* Headlines Group */}
             <div className="flex flex-col gap-1 sm:gap-2">
               <h3 className="font-roboto text-2xl font-bold text-primary sm:text-4xl md:text-5xl lg:text-6xl">
                 CSF Global
               </h3>
               <div className="flex flex-col gap-0">
-                <h1 className="font-afacad text-3xl font-medium leading-tight text-white sm:text-5xl md:text-7xl lg:text-8xl">
+                <h1 className="font-afacad text-4xl font-medium leading-tight text-white sm:text-5xl md:text-7xl lg:text-8xl">
                   Enabling Children
                 </h1>
-                <h1 className="font-afacad text-3xl font-medium leading-tight text-white sm:text-5xl md:text-7xl lg:text-8xl">
+                <h1 className="font-afacad text-4xl font-medium leading-tight text-white sm:text-5xl md:text-7xl lg:text-8xl">
                   Empowering People
                 </h1>
               </div>
@@ -60,13 +60,13 @@ export default function SlideShow() {
             <div className="flex flex-wrap items-center gap-3 sm:gap-4">
               <Link
                 href="/how-we-work/our-services"
-                className="bg-primary px-5 py-2.5 text-sm font-normal text-white transition-colors duration-300 hover:bg-secondary sm:px-6 sm:py-3 sm:text-lg"
+                className="bg-primary px-5 py-2.5 text-base font-normal text-white transition-colors duration-300 hover:bg-secondary sm:px-6 sm:py-3 sm:text-lg"
               >
                 Services
               </Link>
               <Link
                 href="/donate"
-                className="bg-black px-5 py-2.5 text-sm font-normal text-white transition-colors duration-300 hover:bg-primary sm:px-6 sm:py-3 sm:text-lg"
+                className="bg-black px-5 py-2.5 text-base font-normal text-white transition-colors duration-300 hover:bg-primary sm:px-6 sm:py-3 sm:text-lg"
               >
                 Donate
               </Link>

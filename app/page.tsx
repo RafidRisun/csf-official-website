@@ -151,7 +151,7 @@ export default function Home() {
         </div>
 
         {/* Our Services Section */}
-        <SectionWrapper title="Our Services" backgroundColor="grey">
+        {/* <SectionWrapper title="Our Services" backgroundColor="grey">
           <div className="grid w-full grid-cols-2 gap-2 lg:grid-cols-4">
             {servicesData.map((service, index) => (
               <ServicesCard
@@ -161,6 +161,26 @@ export default function Home() {
                 title={service.title}
                 description={service.description}
               />
+            ))}
+          </div>
+        </SectionWrapper> */}
+
+        <SectionWrapper title="Our Services" backgroundColor="grey">
+          {/* Horizontal scroll container on mobile, Grid on md+ screens */}
+          <div className="flex overflow-x-auto snap-x snap-mandatory [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 lg:grid-cols-4 gap-2 w-full pb-2 md:pb-0">
+            {servicesData.map((service, index) => (
+              <div
+                key={service.id}
+                className="w-[280px] min-w-[280px] snap-start flex-shrink-0 md:w-full md:min-w-0 md:flex-shrink"
+              >
+                <ServicesCard
+                  key={index}
+                  id={service.id}
+                  image={service.image}
+                  title={service.title}
+                  description={service.description}
+                />
+              </div>
             ))}
           </div>
         </SectionWrapper>
@@ -182,7 +202,7 @@ export default function Home() {
         </div>
 
         {/* News & Stories Section */}
-        <SectionWrapper title="News & Stories" backgroundColor="grey">
+        {/* <SectionWrapper title="News & Stories" backgroundColor="grey">
           <div className="grid w-full grid-cols-2 gap-2 lg:grid-cols-4">
             {newsData.slice(0, 4).map((news, index) => (
               <NewsCard
@@ -201,6 +221,37 @@ export default function Home() {
             >
               View All News
             </Link>
+          </div>
+        </SectionWrapper> */}
+
+        <SectionWrapper title="Our Network" backgroundColor="grey">
+          <div className="flex flex-col gap-4 w-full">
+            {/* Horizontal scroll container on mobile, Grid on md+ screens */}
+            <div className="flex overflow-x-auto snap-x snap-mandatory [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 lg:grid-cols-4 gap-2 w-full pb-2 md:pb-0">
+              {newsData.slice(0, 4).map((news, index) => (
+                <div
+                  key={news.id}
+                  className="w-[280px] min-w-[280px] snap-start flex-shrink-0 md:w-full md:min-w-0 md:flex-shrink"
+                >
+                  <NewsCard
+                    key={index}
+                    id={news.id}
+                    image={news.image}
+                    date={news.date}
+                    title={news.title}
+                  />
+                </div>
+              ))}
+            </div>
+
+            <div className="flex w-full items-center justify-end">
+              <Link
+                href="/how-we-work/news-stories"
+                className="px-6 py-3 bg-primary text-white font-normal text-base sm:text-lg hover:bg-secondary transition-colors duration-300"
+              >
+                See All News and Stories →
+              </Link>
+            </div>
           </div>
         </SectionWrapper>
 

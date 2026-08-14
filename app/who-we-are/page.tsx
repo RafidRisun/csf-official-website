@@ -270,17 +270,23 @@ export default function WhoWeAre() {
 
       {/* Our Network Section */}
       <SectionWrapper title="Our Network" backgroundColor="grey">
-        <div className="flex flex-col gap-6 w-full">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 w-full">
+        <div className="flex flex-col gap-4 w-full">
+          {/* Horizontal scroll container on mobile, Grid on md+ screens */}
+          <div className="flex overflow-x-auto snap-x snap-mandatory [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 lg:grid-cols-4 gap-2 w-full pb-2 md:pb-0">
             {networksData.slice(0, 4).map((network) => (
-              <NetworkCard
+              <div
                 key={network.id}
-                id={network.id}
-                title={network.title}
-                description={network.description}
-              />
+                className="w-[280px] min-w-[280px] snap-start flex-shrink-0 md:w-full md:min-w-0 md:flex-shrink"
+              >
+                <NetworkCard
+                  id={network.id}
+                  title={network.title}
+                  description={network.description}
+                />
+              </div>
             ))}
           </div>
+
           <div className="flex w-full items-center justify-end">
             <Link
               href="/who-we-are/our-network"

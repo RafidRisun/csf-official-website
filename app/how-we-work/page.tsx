@@ -48,39 +48,54 @@ export default function HowWeWork() {
 
       {/* Our Services */}
       <SectionWrapper title="Our Services" backgroundColor="grey">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
-          {servicesData.map((service) => (
-            <ServicesCard
+        {/* Horizontal scroll container on mobile, Grid on md+ screens */}
+        <div className="flex overflow-x-auto snap-x snap-mandatory [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 lg:grid-cols-4 gap-2 w-full pb-2 md:pb-0">
+          {servicesData.map((service, index) => (
+            <div
               key={service.id}
-              id={service.id}
-              image={service.image}
-              title={service.title}
-              description={service.description}
-            />
+              className="w-[280px] min-w-[280px] snap-start flex-shrink-0 md:w-full md:min-w-0 md:flex-shrink"
+            >
+              <ServicesCard
+                key={index}
+                id={service.id}
+                image={service.image}
+                title={service.title}
+                description={service.description}
+              />
+            </div>
           ))}
         </div>
       </SectionWrapper>
 
       {/* News & Stories */}
-      <SectionWrapper title="News & Stories" backgroundColor="grey">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
-          {newsData.slice(0, 4).map((news) => (
-            <NewsCard
-              key={news.id}
-              id={news.id}
-              image={news.image}
-              date={news.date}
-              title={news.title}
-            />
-          ))}
-        </div>
-        <div className="flex w-full items-center justify-end mt-4">
-          <Link
-            href="/how-we-work/news-stories"
-            className="px-5 sm:px-6 py-2.5 sm:py-3 bg-primary text-white font-normal text-base sm:text-lg hover:bg-secondary transition-colors duration-300"
-          >
-            View All News
-          </Link>
+      <SectionWrapper title="Our Network" backgroundColor="grey">
+        <div className="flex flex-col gap-4 w-full">
+          {/* Horizontal scroll container on mobile, Grid on md+ screens */}
+          <div className="flex overflow-x-auto snap-x snap-mandatory [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 lg:grid-cols-4 gap-2 w-full pb-2 md:pb-0">
+            {newsData.slice(0, 4).map((news, index) => (
+              <div
+                key={news.id}
+                className="w-[280px] min-w-[280px] snap-start flex-shrink-0 md:w-full md:min-w-0 md:flex-shrink"
+              >
+                <NewsCard
+                  key={index}
+                  id={news.id}
+                  image={news.image}
+                  date={news.date}
+                  title={news.title}
+                />
+              </div>
+            ))}
+          </div>
+
+          <div className="flex w-full items-center justify-end">
+            <Link
+              href="/how-we-work/news-stories"
+              className="px-6 py-3 bg-primary text-white font-normal text-base sm:text-lg hover:bg-secondary transition-colors duration-300"
+            >
+              See All News and Stories →
+            </Link>
+          </div>
         </div>
       </SectionWrapper>
 
@@ -206,15 +221,19 @@ export default function HowWeWork() {
           accelerates physical development, and empowers children to transition
           seamlessly into mainstream schools and active community life.
         </p>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 w-full items-stretch">
+        <div className="flex overflow-x-auto snap-x snap-mandatory [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4 w-full pb-2 md:pb-0">
           {researchData.slice(0, 4).map((research) => (
-            <ResearchCard
+            <div
               key={research.id}
-              id={research.id}
-              image={research.image}
-              title={research.title}
-              description={research.description}
-            />
+              className="w-[280px] min-w-[280px] snap-start flex-shrink-0 md:w-full md:min-w-0 md:flex-shrink"
+            >
+              <ResearchCard
+                id={research.id}
+                image={research.image}
+                title={research.title}
+                description={research.description}
+              />
+            </div>
           ))}
         </div>
         <div className="flex w-full items-center justify-end mt-4">

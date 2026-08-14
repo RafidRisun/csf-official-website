@@ -8,7 +8,7 @@ export default function OurNetwork() {
   return (
     <div className="flex flex-col items-center w-full bg-white overflow-hidden">
       <SectionWrapper title="Our Network" backgroundColor="grey">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-2 w-full items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-2 w-full items-stretch">
           {networksData.map((service) => (
             <NetworkCard
               key={service.id}
