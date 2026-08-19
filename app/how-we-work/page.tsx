@@ -68,7 +68,7 @@ export default function HowWeWork() {
       </SectionWrapper>
 
       {/* News & Stories */}
-      <SectionWrapper title="Our Network" backgroundColor="grey">
+      <SectionWrapper title="News & Stories" backgroundColor="grey">
         <div className="flex flex-col gap-4 w-full">
           {/* Horizontal scroll container on mobile, Grid on md+ screens */}
           <div className="flex overflow-x-auto snap-x snap-mandatory [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 lg:grid-cols-4 gap-2 w-full pb-2 md:pb-0">
