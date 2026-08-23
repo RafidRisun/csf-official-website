@@ -162,7 +162,7 @@ export default function Home() {
               community inclusion.
             </p>
             <Link
-              href="/how-we-work/our-services"
+              href="/what-we-do/our-services"
               className="hidden border-b-2 border-primary pb-1 font-afacad text-sm font-bold uppercase tracking-[0.14em] text-secondary transition-colors hover:text-primary sm:block"
             >
               View all services
@@ -179,7 +179,7 @@ export default function Home() {
             ))}
           </div>
           <Link
-            href="/how-we-work/our-services"
+            href="/what-we-do/our-services"
             className="w-full bg-secondary px-6 py-3 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-primary sm:hidden"
           >
             View all services
@@ -228,7 +228,7 @@ export default function Home() {
           </div>
           <div className="flex justify-start sm:justify-end">
             <Link
-              href="/how-we-work/news-stories"
+              href="/what-we-do/news-stories"
               className="bg-primary px-6 py-3 font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-secondary"
             >
               See all news & stories →

@@ -5,94 +5,223 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
+type NavItem = {
+  href: string;
+  label: string;
+  children?: Array<{ href: string; label: string }>;
+};
+
 export default function Navbar() {
   const pathname = usePathname();
+  const [desktopSubmenuOpen, setDesktopSubmenuOpen] = useState<string | null>(
+    null,
+  );
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileSubmenuOpen, setMobileSubmenuOpen] = useState<string | null>(
+    null,
+  );
 
-  const navLinks = [
+  const navLinks: NavItem[] = [
     { href: "/", label: "Home" },
-    { href: "/who-we-are", label: "Who We Are" },
-    { href: "/how-we-work", label: "How We Work" },
-    { href: "/work-with-us", label: "Work With Us" },
+    {
+      href: "/who-we-are",
+      label: "Who We Are",
+      children: [
+        { href: "/who-we-are/our-people", label: "Our People" },
+        { href: "/who-we-are/our-history", label: "Our History" },
+        { href: "/who-we-are/where-we-work", label: "Where We Work" },
+        { href: "/who-we-are/our-network", label: "Our Network" },
+      ],
+    },
+    {
+      href: "/what-we-do",
+      label: "What We Do",
+      children: [
+        { href: "/what-we-do/our-services", label: "Our Services" },
+        { href: "/what-we-do/news-stories", label: "News & Stories" },
+        { href: "/what-we-do/our-research", label: "Our Research" },
+        { href: "/what-we-do/assistive-devices", label: "Assistive Devices" },
+      ],
+    },
+    {
+      href: "/work-with-us",
+      label: "Work With Us",
+      children: [
+        { href: "/donate", label: "Donate" },
+        { href: "/work-with-us/volunteering", label: "Volunteer" },
+        { href: "/work-with-us/internship", label: "Internship" },
+      ],
+    },
     { href: "/resources", label: "Resources" },
   ];
 
-  const aboutUsLinks = [
-    { href: "/who-we-are/our-people", label: "Our People" },
-    { href: "/who-we-are/our-history", label: "Our History" },
-    { href: "/who-we-are/where-we-work", label: "Where We Work" },
-    { href: "/who-we-are/our-network", label: "Our Network" },
+  const socialLinks = [
+    {
+      href: "https://www.facebook.com/csfglobal/",
+      label: "Facebook",
+      mark: "f",
+    },
+    {
+      href: "https://www.instagram.com/csfglobal/",
+      label: "Instagram",
+      mark: "ig",
+    },
+    {
+      href: "https://www.youtube.com/@csfglobal9926",
+      label: "YouTube",
+      mark: "▶",
+    },
+    {
+      href: "https://www.linkedin.com/company/csf-global",
+      label: "LinkedIn",
+      mark: "in",
+    },
   ];
 
-  const howWeWorkLinks = [
-    { href: "/how-we-work/our-services", label: "Our Services" },
-    { href: "/how-we-work/news-stories", label: "News & Stories" },
-    { href: "/how-we-work/our-research", label: "Our Research" },
-    { href: "/how-we-work/assistive-devices", label: "Assistive Devices" },
-  ];
-
-  const workWithUsLinks = [
-    { href: "/donate", label: "Donate" },
-    { href: "/work-with-us/volunteering", label: "Volunteer" },
-    { href: "/work-with-us/internship", label: "Internship" },
-  ];
-
-  // Helper to get active secondary links based on pathname
-  const getActiveSubLinks = () => {
-    if (pathname.includes("who-we-are")) return aboutUsLinks;
-    if (pathname.includes("how-we-work")) return howWeWorkLinks;
-    if (pathname.includes("work-with-us")) return workWithUsLinks;
-    return null;
+  const closeMobileMenu = () => {
+    setMobileMenuOpen(false);
+    setMobileSubmenuOpen(null);
   };
 
-  const activeSubLinks = getActiveSubLinks();
-
   return (
-    <nav className="sticky top-0 z-50 flex w-full flex-col border-b border-black/15 border-t-4 border-t-primary bg-white">
+    <nav className="sticky top-0 z-50 flex w-full flex-col border-b border-black/15 bg-white">
       {/* Primary Top Bar */}
-      <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-4">
+      <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:h-28 lg:px-4">
         {/* Logo */}
-        <Link href="/" className="flex items-center" aria-label="CSF Global home">
+        <Link
+          href="/"
+          className="flex h-full items-center self-stretch"
+          aria-label="CSF Global home"
+        >
           <Image
             src="/logo.png"
             alt="CSF Logo"
             width={200}
             height={200}
             priority
-            className="h-14 w-auto object-contain sm:h-16"
+            className="h-full w-auto object-contain"
           />
         </Link>
 
-        {/* Desktop Primary Nav */}
-        <div className="hidden h-full items-center justify-center font-afacad text-black lg:flex">
-          {navLinks.map(({ href, label }) => {
-            const isActive =
-              href === "/" ? pathname === "/" : pathname.startsWith(href);
-            return (
+        <div className="hidden h-full flex-1 flex-col items-end lg:flex">
+          {/* Desktop Utility Row */}
+          <div className="flex h-8 w-full items-stretch justify-end font-lato text-gray-700">
+            {socialLinks.map(({ href, label, mark }) => (
               <Link
-                key={href}
+                key={label}
                 href={href}
-                className={`flex h-full items-center justify-center px-3 text-xs font-bold uppercase tracking-[0.1em] transition-colors duration-300 hover:bg-primary hover:text-white xl:px-5 xl:text-sm ${
-                  isActive ? "bg-black text-white" : ""
-                }`}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`CSF Global on ${label}`}
+                className="flex h-full items-center gap-1.5 border-l border-white/15 px-3 text-[10px] font-bold uppercase tracking-[0.1em] transition-colors hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:outline-none"
               >
-                {label}
+                <span
+                  aria-hidden="true"
+                  className="min-w-3.5 text-center text-[11px] font-black lowercase leading-none"
+                >
+                  {mark}
+                </span>
+                <span className="hidden xl:inline">{label}</span>
               </Link>
-            );
-          })}
-          <Link
-            href="/donate"
-            className="ml-3 bg-primary px-5 py-3 text-xs font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-black xl:ml-5 xl:text-sm"
-          >
-            Donate
-          </Link>
+            ))}
+            <Link
+              href="/what-we-do/news-stories"
+              className="flex h-full items-center bg-primary px-4 text-[10px] font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black focus-visible:outline-none xl:px-5"
+            >
+              News &amp; Events →
+            </Link>
+          </div>
+
+          {/* Desktop Primary Nav */}
+          <div className="flex min-h-0 flex-1 items-center justify-center font-lato text-black">
+            {navLinks.map(({ href, label, children }) => {
+              const isActive =
+                href === "/" ? pathname === "/" : pathname.startsWith(href);
+              const isSubmenuOpen = desktopSubmenuOpen === href;
+
+              return (
+                <div
+                  key={href}
+                  onMouseEnter={() => children && setDesktopSubmenuOpen(href)}
+                  onMouseLeave={() => children && setDesktopSubmenuOpen(null)}
+                  onFocus={() => children && setDesktopSubmenuOpen(href)}
+                  onBlur={(event) => {
+                    if (!event.currentTarget.contains(event.relatedTarget)) {
+                      setDesktopSubmenuOpen(null);
+                    }
+                  }}
+                  className="relative flex h-full items-center"
+                >
+                  <Link
+                    href={href}
+                    aria-haspopup={children ? "true" : undefined}
+                    aria-expanded={children ? isSubmenuOpen : undefined}
+                    onClick={() => setDesktopSubmenuOpen(null)}
+                    className={`flex h-full items-center justify-center gap-2 px-3 text-xs font-regular uppercase tracking-[0.1em] transition-colors duration-300 hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:text-white focus-visible:outline-none xl:px-5 xl:text-sm ${
+                      isActive ? "bg-black text-white" : ""
+                    }`}
+                  >
+                    {label}
+                    {children && (
+                      <svg
+                        viewBox="0 0 12 8"
+                        aria-hidden="true"
+                        className={`h-2 w-3 transition-transform duration-200 ${
+                          isSubmenuOpen ? "rotate-180" : ""
+                        }`}
+                      >
+                        <path
+                          d="M1 1.25 6 6.25l5-5"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="1.5"
+                        />
+                      </svg>
+                    )}
+                  </Link>
+
+                  {children && (
+                    <div
+                      aria-label={`${label} submenu`}
+                      className={`absolute left-0 top-full z-50 min-w-64 border-t-4 border-primary bg-white transition-[opacity,transform,visibility] duration-200 ${
+                        isSubmenuOpen
+                          ? "pointer-events-auto visible translate-y-0 opacity-100"
+                          : "pointer-events-none invisible translate-y-2 opacity-0"
+                      }`}
+                    >
+                      {children.map((child) => {
+                        const isChildActive = pathname.startsWith(child.href);
+
+                        return (
+                          <Link
+                            key={child.href}
+                            href={child.href}
+                            onClick={() => setDesktopSubmenuOpen(null)}
+                            className={`block border-b border-white/15 px-5 py-4 text-sm font-regular uppercase tracking-[0.09em] text-black transition-colors last:border-b-0 hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:outline-none ${
+                              isChildActive ? "bg-primary text-white" : ""
+                            }`}
+                          >
+                            {child.label}
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
         </div>
 
         {/* Mobile / Tablet Hamburger Button */}
         <div className="flex items-center lg:hidden">
           <button
             type="button"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            onClick={() => {
+              const nextMenuState = !mobileMenuOpen;
+              setMobileMenuOpen(nextMenuState);
+              if (!nextMenuState) setMobileSubmenuOpen(null);
+            }}
             className="inline-flex items-center justify-center border border-black p-2 text-black transition-colors hover:border-primary hover:bg-primary hover:text-white focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             aria-expanded={mobileMenuOpen}
             aria-label="Toggle Navigation Menu"
@@ -130,60 +259,108 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Universal Secondary Sub-Nav Bar (Visible on Desktop AND Mobile) */}
-      {activeSubLinks && (
-        <div className="w-full border-t border-black/10 bg-[#f5f5f5]">
-          <div className="no-scrollbar mx-auto flex h-12 w-full max-w-7xl items-center justify-start overflow-x-auto px-4 font-afacad text-black sm:h-14 sm:px-6 lg:justify-end lg:px-4">
-            <div className="flex h-full items-center">
-              {activeSubLinks.map(({ href, label }) => {
-                const isActive = pathname.startsWith(href);
-                return (
-                  <Link
-                    key={href}
-                    href={href}
-                    className={`flex h-full shrink-0 items-center justify-center whitespace-nowrap px-3 text-xs font-bold uppercase tracking-[0.08em] transition-colors duration-300 hover:bg-primary hover:text-white sm:px-5 sm:text-sm ${
-                      isActive ? "bg-primary text-white" : ""
-                    }`}
-                  >
-                    {label}
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
-        </div>
-      )}
-
       {/* Mobile Main Navigation Drawer */}
       {mobileMenuOpen && (
         <div className="border-t border-black bg-white lg:hidden">
-          <div className="space-y-px bg-black px-4 py-4 font-afacad">
-            {navLinks.map(({ href, label }) => {
+          <div className="space-y-px bg-black px-4 py-4 font-lato">
+            <div className="mb-3 flex items-stretch">
+              {socialLinks.map(({ href, label, mark }) => (
+                <Link
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`CSF Global on ${label}`}
+                  className="flex h-11 w-11 items-center justify-center border-r border-white/15 bg-secondary text-white transition-colors hover:bg-primary"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="text-xs font-black lowercase leading-none"
+                  >
+                    {mark}
+                  </span>
+                </Link>
+              ))}
+              <Link
+                href="/what-we-do/news-stories"
+                onClick={closeMobileMenu}
+                className="flex flex-1 items-center justify-center bg-primary px-3 text-center text-xs font-bold uppercase tracking-[0.1em] text-white transition-colors hover:bg-white hover:text-black"
+              >
+                News &amp; Events →
+              </Link>
+            </div>
+            {navLinks.map(({ href, label, children }) => {
               const isActive =
                 href === "/" ? pathname === "/" : pathname.startsWith(href);
+              const isSubmenuOpen = mobileSubmenuOpen === href;
 
               return (
-                <Link
-                  key={href}
-                  href={href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`block px-4 py-3 text-sm font-bold uppercase tracking-[0.1em] transition-colors ${
-                    isActive
-                      ? "bg-black text-white"
-                      : "bg-white text-black hover:bg-primary hover:text-white"
-                  }`}
-                >
-                  {label}
-                </Link>
+                <div key={href}>
+                  <div
+                    className={`flex ${isActive ? "bg-primary" : "bg-white"}`}
+                  >
+                    <Link
+                      href={href}
+                      onClick={closeMobileMenu}
+                      className={`flex flex-1 items-center px-4 py-3 text-sm font-bold uppercase tracking-[0.1em] transition-colors ${
+                        isActive
+                          ? "text-white"
+                          : "text-black hover:bg-primary hover:text-white"
+                      }`}
+                    >
+                      {label}
+                    </Link>
+                    {children && (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setMobileSubmenuOpen(isSubmenuOpen ? null : href)
+                        }
+                        aria-expanded={isSubmenuOpen}
+                        aria-label={`${isSubmenuOpen ? "Close" : "Open"} ${label} submenu`}
+                        className={`flex w-12 items-center justify-center border-l transition-colors ${
+                          isActive
+                            ? "border-white/30 text-white"
+                            : "border-black/15 text-black hover:bg-primary hover:text-white"
+                        }`}
+                      >
+                        <svg
+                          viewBox="0 0 12 8"
+                          aria-hidden="true"
+                          className={`h-2 w-3 transition-transform duration-200 ${
+                            isSubmenuOpen ? "rotate-180" : ""
+                          }`}
+                        >
+                          <path
+                            d="M1 1.25 6 6.25l5-5"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="1.5"
+                          />
+                        </svg>
+                      </button>
+                    )}
+                  </div>
+
+                  {children && isSubmenuOpen && (
+                    <div className="border-l-4 border-primary bg-secondary py-1">
+                      {children.map((child) => (
+                        <Link
+                          key={child.href}
+                          href={child.href}
+                          onClick={closeMobileMenu}
+                          className={`block border-b border-white/10 px-6 py-3 text-xs font-bold uppercase tracking-[0.1em] text-white transition-colors last:border-b-0 hover:bg-primary ${
+                            pathname.startsWith(child.href) ? "bg-primary" : ""
+                          }`}
+                        >
+                          {child.label}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                </div>
               );
             })}
-            <Link
-              href="/donate"
-              onClick={() => setMobileMenuOpen(false)}
-              className="mt-3 block bg-primary px-4 py-3 text-center text-sm font-bold uppercase tracking-[0.1em] text-white transition-colors hover:bg-black"
-            >
-              Donate
-            </Link>
           </div>
         </div>
       )}

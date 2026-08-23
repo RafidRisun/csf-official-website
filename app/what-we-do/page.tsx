@@ -23,7 +23,7 @@ const approachPillars = [
   {
     number: "01",
     title: "Research",
-    image: "/images/how-we-work/research.jpg",
+    image: "/images/what-we-do/research.jpg",
     alt: "Research work in a community",
     description:
       "Population-based data shows where systems fail children. We use that evidence to develop practical methods, international guidance, and national surveillance tools.",
@@ -32,7 +32,7 @@ const approachPillars = [
   {
     number: "02",
     title: "Service",
-    image: "/images/how-we-work/therapy.jpg",
+    image: "/images/what-we-do/therapy.jpg",
     alt: "A child taking part in therapy",
     description:
       "Mobile diagnostics, specialist treatment, surgery, therapy, nutrition support, and assistive devices bring immediate care closer to hard-to-reach families.",
@@ -41,7 +41,7 @@ const approachPillars = [
   {
     number: "03",
     title: "Community Inclusion",
-    image: "/images/how-we-work/social-inclusion.JPG",
+    image: "/images/what-we-do/social-inclusion.JPG",
     alt: "Children participating in a social inclusion activity",
     description:
       "Inclusive education, parent groups, home-based therapy, and trained local volunteers help children participate in school, family, and community life.",
@@ -55,7 +55,7 @@ export default function HowWeWork() {
       <PageHeader
         imageUrl="/images/group-therapy.jpg"
         imagePosition="center 52%"
-        title="How We Work"
+        title="What We Do"
         eyebrow="Our integrated model"
         chapter="02"
         description="Research, service delivery, and community inclusion working as one continuous cycle."
@@ -146,7 +146,7 @@ export default function HowWeWork() {
         </div>
 
         <Link
-          href="/how-we-work/our-services"
+          href="/what-we-do/our-services"
           className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-secondary sm:w-fit sm:self-end"
         >
           Explore all services →
@@ -177,7 +177,7 @@ export default function HowWeWork() {
         </div>
 
         <Link
-          href="/how-we-work/news-stories"
+          href="/what-we-do/news-stories"
           className="w-full bg-secondary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-primary sm:w-fit sm:self-end"
         >
           See all news & stories →
@@ -327,7 +327,7 @@ export default function HowWeWork() {
         </div>
 
         <Link
-          href="/how-we-work/our-research"
+          href="/what-we-do/our-research"
           className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-secondary sm:w-fit sm:self-end"
         >
           View all research →
@@ -353,7 +353,7 @@ export default function HowWeWork() {
         </div>
 
         <Link
-          href="/how-we-work/assistive-devices"
+          href="/what-we-do/assistive-devices"
           className="w-full bg-secondary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-primary sm:w-fit sm:self-end"
         >
           Explore assistive devices →

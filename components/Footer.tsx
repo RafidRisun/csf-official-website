@@ -101,7 +101,7 @@ export default function Footer() {
         <div className="flex flex-col items-start justify-start gap-3">
           <h3 className="font-afacad text-lg font-bold text-primary">Resources</h3>
           <Link
-            href="/how-we-work/our-research"
+            href="/what-we-do/our-research"
             className="text-sm font-light transition-colors hover:underline sm:text-base"
           >
             Our Research

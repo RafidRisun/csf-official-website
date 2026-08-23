@@ -25,7 +25,7 @@ export default function SlideShow() {
   return (
     <section
       aria-label="CSF Global introduction"
-      className="relative isolate flex min-h-[600px] w-full items-center overflow-hidden bg-black sm:min-h-[640px] lg:h-[calc(100svh-84px)] lg:min-h-[620px] lg:max-h-[780px]"
+      className="relative isolate flex min-h-[600px] w-full items-center overflow-hidden bg-black sm:min-h-[640px] lg:h-[calc(100svh-117px)] lg:min-h-[620px] lg:max-h-[780px]"
     >
       {slideImages.map((src, index) => (
         <Image
@@ -65,7 +65,7 @@ export default function SlideShow() {
 
           <div className="mt-7 flex flex-col gap-3 min-[420px]:flex-row sm:mt-9">
             <Link
-              href="/how-we-work/our-services"
+              href="/what-we-do/our-services"
               className="bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-secondary"
             >
               Explore our work →
