@@ -1,327 +1,407 @@
 "use client";
 
-import Image from "next/image";
-import Link from "next/link";
+import Counter from "@/components/Counter";
 import InteractiveMap from "@/components/InteractiveMap";
 import NetworkCard from "@/components/NetworkCard";
 import PageHeader from "@/components/PageHeader";
 import SectionWrapper from "@/components/SectionWrapper";
 import { networksData, partners } from "@/constants/data";
-import Counter from "@/components/Counter";
+import Image from "next/image";
+import Link from "next/link";
 
 const statsData = [
   {
     target: 5000,
     suffix: "+",
-    label: "CHILDREN WITH CP REGISTERED",
+    label: "Children with CP registered",
   },
   {
     target: 1250,
     suffix: "+",
-    label: "FAMILIES PARTICIPATED IN REHABILITATION TRAINING",
+    label: "Families in rehabilitation training",
   },
   {
     target: 25000,
     suffix: "+",
-    label: "CHILDREN SCREENED",
+    label: "Children screened",
   },
   {
     target: 100,
     suffix: "%",
-    label: "EVIDENCE-BASED PROGRAMS",
+    label: "Evidence-based programs",
   },
+];
+
+const countries = [
+  ["BD", "Bangladesh", "Programs & research"],
+  ["NP", "Nepal", "Regional collaboration"],
+  ["ID", "Indonesia", "Knowledge exchange"],
+  ["AU", "Australia", "Research partnership"],
+];
+
+const peopleRoles = [
+  ["01", "Public health", "Evidence that identifies unmet need"],
+  ["02", "Clinical care", "Treatment close to communities"],
+  ["03", "Local leadership", "Change that continues after we leave"],
 ];
 
 export default function WhoWeAre() {
   return (
-    <div className="flex w-full flex-col items-center bg-white overflow-hidden">
-      <PageHeader imageUrl="/images/school.jpg" title="Who We Are" />
+    <div className="flex w-full flex-col items-center overflow-hidden bg-white">
+      <PageHeader
+        imageUrl="/images/school.jpg"
+        imagePosition="center 42%"
+        title="Who We Are"
+        eyebrow="About CSF Global"
+        chapter="01"
+        description="Research-led, community-rooted, and committed to disability inclusion since 2000."
+        highlights={[
+          "Independent since 2000",
+          "Research into action",
+          "Children & families first",
+        ]}
+      />
 
-      {/* Stats Section */}
-      <div className="flex w-full max-w-7xl flex-col items-center justify-center gap-8 py-10 px-4 sm:px-6 lg:px-8 lg:py-16 text-black">
-        {/* Animated Statistics Grid */}
-        <div className="grid grid-cols-2 gap-6 w-full lg:grid-cols-4 lg:gap-4 px-2 sm:px-6">
-          {statsData.map((stat, index) => (
-            <div
-              key={index}
-              className="flex flex-col items-center justify-center gap-2 text-center"
-            >
-              <h1 className="font-lato text-3xl sm:text-4xl lg:text-5xl font-extrabold text-primary">
-                <Counter
-                  end={stat.target}
-                  suffix={stat.suffix}
-                  duration={2200}
-                />
-              </h1>
-              <h3 className="font-lato text-xs sm:text-sm font-medium">
-                {stat.label}
-              </h3>
-            </div>
-          ))}
-        </div>
-
-        {/* Intro Paragraph */}
-        <p className="font-lato text-base sm:text-lg text-justify mt-4 sm:mt-8 leading-relaxed">
-          Established in 2000 (formerly known as the Child Sight Foundation),
-          CSF Global is an independent notforprofit organization dedicated to
-          fostering an inclusive, rights-based society for children with
-          disabilities throughout Bangladesh. We maintain a long-term commitment
-          to rural and regional communities, targeting our support toward
-          marginalized groups, impoverished households, and girls with
-          disabilities who face disproportionate structural barriers.
-          <br />
-          <br />
-          By bridging the gap between field-level healthcare provision and
-          scientific research, we empower families, mobilize local communities,
-          and deliver high-quality, internationally endorsed interventions
-          designed to eliminate preventable childhood impairments.
-        </p>
-
-        {/* Mission & Vision Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 w-full mt-4 sm:mt-8 items-center">
-          <div className="w-full h-64 sm:h-80 relative overflow-hidden">
-            <Image
-              src="/images/gallery/15.JPG"
-              alt="Gallery Image 15"
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div className="flex flex-col gap-4 px-2 sm:px-6 lg:px-10 justify-center">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-lato font-bold text-black">
-              Our Mission
-            </h2>
-            <p className="text-base sm:text-lg font-lato text-justify leading-relaxed">
-              To eliminate preventable causes of childhood impairment across
-              Bangladesh and ensure that all children with disabilities have
-              uncompromised access to high-quality health, rehabilitation,
-              education, and social inclusion programs.
-            </p>
-          </div>
-
-          <div className="flex flex-col gap-4 px-2 sm:px-6 lg:px-10 justify-center order-4 lg:order-3">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-lato font-bold text-black">
-              Our Vision
-            </h2>
-            <p className="text-base sm:text-lg font-lato text-justify leading-relaxed">
-              To establish a rights-based inclusive society for children with
-              disabilities in Bangladesh and produce robust scientific evidence
-              to seamlessly guide global and local program planners.
-            </p>
-          </div>
-          <div className="w-full h-64 sm:h-80 relative overflow-hidden order-3 lg:order-4">
-            <Image
-              src="/images/parents.jpg"
-              alt="Parents and children"
-              fill
-              className="object-cover"
-            />
-          </div>
-        </div>
-      </div>
-
-      {/* Wave Divider */}
-      <div className="relative w-full h-auto">
-        <Image
-          src="/svg/wave-grey.svg"
-          alt=""
-          width={1920}
-          height={120}
-          className="w-full h-auto object-cover"
-        />
-      </div>
-
-      {/* Hearts and Minds Section */}
-      <SectionWrapper
-        title="The Hearts and Minds Behind Our Mission"
-        backgroundColor="grey"
-      >
-        <div className="flex flex-col lg:flex-row w-full items-stretch gap-8">
-          <div className="relative w-full lg:w-1/2 min-h-[18rem] sm:min-h-[22rem] overflow-hidden">
-            <Image
-              src="/images/gallery/6.jpg"
-              alt="Team Image"
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div className="w-full lg:w-1/2 pt-2 lg:pt-4 flex flex-col items-center justify-between gap-6">
-            <p className="font-lato text-justify text-base sm:text-lg leading-relaxed">
-              Behind every statistic, research paper, and successful surgery is
-              a dedicated team of public health professionals, researchers,
-              mobile medical specialists, and thousands of passionate community
-              volunteers. From pioneering international disability studies to
-              navigating the remote, rural pathways of Bangladesh, our people
-              are bound by a single commitment: ensuring no child is left
-              isolated by a treatable condition. We don’t just work in
-              communities; we embed ourselves within them, working hand-in-hand
-              with families to build an equal, barrier-free future.
-            </p>
-            <div className="flex w-full items-center justify-end">
-              <Link
-                href="/who-we-are/our-people"
-                className="px-6 py-3 bg-primary text-white font-normal text-base sm:text-lg hover:bg-secondary transition-colors duration-300"
-              >
-                Meet Our People →
-              </Link>
-            </div>
-          </div>
-        </div>
-      </SectionWrapper>
-
-      {/* Flipped Wave Divider */}
-      <div className="relative w-full h-auto">
-        <Image
-          src="/svg/wave-grey-flipped.svg"
-          alt=""
-          width={1920}
-          height={120}
-          className="w-full h-auto object-cover"
-        />
-      </div>
-
-      {/* Where We Work Section */}
-      <SectionWrapper title="Where We Work" backgroundColor="white">
-        <div className="flex flex-col lg:flex-row w-full gap-8">
-          <div className="w-full lg:w-1/2">
-            <InteractiveMap />
-          </div>
-          <div className="w-full lg:w-1/2 flex flex-col justify-between gap-6">
-            <div className="flex flex-col gap-6">
-              <p className="font-lato text-justify text-base sm:text-lg leading-relaxed">
-                CSF Global operates an internationally recognized,
-                evidence-based network dedicated to eliminating preventable
-                childhood disabilities and fostering rights-based inclusion.
-                Bridging the gap between cutting-edge scientific research and
-                grassroots community mobilization, the organization develops
-                globally endorsed manuals, pioneers cost-effective early
-                detection methods like the Key Informant Method (KIM), and
-                delivers integrated health, rehabilitation, and livelihood
-                services designed to empower marginalized children and their
-                families.
+      <section className="w-full border-b border-black/10 bg-white py-14 sm:py-20 lg:py-24">
+        <div className="mx-auto flex w-full max-w-7xl flex-col gap-12 px-4 sm:px-6 lg:px-4">
+          <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+            <div>
+              <p className="mb-4 font-afacad text-xs font-bold uppercase tracking-[0.22em] text-primary sm:text-sm">
+                Our identity
               </p>
-              <div className="flex flex-col gap-3">
-                <span className="font-lato font-bold text-lg sm:text-xl">
-                  CSF Global is currently operating in:
-                </span>
-                <ul className="list-disc list-inside font-lato text-base sm:text-lg space-y-1">
-                  <li>Bangladesh</li>
-                  <li>Nepal</li>
-                  <li>Indonesia</li>
-                  <li>Australia</li>
-                </ul>
-              </div>
+              <h2 className="font-afacad text-4xl font-bold leading-[0.95] tracking-[-0.035em] text-secondary sm:text-5xl lg:text-6xl">
+                Evidence with a
+                <span className="block text-primary">human purpose.</span>
+              </h2>
             </div>
-            <div className="flex w-full items-center justify-end">
-              <Link
-                href="/who-we-are/where-we-work"
-                className="px-6 py-3 bg-primary text-white font-normal text-base sm:text-lg hover:bg-secondary transition-colors duration-300"
-              >
-                Learn More →
-              </Link>
+            <div className="grid gap-5 border-l-4 border-primary pl-6 font-lato text-base leading-8 text-black/70 sm:text-lg sm:leading-9">
+              <p>
+                Established in 2000, formerly as the Child Sight Foundation,
+                CSF Global is an independent not-for-profit organization working
+                toward a rights-based society for children with disabilities.
+              </p>
+              <p>
+                We connect field-level healthcare with scientific research,
+                family knowledge, and community participation. That combination
+                helps us reach rural communities, respond to structural barriers,
+                and turn local evidence into programs that can travel further.
+              </p>
             </div>
           </div>
-        </div>
-      </SectionWrapper>
 
-      {/* Our History Section */}
-      <SectionWrapper title="Our History" backgroundColor="white">
-        <div className="flex flex-col gap-6 w-full">
-          <p className="font-lato text-justify text-base sm:text-lg leading-relaxed">
-            Born out of pioneering research into childhood blindness in 2000,
-            CSF Global began by mapping visual health across all 64 districts of
-            Bangladesh. Over the last two decades, we have evolved from a
-            specialized pediatric eye care initiative into an international
-            leader in disability-inclusive development. By innovating the Key
-            Informant Method, establishing the nation's first Cerebral Palsy
-            Register, and opening dedicated therapy centers, we continue to
-            transform rural healthcare and build a barrier-free world.
-          </p>
-          <div className="flex w-full items-center justify-center py-4 sm:py-8 overflow-x-auto">
-            <Image
-              src="/svg/history.svg"
-              alt="History Timeline"
-              width={800}
-              height={400}
-              className="w-full max-w-4xl h-auto object-contain min-w-[300px]"
-            />
-          </div>
-          <div className="flex w-full items-center justify-end">
-            <Link
-              href="/who-we-are/our-history"
-              className="px-6 py-3 bg-primary text-white font-normal text-base sm:text-lg hover:bg-secondary transition-colors duration-300"
-            >
-              Learn More
-            </Link>
-          </div>
-        </div>
-      </SectionWrapper>
-
-      {/* Wave Divider */}
-      <div className="relative w-full h-auto">
-        <Image
-          src="/svg/wave-grey.svg"
-          alt=""
-          width={1920}
-          height={120}
-          className="w-full h-auto object-cover"
-        />
-      </div>
-
-      {/* Our Network Section */}
-      <SectionWrapper title="Our Network" backgroundColor="grey">
-        <div className="flex flex-col gap-4 w-full">
-          {/* Horizontal scroll container on mobile, Grid on md+ screens */}
-          <div className="flex overflow-x-auto snap-x snap-mandatory [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 lg:grid-cols-4 gap-2 w-full pb-2 md:pb-0">
-            {networksData.slice(0, 4).map((network) => (
+          <div className="grid w-full grid-cols-2 border-t-8 border-primary bg-secondary text-white lg:grid-cols-4">
+            {statsData.map((stat) => (
               <div
-                key={network.id}
-                className="w-[280px] min-w-[280px] snap-start flex-shrink-0 md:w-full md:min-w-0 md:flex-shrink"
+                key={stat.label}
+                className="flex min-h-40 flex-col justify-between border border-white/15 p-5 sm:min-h-44 sm:p-6"
               >
-                <NetworkCard
-                  id={network.id}
-                  title={network.title}
-                  description={network.description}
-                />
+                <p className="font-afacad text-4xl font-bold tracking-[-0.04em] text-primary sm:text-5xl">
+                  <Counter
+                    end={stat.target}
+                    suffix={stat.suffix}
+                    duration={2200}
+                  />
+                </p>
+                <p className="max-w-52 font-afacad text-xs font-bold uppercase leading-5 tracking-[0.1em] text-white/80 sm:text-sm">
+                  {stat.label}
+                </p>
               </div>
             ))}
           </div>
 
-          <div className="flex w-full items-center justify-end">
+          <div className="grid w-full border border-black bg-black lg:grid-cols-2">
+            <div className="relative min-h-72 border-b border-black lg:min-h-[26rem] lg:border-b-0 lg:border-r">
+              <Image
+                src="/images/gallery/15.JPG"
+                alt="A child receiving care with family support"
+                fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover"
+              />
+              <div className="absolute bottom-0 left-0 bg-primary px-5 py-3 font-afacad text-xs font-bold uppercase tracking-[0.16em] text-white">
+                Health • Rehabilitation • Education
+              </div>
+            </div>
+            <div className="flex flex-col justify-center bg-white p-7 sm:p-10 lg:p-12">
+              <p className="mb-5 font-afacad text-xs font-bold uppercase tracking-[0.2em] text-primary">
+                01 / Our Mission
+              </p>
+              <h3 className="font-afacad text-3xl font-bold leading-tight text-secondary sm:text-4xl">
+                Remove preventable barriers before they define a childhood.
+              </h3>
+              <p className="mt-5 font-lato text-base leading-8 text-black/70 sm:text-lg">
+                We work to eliminate preventable causes of childhood impairment
+                and expand access to quality health, rehabilitation, education,
+                and social inclusion programs throughout Bangladesh.
+              </p>
+            </div>
+
+            <div className="order-4 flex flex-col justify-center bg-white p-7 sm:p-10 lg:order-3 lg:p-12">
+              <p className="mb-5 font-afacad text-xs font-bold uppercase tracking-[0.2em] text-primary">
+                02 / Our Vision
+              </p>
+              <h3 className="font-afacad text-3xl font-bold leading-tight text-secondary sm:text-4xl">
+                A society designed for every child to participate.
+              </h3>
+              <p className="mt-5 font-lato text-base leading-8 text-black/70 sm:text-lg">
+                We envision a rights-based, inclusive Bangladesh where evidence
+                guides local and global planners and disability never limits a
+                child&apos;s place in school, family life, or community.
+              </p>
+            </div>
+            <div className="order-3 relative min-h-72 border-t border-black lg:order-4 lg:min-h-[26rem] lg:border-l lg:border-t-0">
+              <Image
+                src="/images/parents.jpg"
+                alt="Parents and children participating together"
+                fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover"
+              />
+              <div className="absolute bottom-0 right-0 bg-secondary px-5 py-3 font-afacad text-xs font-bold uppercase tracking-[0.16em] text-white">
+                Rights • Dignity • Participation
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <SectionWrapper
+        title="The Hearts and Minds Behind Our Mission"
+        backgroundColor="grey"
+      >
+        <div className="grid w-full gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+          <div className="grid min-h-[34rem] grid-cols-2 grid-rows-2 gap-2 border border-black bg-black p-2">
+            <div className="relative row-span-2 min-h-80">
+              <Image
+                src="/images/gallery/6.jpg"
+                alt="CSF Global team members in the field"
+                fill
+                sizes="(max-width: 1024px) 50vw, 32vw"
+                className="object-cover"
+              />
+            </div>
+            <div className="relative min-h-40">
+              <Image
+                src="/images/people/staff/2.jpg"
+                alt="A CSF Global staff member"
+                fill
+                sizes="(max-width: 1024px) 50vw, 20vw"
+                className="object-cover"
+              />
+            </div>
+            <div className="relative min-h-40">
+              <Image
+                src="/images/people/volunteer/1.jpg"
+                alt="A CSF Global volunteer"
+                fill
+                sizes="(max-width: 1024px) 50vw, 20vw"
+                className="object-cover"
+              />
+            </div>
+          </div>
+
+          <div className="flex flex-col justify-between gap-8">
+            <div>
+              <p className="font-lato text-base leading-8 text-black/70 sm:text-lg sm:leading-9">
+                Behind every statistic, research paper, and successful surgery
+                is a team of public health professionals, researchers, mobile
+                medical specialists, and community volunteers. Our people pair
+                technical rigor with the patient work of earning trust.
+              </p>
+              <p className="mt-5 border-l-4 border-primary pl-5 font-afacad text-2xl font-bold leading-tight text-secondary sm:text-3xl">
+                We do not simply work in communities—we build the work with them.
+              </p>
+            </div>
+
+            <div className="divide-y divide-black/15 border-y border-black/15">
+              {peopleRoles.map(([number, title, description]) => (
+                <div key={number} className="grid grid-cols-[2.5rem_1fr] gap-4 py-4">
+                  <span className="font-afacad text-sm font-bold text-primary">
+                    {number}
+                  </span>
+                  <div>
+                    <p className="font-afacad text-lg font-bold text-secondary">
+                      {title}
+                    </p>
+                    <p className="font-lato text-sm text-black/60">
+                      {description}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
             <Link
-              href="/who-we-are/our-network"
-              className="px-6 py-3 bg-primary text-white font-normal text-base sm:text-lg hover:bg-secondary transition-colors duration-300"
+              href="/who-we-are/our-people"
+              className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-secondary sm:w-fit"
             >
-              See All Networks →
+              Meet our people →
             </Link>
           </div>
         </div>
       </SectionWrapper>
 
-      {/* Flipped Wave Divider */}
-      <div className="relative w-full h-auto">
-        <Image
-          src="/svg/wave-grey-flipped.svg"
-          alt=""
-          width={1920}
-          height={120}
-          className="w-full h-auto object-cover"
-        />
-      </div>
+      <SectionWrapper title="Where We Work" backgroundColor="white">
+        <div className="grid w-full gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-stretch lg:gap-14">
+          <div className="flex min-h-[32rem] items-center border border-black/15 bg-[#f6f6f6] p-4 sm:p-6">
+            <InteractiveMap />
+          </div>
+          <div className="flex flex-col justify-between gap-8">
+            <div>
+              <p className="font-afacad text-xs font-bold uppercase tracking-[0.2em] text-primary">
+                Local depth. Regional reach.
+              </p>
+              <p className="mt-4 font-lato text-base leading-8 text-black/70 sm:text-lg sm:leading-9">
+                CSF Global combines population-based research with grassroots
+                mobilization. We develop practical early-detection methods,
+                internationally endorsed manuals, and integrated services that
+                respond to the realities of children and families in
+                low-resource settings.
+              </p>
+            </div>
 
-      {/* Our Partners Section */}
-      <SectionWrapper title="Our Partners" backgroundColor="white">
-        <div className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4 w-full">
+            <div className="grid grid-cols-2 border border-black bg-black">
+              {countries.map(([code, country, role]) => (
+                <div key={code} className="min-h-32 border border-white/15 bg-secondary p-4 text-white sm:p-5">
+                  <span className="font-afacad text-xs font-bold tracking-[0.18em] text-primary">
+                    {code}
+                  </span>
+                  <p className="mt-4 font-afacad text-xl font-bold">{country}</p>
+                  <p className="mt-1 font-lato text-xs text-white/60 sm:text-sm">
+                    {role}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            <div className="border-l-8 border-secondary bg-primary p-5 text-white">
+              <p className="font-afacad text-xl font-bold">One shared method</p>
+              <p className="mt-1 font-lato text-sm leading-6 text-white/80">
+                Listen locally, measure carefully, act with communities, and
+                share what works.
+              </p>
+            </div>
+
+            <Link
+              href="/who-we-are/where-we-work"
+              className="w-full bg-secondary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-primary sm:w-fit"
+            >
+              Explore where we work →
+            </Link>
+          </div>
+        </div>
+      </SectionWrapper>
+
+      <SectionWrapper title="Our History" backgroundColor="secondary">
+        <div className="grid w-full gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-14">
+          <div>
+            <p className="font-afacad text-6xl font-bold leading-none tracking-[-0.05em] text-primary sm:text-7xl">
+              2000
+              <span className="block text-white">→ Today</span>
+            </p>
+          </div>
+          <p className="border-l border-white/30 pl-6 font-lato text-base leading-8 text-white/75 sm:text-lg sm:leading-9">
+            CSF Global began by mapping childhood blindness across all 64
+            districts of Bangladesh. Since then, we have grown from a pediatric
+            eye-care initiative into an international leader in
+            disability-inclusive development, research, rehabilitation, and
+            community participation.
+          </p>
+        </div>
+
+        <div className="w-full bg-white p-5 sm:p-8">
+          <Image
+            src="/svg/history.svg"
+            alt="CSF Global history timeline"
+            width={1000}
+            height={500}
+            className="mx-auto h-auto w-full max-w-5xl object-contain"
+          />
+        </div>
+
+        <div className="grid w-full border border-white/20 sm:grid-cols-3">
+          {[
+            ["Foundation", "National childhood blindness research"],
+            ["Expansion", "Cerebral palsy registration and therapy"],
+            ["Today", "Integrated disability inclusion programs"],
+          ].map(([year, milestone]) => (
+            <div key={year} className="border border-white/15 p-5 text-white">
+              <p className="font-afacad text-sm font-bold uppercase tracking-[0.16em] text-primary">
+                {year}
+              </p>
+              <p className="mt-2 font-lato text-sm leading-6 text-white/70 sm:text-base">
+                {milestone}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        <Link
+          href="/who-we-are/our-history"
+          className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-secondary sm:w-fit"
+        >
+          Read our full history →
+        </Link>
+      </SectionWrapper>
+
+      <SectionWrapper title="Our Network" backgroundColor="white">
+        <div className="grid w-full gap-6 lg:grid-cols-[1fr_0.75fr] lg:items-end">
+          <p className="max-w-3xl font-lato text-base leading-8 text-black/70 sm:text-lg">
+            Our network connects clinical expertise, research institutions,
+            disability organizations, and community programs so evidence and
+            practical knowledge move in both directions.
+          </p>
+          <p className="border-l-4 border-primary pl-5 font-afacad text-2xl font-bold leading-tight text-secondary lg:justify-self-end">
+            Better outcomes require connected systems.
+          </p>
+        </div>
+
+        <div className="flex w-full snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-4">
+          {networksData.slice(0, 4).map((network) => (
+            <div
+              key={network.id}
+              className="w-[82vw] min-w-[280px] shrink-0 snap-start md:w-full md:min-w-0"
+            >
+              <NetworkCard
+                id={network.id}
+                title={network.title}
+                description={network.description}
+              />
+            </div>
+          ))}
+        </div>
+
+        <Link
+          href="/who-we-are/our-network"
+          className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-secondary sm:w-fit sm:self-end"
+        >
+          See all networks →
+        </Link>
+      </SectionWrapper>
+
+      <SectionWrapper title="Our Partners" backgroundColor="grey">
+        <div className="grid w-full gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
+          <p className="font-afacad text-3xl font-bold leading-tight text-secondary sm:text-4xl">
+            Collaboration turns local learning into wider change.
+          </p>
+          <p className="font-lato text-base leading-8 text-black/65 sm:text-lg">
+            We work with academic, humanitarian, clinical, and disability-led
+            organizations that share our commitment to rigorous evidence and
+            lasting inclusion.
+          </p>
+        </div>
+
+        <div className="grid w-full grid-cols-2 border border-black/15 bg-black/15 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
           {partners.map((partner, index) => (
             <div
-              key={index}
-              className="flex items-center justify-center p-4 bg-gray-100 rounded-sm aspect-square"
+              key={partner}
+              className="flex min-h-32 items-center justify-center border border-black/10 bg-white p-5"
             >
               <Image
                 src={partner}
-                alt="Partner logo"
-                width={100}
-                height={100}
+                alt={`Partner organization ${index + 1}`}
+                width={150}
+                height={90}
                 className="max-h-16 w-auto object-contain"
               />
             </div>

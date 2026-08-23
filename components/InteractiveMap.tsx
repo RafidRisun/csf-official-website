@@ -161,7 +161,6 @@ export default function InteractiveMap(): React.ReactElement {
         {svgContent ? (
           <div
             className="w-full h-auto flex justify-center"
-            // eslint-disable-next-line react/no-danger
             dangerouslySetInnerHTML={{ __html: svgContent }}
           />
         ) : (
@@ -177,7 +176,7 @@ export default function InteractiveMap(): React.ReactElement {
           className="pointer-events-none fixed z-50 transform transition-all duration-75 ease-out"
           style={{ left: tooltip.x, top: tooltip.y }}
         >
-          <div className="rounded bg-black/90 px-3 py-1.5 text-xs font-semibold text-white shadow-lg backdrop-blur-sm">
+          <div className="border border-white/20 bg-black/90 px-3 py-1.5 text-xs font-semibold text-white">
             {tooltip.country}
           </div>
         </div>
@@ -206,7 +205,7 @@ export default function InteractiveMap(): React.ReactElement {
               }}
               className={`rounded-full px-3 py-1 text-xs font-medium transition-all ${
                 isActive
-                  ? "bg-primary text-white shadow-sm"
+                  ? "bg-primary text-white"
                   : "bg-gray-100 text-gray-700 hover:bg-gray-200"
               }`}
             >

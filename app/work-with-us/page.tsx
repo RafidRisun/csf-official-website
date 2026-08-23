@@ -83,17 +83,6 @@ export default function WorkWithUs() {
         </div>
       </SectionWrapper>
 
-      {/* Wave Divider */}
-      <div className="relative w-full h-auto">
-        <Image
-          src="/svg/wave-grey.svg"
-          alt=""
-          width={1920}
-          height={120}
-          className="w-full h-auto object-cover"
-        />
-      </div>
-
       {/* Volunteer Section */}
       <SectionWrapper title="Volunteer" backgroundColor="grey">
         <div className="flex flex-col gap-6">
@@ -126,17 +115,6 @@ export default function WorkWithUs() {
           </div>
         </div>
       </SectionWrapper>
-
-      {/* Flipped Wave Divider */}
-      <div className="relative w-full h-auto">
-        <Image
-          src="/svg/wave-grey-flipped.svg"
-          alt=""
-          width={1920}
-          height={120}
-          className="w-full h-auto object-cover"
-        />
-      </div>
 
       {/* Internship Section */}
       <SectionWrapper title="Internship" backgroundColor="white">

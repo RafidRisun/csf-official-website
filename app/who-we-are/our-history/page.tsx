@@ -93,7 +93,7 @@ export default function OurHistory() {
           </div>
 
           {/* Timeline Graphic Container */}
-          <div className="relative overflow-hidden rounded-sm border border-black/10 bg-accent p-5 shadow-[0_12px_40px_rgba(0,0,0,0.06)]">
+          <div className="relative overflow-hidden border border-black/10 bg-accent p-5">
             <div className="absolute left-0 top-0 h-1 w-full bg-primary" />
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-black/10 pb-4">
               <div>
@@ -129,7 +129,7 @@ export default function OurHistory() {
           {milestones.map((milestone, index) => (
             <article
               key={milestone.year}
-              className="flex h-full flex-col rounded-sm border border-black/10 bg-white p-5 sm:p-6 shadow-[0_8px_24px_rgba(0,0,0,0.04)]"
+              className="flex h-full flex-col border border-black/10 bg-white p-5 sm:p-6"
             >
               <div className="flex items-center gap-3">
                 <span className="h-3 w-3 rounded-full bg-primary flex-shrink-0" />
@@ -156,7 +156,7 @@ export default function OurHistory() {
       {/* Why The Timeline Matters Section */}
       <SectionWrapper title="Why The Timeline Matters" backgroundColor="white">
         <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
-          <div className="rounded-sm bg-primary p-6 sm:p-8 text-white shadow-[0_16px_40px_rgba(236,27,35,0.24)]">
+          <div className="border-l-8 border-secondary bg-primary p-6 text-white sm:p-8">
             <p className="font-afacad text-xs sm:text-sm font-bold uppercase tracking-[0.24em] text-white/85">
               Theme
             </p>

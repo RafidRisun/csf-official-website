@@ -175,7 +175,6 @@ export default function InteractiveBangladeshMap(): React.ReactElement {
         {svgContent ? (
           <div
             className="w-full h-auto flex justify-center"
-            // eslint-disable-next-line react/no-danger
             dangerouslySetInnerHTML={{ __html: svgContent }}
           />
         ) : (
@@ -191,7 +190,7 @@ export default function InteractiveBangladeshMap(): React.ReactElement {
           className="pointer-events-none fixed z-50 transform transition-all duration-75 ease-out"
           style={{ left: tooltip.x, top: tooltip.y }}
         >
-          <div className="rounded bg-black/90 px-3 py-1.5 text-xs font-semibold text-white shadow-lg backdrop-blur-sm whitespace-nowrap">
+          <div className="border border-white/20 bg-black/90 px-3 py-1.5 text-xs font-semibold text-white whitespace-nowrap">
             {tooltip.district}
           </div>
         </div>

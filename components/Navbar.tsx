@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -8,11 +8,6 @@ import { usePathname } from "next/navigation";
 export default function Navbar() {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-
-  // Close mobile menu on page navigation
-  useEffect(() => {
-    setMobileMenuOpen(false);
-  }, [pathname]);
 
   const navLinks = [
     { href: "/", label: "Home" },
@@ -53,23 +48,23 @@ export default function Navbar() {
   const activeSubLinks = getActiveSubLinks();
 
   return (
-    <nav className="sticky top-0 z-50 flex w-full flex-col bg-white shadow-md">
+    <nav className="sticky top-0 z-50 flex w-full flex-col border-b border-black/15 border-t-4 border-t-primary bg-white">
       {/* Primary Top Bar */}
-      <div className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-4">
+      <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-4">
         {/* Logo */}
-        <Link href="/" className="flex items-center">
+        <Link href="/" className="flex items-center" aria-label="CSF Global home">
           <Image
             src="/logo.png"
             alt="CSF Logo"
             width={200}
             height={200}
             priority
-            className="h-12 w-auto object-contain sm:h-16 lg:h-20"
+            className="h-14 w-auto object-contain sm:h-16"
           />
         </Link>
 
         {/* Desktop Primary Nav */}
-        <div className="hidden h-20 items-center justify-center font-lato text-black lg:flex">
+        <div className="hidden h-full items-center justify-center font-afacad text-black lg:flex">
           {navLinks.map(({ href, label }) => {
             const isActive =
               href === "/" ? pathname === "/" : pathname.startsWith(href);
@@ -77,14 +72,20 @@ export default function Navbar() {
               <Link
                 key={href}
                 href={href}
-                className={`flex h-full items-center justify-center px-4 xl:px-6 font-lato font-light transition-colors duration-300 hover:bg-primary hover:text-white ${
-                  isActive ? "bg-black font-medium text-white" : ""
+                className={`flex h-full items-center justify-center px-3 text-xs font-bold uppercase tracking-[0.1em] transition-colors duration-300 hover:bg-primary hover:text-white xl:px-5 xl:text-sm ${
+                  isActive ? "bg-black text-white" : ""
                 }`}
               >
                 {label}
               </Link>
             );
           })}
+          <Link
+            href="/donate"
+            className="ml-3 bg-primary px-5 py-3 text-xs font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-black xl:ml-5 xl:text-sm"
+          >
+            Donate
+          </Link>
         </div>
 
         {/* Mobile / Tablet Hamburger Button */}
@@ -92,7 +93,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="inline-flex items-center justify-center p-2 text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary"
+            className="inline-flex items-center justify-center border border-black p-2 text-black transition-colors hover:border-primary hover:bg-primary hover:text-white focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             aria-expanded={mobileMenuOpen}
             aria-label="Toggle Navigation Menu"
           >
@@ -131,8 +132,8 @@ export default function Navbar() {
 
       {/* Universal Secondary Sub-Nav Bar (Visible on Desktop AND Mobile) */}
       {activeSubLinks && (
-        <div className="w-full border-t border-gray-100 bg-gray-50/90 backdrop-blur-sm">
-          <div className="mx-auto flex h-12 sm:h-14 w-full max-w-7xl items-center justify-start lg:justify-end overflow-x-auto no-scrollbar px-4 sm:px-6 lg:px-8 font-lato font-light text-black">
+        <div className="w-full border-t border-black/10 bg-[#f5f5f5]">
+          <div className="no-scrollbar mx-auto flex h-12 w-full max-w-7xl items-center justify-start overflow-x-auto px-4 font-afacad text-black sm:h-14 sm:px-6 lg:justify-end lg:px-4">
             <div className="flex h-full items-center">
               {activeSubLinks.map(({ href, label }) => {
                 const isActive = pathname.startsWith(href);
@@ -140,8 +141,8 @@ export default function Navbar() {
                   <Link
                     key={href}
                     href={href}
-                    className={`flex h-full shrink-0 items-center justify-center px-3 sm:px-5 text-xs sm:text-sm whitespace-nowrap transition-colors duration-300 hover:bg-primary hover:text-white ${
-                      isActive ? "bg-primary font-medium text-white" : ""
+                    className={`flex h-full shrink-0 items-center justify-center whitespace-nowrap px-3 text-xs font-bold uppercase tracking-[0.08em] transition-colors duration-300 hover:bg-primary hover:text-white sm:px-5 sm:text-sm ${
+                      isActive ? "bg-primary text-white" : ""
                     }`}
                   >
                     {label}
@@ -155,8 +156,8 @@ export default function Navbar() {
 
       {/* Mobile Main Navigation Drawer */}
       {mobileMenuOpen && (
-        <div className="border-t border-gray-200 bg-white shadow-lg lg:hidden">
-          <div className="space-y-1 px-4 py-3 font-lato">
+        <div className="border-t border-black bg-white lg:hidden">
+          <div className="space-y-px bg-black px-4 py-4 font-afacad">
             {navLinks.map(({ href, label }) => {
               const isActive =
                 href === "/" ? pathname === "/" : pathname.startsWith(href);
@@ -165,16 +166,24 @@ export default function Navbar() {
                 <Link
                   key={href}
                   href={href}
-                  className={`block px-3 py-2 text-base font-medium transition-colors ${
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={`block px-4 py-3 text-sm font-bold uppercase tracking-[0.1em] transition-colors ${
                     isActive
                       ? "bg-black text-white"
-                      : "text-gray-800 hover:bg-gray-100 hover:text-primary"
+                      : "bg-white text-black hover:bg-primary hover:text-white"
                   }`}
                 >
                   {label}
                 </Link>
               );
             })}
+            <Link
+              href="/donate"
+              onClick={() => setMobileMenuOpen(false)}
+              className="mt-3 block bg-primary px-4 py-3 text-center text-sm font-bold uppercase tracking-[0.1em] text-white transition-colors hover:bg-black"
+            >
+              Donate
+            </Link>
           </div>
         </div>
       )}

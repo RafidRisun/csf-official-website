@@ -14,7 +14,8 @@ export default function OpeningCard({
   return (
     <Link
       href={`/work-with-us/volunteering/${id}`}
-      className="group flex flex-col justify-between min-h-[16rem] sm:min-h-[18rem] w-full p-5 sm:p-6 shadow-md rounded-sm overflow-hidden bg-white hover:bg-secondary transition-all duration-300 hover:shadow-xl"
+      data-clickable-card
+      className="group flex min-h-[16rem] w-full flex-col justify-between overflow-hidden border border-black/15 border-t-4 border-t-primary bg-white p-5 shadow-[6px_6px_0_0_rgba(33,30,32,0.16)] transition duration-300 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-secondary hover:shadow-[8px_8px_0_0_#ec1b23] sm:min-h-[18rem] sm:p-6"
     >
       {/* Position Details */}
       <div className="flex flex-col gap-3">

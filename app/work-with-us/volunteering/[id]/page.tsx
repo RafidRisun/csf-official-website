@@ -26,7 +26,7 @@ export default function OpeningDetails() {
   return (
     <SectionWrapper title={opening.title} backgroundColor="white">
       <div className="flex flex-col items-center w-full bg-white px-4 sm:px-6 lg:px-8">
-        <div className="w-full max-w-4xl p-4 sm:p-6 lg:p-8 bg-white rounded-lg shadow-md">
+        <div className="w-full max-w-4xl border border-black/10 bg-white p-4 sm:p-6 lg:p-8">
           <h2 className="text-2xl sm:text-3xl font-bold mb-6 font-lato text-secondary">
             {opening.title}
           </h2>

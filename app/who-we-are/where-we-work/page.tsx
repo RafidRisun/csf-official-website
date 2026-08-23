@@ -46,7 +46,7 @@ export default function WhereWeWork() {
       {/* Bangladesh Projects Section */}
       <SectionWrapper
         title="Ongoing Projects in Bangladesh"
-        backgroundColor="white"
+        backgroundColor="grey"
       >
         <div className="flex flex-col lg:flex-row w-full gap-8 items-start">
           <div className="w-full lg:w-1/2">

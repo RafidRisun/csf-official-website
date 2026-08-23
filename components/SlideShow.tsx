@@ -3,88 +3,102 @@
 import { slideImages } from "@/constants/data";
 import Image from "next/image";
 import Link from "next/link";
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 
 export default function SlideShow() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   useEffect(() => {
-    const interval = window.setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % slideImages.length);
-    }, 6000);
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
 
-    return () => {
-      window.clearInterval(interval);
-    };
+    if (reduceMotion) return;
+
+    const interval = window.setInterval(() => {
+      setCurrentSlide((previous) => (previous + 1) % slideImages.length);
+    }, 6500);
+
+    return () => window.clearInterval(interval);
   }, []);
 
   return (
-    <div className="relative w-full overflow-hidden bg-black min-h-[300px] h-[55vh] sm:min-h-[600px] md:h-[calc(100vh-280px)]">
-      {/* Background Images */}
+    <section
+      aria-label="CSF Global introduction"
+      className="relative isolate flex min-h-[600px] w-full items-center overflow-hidden bg-black sm:min-h-[640px] lg:h-[calc(100svh-84px)] lg:min-h-[620px] lg:max-h-[780px]"
+    >
       {slideImages.map((src, index) => (
         <Image
           key={src}
           src={src}
-          alt={`banner ${index + 1}`}
+          alt=""
           fill
           priority={index === 0}
-          className={`absolute inset-0 object-cover transition-opacity duration-1000 ease-in-out ${
-            index === currentSlide ? "z-10 opacity-100" : "z-0 opacity-0"
+          sizes="100vw"
+          className={`absolute inset-0 -z-20 object-cover object-center transition-opacity duration-1000 ease-in-out motion-reduce:transition-none ${
+            index === currentSlide ? "opacity-100" : "opacity-0"
           }`}
         />
       ))}
 
-      {/* Dark overlay gradient to ensure text contrast across viewports */}
-      <div className="absolute inset-0 z-15 bg-gradient-to-t from-black/70 via-black/40 to-black/50 lg:bg-none" />
+      <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(0,0,0,0.94)_0%,rgba(0,0,0,0.78)_38%,rgba(0,0,0,0.2)_78%),linear-gradient(0deg,rgba(0,0,0,0.55)_0%,transparent_45%)]" />
+      <div className="absolute inset-y-0 left-0 w-2 bg-primary sm:w-3" />
 
-      {/* Hero Content Overlay */}
-      <div className="absolute inset-0 z-20 flex w-full items-center justify-center">
-        <div className="mx-auto flex h-full w-full max-w-7xl flex-col items-start justify-center p-5 sm:p-8 lg:p-12">
-          <div className="flex flex-col items-start justify-center gap-4 sm:gap-10 md:gap-16">
-            {/* Headlines Group */}
-            <div className="flex flex-col gap-1 sm:gap-2">
-              <h3 className="font-roboto text-2xl font-bold text-primary sm:text-4xl md:text-5xl lg:text-6xl">
-                CSF Global
-              </h3>
-              <div className="flex flex-col gap-0">
-                <h1 className="font-afacad text-4xl font-medium leading-tight text-white sm:text-5xl md:text-7xl lg:text-8xl">
-                  Enabling Children
-                </h1>
-                <h1 className="font-afacad text-4xl font-medium leading-tight text-white sm:text-5xl md:text-7xl lg:text-8xl">
-                  Empowering People
-                </h1>
-              </div>
-            </div>
+      <div className="mx-auto flex w-full max-w-7xl px-5 py-20 sm:px-8 lg:px-4">
+        <div className="max-w-5xl">
+          <p className="mb-4 flex items-center gap-3 font-afacad text-xs font-bold uppercase tracking-[0.22em] text-white/75 sm:text-sm">
+            <span className="h-px w-10 bg-primary" aria-hidden="true" />
+            Bangladesh • Research • Service • Inclusion
+          </p>
+          <h1 className="font-afacad text-[5.25rem] font-bold leading-[0.72] tracking-[-0.065em] sm:text-[7rem] md:text-[8rem] lg:text-[9.5rem]">
+            <span className="block text-primary lg:inline">CSF</span>
+            <span className="block text-white lg:ml-6 lg:inline">Global</span>
+          </h1>
 
-            {/* CTA Buttons */}
-            <div className="flex flex-wrap items-center gap-3 sm:gap-4">
-              <Link
-                href="/how-we-work/our-services"
-                className="bg-primary px-5 py-2.5 text-base font-normal text-white transition-colors duration-300 hover:bg-secondary sm:px-6 sm:py-3 sm:text-lg"
-              >
-                Services
-              </Link>
-              <Link
-                href="/donate"
-                className="bg-black px-5 py-2.5 text-base font-normal text-white transition-colors duration-300 hover:bg-primary sm:px-6 sm:py-3 sm:text-lg"
-              >
-                Donate
-              </Link>
-            </div>
+          <p className="mt-8 border-y border-white/25 py-3 font-afacad text-2xl font-bold leading-tight text-white sm:mt-9 sm:py-4 sm:text-3xl lg:max-w-4xl lg:text-4xl">
+            Enabling Children. <span className="text-primary">Empowering People.</span>
+          </p>
+          <p className="mt-5 max-w-2xl border-l-4 border-primary pl-5 font-lato text-base leading-7 text-white/80 sm:text-lg sm:leading-8">
+            Working with families and communities to create access to care,
+            education, opportunity, and a life without barriers.
+          </p>
+
+          <div className="mt-7 flex flex-col gap-3 min-[420px]:flex-row sm:mt-9">
+            <Link
+              href="/how-we-work/our-services"
+              className="bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-secondary"
+            >
+              Explore our work →
+            </Link>
+            <Link
+              href="/donate"
+              className="border border-white bg-black/70 px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:border-primary hover:bg-primary"
+            >
+              Support a child
+            </Link>
           </div>
         </div>
       </div>
 
-      {/* Bottom Wave Decorative SVG */}
-      <div className="absolute bottom-0 left-0 z-30 w-full pointer-events-none hidden lg:block">
-        <Image
-          src="/svg/wave-white.svg"
-          alt="slide-show-wave"
-          width={1920}
-          height={200}
-          className="h-auto w-full object-cover object-bottom"
-        />
+      <div className="absolute bottom-6 right-5 flex items-center gap-2 sm:bottom-8 sm:right-8 lg:right-[max(1rem,calc((100vw-80rem)/2))]">
+        <span className="mr-2 font-afacad text-xs font-bold tracking-[0.15em] text-white/65">
+          {String(currentSlide + 1).padStart(2, "0")} / {String(slideImages.length).padStart(2, "0")}
+        </span>
+        {slideImages.map((_, index) => (
+          <button
+            key={index}
+            type="button"
+            onClick={() => setCurrentSlide(index)}
+            aria-label={`Show slide ${index + 1}`}
+            aria-current={index === currentSlide ? "true" : undefined}
+            className={`h-2.5 transition-[width,background-color] duration-300 ${
+              index === currentSlide
+                ? "w-8 bg-primary"
+                : "w-2.5 bg-white/45 hover:bg-white"
+            }`}
+          />
+        ))}
       </div>
-    </div>
+    </section>
   );
 }

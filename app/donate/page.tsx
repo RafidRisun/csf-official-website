@@ -41,7 +41,7 @@ export default function Resources() {
             {donateItems.map((item) => (
               <div
                 key={item.id}
-                className="flex items-center gap-3 p-4 hover:shadow-sm transition-colors duration-300"
+                className="flex items-center gap-3 border border-transparent p-4 transition-colors duration-300 hover:border-primary hover:bg-white"
               >
                 <div className="relative w-12 h-12 shrink-0">
                   <Image
@@ -76,7 +76,7 @@ export default function Resources() {
           Bank Account Details
         </h1>
 
-        <div className="w-full bg-gray-50 border border-gray-200 rounded-xl p-5 sm:p-8 shadow-xs">
+        <div className="w-full border border-gray-200 bg-gray-50 p-5 sm:p-8">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
             <div className="flex flex-col gap-1">
               <span className="font-lato font-bold text-gray-500 text-xs uppercase tracking-wider">

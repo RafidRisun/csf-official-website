@@ -20,7 +20,7 @@ export default function Profile() {
           {person ? (
             <div className="flex flex-col md:flex-row gap-8 w-full items-start">
               {/* Profile Image Container */}
-              <div className="w-full md:w-1/2 relative min-h-[20rem] sm:min-h-[26rem] lg:min-h-[38rem] rounded-sm overflow-hidden bg-gray-100">
+              <div className="relative min-h-[20rem] w-full overflow-hidden bg-gray-100 sm:min-h-[24rem] md:w-1/2 lg:min-h-[32rem]">
                 <Image
                   src={person.image || "/placeholder.jpg"}
                   alt={person.name || "Profile Image"}

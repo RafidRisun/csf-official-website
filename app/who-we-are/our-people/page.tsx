@@ -14,7 +14,7 @@ export default function OurPeople() {
   return (
     <div className="flex flex-col items-center w-full bg-white overflow-hidden">
       <div className="flex w-full relative items-center justify-center bg-white px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col items-start justify-start gap-8 py-10 lg:py-16 max-w-7xl w-full text-black">
+        <div className="flex w-full max-w-7xl flex-col items-start justify-start gap-6 py-8 text-black lg:py-12">
           {/* Header & Filter Tabs */}
           <div className="flex flex-col sm:flex-row w-full items-start sm:items-center justify-between gap-4 border-b border-gray-200 pb-4 sm:pb-0 sm:border-b-0">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-afacad font-bold text-primary">

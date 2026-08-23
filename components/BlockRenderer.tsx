@@ -162,7 +162,7 @@ export default function BlockRenderer({
                 key={index}
                 className="italic border-l-4 border-gray-300 pl-4 py-1 my-6 text-gray-600"
               >
-                <p className="text-lg">"{block.quoteText}"</p>
+                <p className="text-lg">“{block.quoteText}”</p>
                 {block.author && (
                   <footer className="mt-2 text-sm font-semibold text-gray-800 not-italic">
                     — {block.author}
@@ -175,6 +175,8 @@ export default function BlockRenderer({
             return (
               <figure key={index} className="my-8 flex flex-col items-center">
                 <div className="relative w-full flex justify-center max-h-[450px] overflow-hidden">
+                  {/* Dynamic editorial sources may not be compatible with the Image allowlist. */}
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={block.src}
                     alt={block.alt}
@@ -203,7 +205,7 @@ export default function BlockRenderer({
                 key={index}
                 className="my-8 flex flex-col items-center w-full"
               >
-                <div className="relative w-full aspect-video overflow-hidden rounded-lg shadow-md bg-black">
+                <div className="relative w-full aspect-video overflow-hidden border border-black/15 bg-black">
                   <iframe
                     src={getEmbedUrl(block.url)}
                     title={block.title || "YouTube video player"}
@@ -221,8 +223,6 @@ export default function BlockRenderer({
             );
           }
           default: {
-            // TypeScript exhaustiveness check (safely ignores unexpected block types)
-            const _exhaustiveCheck: never = block;
             return null;
           }
         }

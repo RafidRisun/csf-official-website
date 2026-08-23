@@ -2,7 +2,7 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #211e20;
 }
 
 @theme inline {
@@ -14,21 +14,38 @@
   --font-mono: var(--font-geist-mono);
   --color-primary: #ec1b23;
   --color-secondary: #211e20;
-  --color-accent: #fbfbfb;
+  --color-accent: #f6f6f6;
   --animate-marquee: marquee 60s linear infinite;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  border-radius: 0 !important;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-lato), Arial, Helvetica, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #ec1b23;
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid #ec1b23;
+  outline-offset: 3px;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 @keyframes marquee {
@@ -64,6 +81,13 @@ body {
   /* Optional: Brightens color slightly on hover */
   fill: #e60000;
 
-  /* Optional: Adds a subtle shadow highlight around the hovered country */
-  filter: drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.25));
+  filter: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
 }

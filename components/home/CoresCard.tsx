@@ -8,18 +8,19 @@ export default function CoresCard({
   description: string;
 }) {
   return (
-    <div className="flex-1">
-      <div className="flex flex-col gap-2 sm:gap-4 items-start px-4 py-4 sm:py-8">
-        <h5 className="text-sm sm:text-base md:text-lg font-lato font-light text-primary">
+    <div className="flex min-h-72 flex-col justify-between border-b border-black bg-white p-6 md:min-h-80 sm:p-8 lg:border-r">
+      <div>
+        <p className="mb-6 flex items-center gap-3 font-afacad text-xs font-bold uppercase tracking-[0.2em] text-primary">
+          <span className="h-px w-8 bg-primary" aria-hidden="true" />
           {type}
-        </h5>
-        <h3 className="text-xl sm:text-2xl md:text-3xl font-lato font-extrabold text-secondary">
+        </p>
+        <h3 className="font-afacad text-2xl font-bold leading-tight text-secondary sm:text-3xl">
           {title}
         </h3>
-        <p className="text-sm sm:text-base text-justify font-lato font-normal text-secondary">
-          {description}
-        </p>
       </div>
+      <p className="mt-6 font-lato text-sm leading-7 text-black/65 sm:text-base">
+        {description}
+      </p>
     </div>
   );
 }
