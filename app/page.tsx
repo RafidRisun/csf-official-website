@@ -3,6 +3,7 @@ import NewsCard from "@/components/NewsCard";
 import SectionWrapper from "@/components/SectionWrapper";
 import ServicesCard from "@/components/ServicesCard";
 import SlideShow from "@/components/SlideShow";
+import CountUpStat from "@/components/home/CountUpStat";
 import CoresCard from "@/components/home/CoresCard";
 import {
   donateItems,
@@ -14,6 +15,13 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 
+const impactStats = [
+  { number: 10000, description: "Children Served" },
+  { number: 1000, description: "Professionals Trained" },
+  { number: 500, description: "Papers Published" },
+  { number: 2141, description: "Assistive Devices Provided" },
+];
+
 export default function Home() {
   return (
     <main className="w-full overflow-x-hidden bg-white text-black">
@@ -21,33 +29,32 @@ export default function Home() {
 
       <section
         aria-label="Our approach"
-        className="border-y border-white/15 bg-secondary text-white"
+        className="border-y border-black/10 bg-white text-black"
       >
-        <div className="mx-auto grid w-full max-w-7xl grid-cols-1 divide-y divide-white/15 px-4 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-6 lg:px-4">
-          {[
-            ["01", "Since 2000", "Long-term commitment"],
-            ["02", "Community-led", "Local knowledge first"],
-            ["03", "Rights-based", "Inclusion without barriers"],
-          ].map(([number, title, description]) => (
-            <div
+        <div className="mx-auto grid w-full max-w-7xl grid-cols-1 divide-y divide-black/10 px-4 sm:grid-cols-4 sm:divide-x sm:divide-y-0 sm:px-6 lg:px-4">
+          {impactStats.map(({ number, description }) => (
+            <CountUpStat
               key={number}
-              className="flex items-center gap-4 py-5 sm:px-5 sm:py-6 first:sm:pl-0 last:sm:pr-0"
-            >
-              <span className="font-afacad text-sm font-bold tracking-[0.18em] text-primary">
-                {number}
-              </span>
-              <div>
-                <p className="font-afacad text-lg font-bold sm:text-xl">
-                  {title}
-                </p>
-                <p className="font-lato text-xs text-white/65 sm:text-sm">
-                  {description}
-                </p>
-              </div>
-            </div>
+              number={number}
+              description={description}
+            />
           ))}
         </div>
       </section>
+
+      <SectionWrapper title="A Vision of Inclusion" backgroundColor="primary">
+        <p className="font-lato text-base text-justify leading-8 text-white/90 sm:text-lg sm:leading-9">
+          Established in 2000, CSF Global is dedicated to building a
+          rights-based, fully inclusive society where no child suffers from
+          preventable or treatable disabilities. Guided by the UN Convention on
+          the Rights of Persons with Disabilities, we bridge critical gaps in
+          rural healthcare through community-based research and early
+          intervention. We work alongside families, local volunteers, and
+          international partners so marginalized children receive quality
+          treatment, therapy, education, and the social support they need to
+          participate equally in society.
+        </p>
+      </SectionWrapper>
 
       <section
         aria-labelledby="core-work-heading"
@@ -76,9 +83,9 @@ export default function Home() {
               </h2>
             </div>
             <p className="max-w-xl border-l-4 border-primary pl-5 font-lato text-base leading-7 text-black/70 lg:justify-self-end">
-              We connect early intervention, inclusive education, research,
-              and family support so children with disabilities can participate
-              fully in their communities.
+              We connect early intervention, inclusive education, research, and
+              family support so children with disabilities can participate fully
+              in their communities.
             </p>
           </div>
 
@@ -130,29 +137,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <SectionWrapper title="A Vision of Inclusion" backgroundColor="primary">
-        <div className="grid w-full gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16">
-          <div className="border-t border-white/50 pt-5">
-            <p className="font-afacad text-5xl font-bold leading-none text-white sm:text-6xl">
-              One society.
-              <br />
-              <span className="text-secondary">Every child.</span>
-            </p>
-          </div>
-          <p className="font-lato text-base leading-8 text-white/90 sm:text-lg sm:leading-9">
-            Established in 2000, CSF Global is dedicated to building a
-            rights-based, fully inclusive society where no child suffers from
-            preventable or treatable disabilities. Guided by the UN Convention
-            on the Rights of Persons with Disabilities, we bridge critical gaps
-            in rural healthcare through community-based research and early
-            intervention. We work alongside families, local volunteers, and
-            international partners so marginalized children receive quality
-            treatment, therapy, education, and the social support they need to
-            participate equally in society.
-          </p>
-        </div>
-      </SectionWrapper>
 
       <SectionWrapper title="Our Services" backgroundColor="grey">
         <div className="flex w-full flex-col gap-8">
@@ -244,9 +228,9 @@ export default function Home() {
               Help transform a child&apos;s life.
             </h3>
             <p className="max-w-xl font-lato text-base leading-8 text-white/75 sm:text-lg">
-              Your donation funds medical interventions and essential
-              assistive devices—from sight-restoring surgery and specialized
-              wheelchairs to hearing aids, Braille books, and eyeglasses.
+              Your donation funds medical interventions and essential assistive
+              devices—from sight-restoring surgery and specialized wheelchairs
+              to hearing aids, Braille books, and eyeglasses.
             </p>
             <div className="relative min-h-72 w-full border-l-8 border-primary sm:min-h-96">
               <Image

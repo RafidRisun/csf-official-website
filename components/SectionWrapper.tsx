@@ -40,17 +40,13 @@ export default function SectionWrapper({
 
   return (
     <section
-      className={`relative flex w-full items-center justify-center border-y border-black/5 ${currentBgClass}`}
+      className={`relative flex w-full items-center justify-center ${currentBgClass}`}
     >
       <div
         className={`mx-auto flex w-full max-w-7xl flex-col items-start justify-start text-black ${spacingClass}`}
       >
         {title && (
           <div className="flex items-center gap-4">
-            <span
-              className={`h-8 w-2 sm:h-10 ${accentClass}`}
-              aria-hidden="true"
-            />
             <h2
               className={`font-afacad text-3xl font-bold tracking-[-0.025em] sm:text-4xl lg:text-5xl ${currentTitleColorClass}`}
             >
