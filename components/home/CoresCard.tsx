@@ -8,7 +8,7 @@ export default function CoresCard({
   description: string;
 }) {
   return (
-    <div className="flex min-h-72 flex-col justify-between border-b border-black bg-white p-6 md:min-h-80 sm:p-8 lg:border-r">
+    <div className="flex min-h-72 flex-col justify-end bg-white p-6 md:min-h-80 sm:p-8 ">
       <div>
         <p className="mb-6 flex items-center gap-3 font-afacad text-xs font-bold uppercase tracking-[0.2em] text-primary">
           <span className="h-px w-8 bg-primary" aria-hidden="true" />

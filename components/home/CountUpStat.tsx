@@ -19,11 +19,6 @@ export default function CountUpStat({ description, number }: CountUpStatProps) {
 
     let animationFrame = 0;
 
-    // if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    //   animationFrame = window.requestAnimationFrame(() => setCount(number));
-    //   return () => window.cancelAnimationFrame(animationFrame);
-    // }
-
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (!entry.isIntersecting) return;
@@ -65,10 +60,10 @@ export default function CountUpStat({ description, number }: CountUpStatProps) {
       className="flex items-center py-6 font-lato sm:px-5 sm:py-7 first:sm:pl-0 last:sm:pr-0"
     >
       <div aria-hidden="true">
-        <p className="text-3xl font-bold leading-none tracking-[-0.025em] text-primary sm:text-4xl">
+        <p className="text-3xl font-bold leading-none tracking-[-0.025em] text-primary sm:text-5xl">
           {count.toLocaleString("en-US")}+
         </p>
-        <p className="mt-2 text-xs font-light text-black/65 sm:text-sm">
+        <p className="mt-2 text-xs font-regular text-black/65 sm:text-sm">
           {description}
         </p>
       </div>

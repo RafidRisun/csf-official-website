@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Lato, Afacad, Roboto } from "next/font/google";
+import { Lato, Nunito_Sans, Roboto } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -9,8 +9,8 @@ const lato = Lato({
   variable: "--font-lato",
 });
 
-const afacad = Afacad({
-  weight: ["400", "500", "600", "700"],
+const afacad = Nunito_Sans({
+  weight: ["400", "500", "600", "700", "800", "900"],
   variable: "--font-afacad",
 });
 

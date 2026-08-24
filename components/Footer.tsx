@@ -7,7 +7,7 @@ export default function Footer() {
   return (
     <footer className="flex w-full flex-col items-center justify-center bg-black font-lato">
       {/* Top Banner / Newsletter Section */}
-      <div className="relative isolate flex w-full flex-col items-center justify-center overflow-hidden px-4 py-16 sm:py-20 md:py-24">
+      {/* <div className="relative isolate flex w-full flex-col items-center justify-center overflow-hidden px-4 py-16 sm:py-20 md:py-24">
         <Image
           src="/images/gallery/9.jpg"
           alt="Newsletter background"
@@ -58,7 +58,7 @@ export default function Footer() {
             </form>
           </div>
         </div>
-      </div>
+      </div> */}
 
       {/* Main Footer Content */}
       <div className="flex w-full max-w-7xl flex-col gap-10 border-t border-white/15 px-4 py-12 text-white sm:px-6 md:grid md:grid-cols-[1.1fr_0.7fr_0.7fr_1.5fr] md:items-start md:py-16 lg:px-4">
@@ -71,12 +71,16 @@ export default function Footer() {
             height={150}
             className="h-20 w-20 object-contain sm:h-24 sm:w-24"
           />
-          <h3 className="font-afacad text-base font-bold uppercase tracking-[0.16em]">CSF Global</h3>
+          <h3 className="font-afacad text-base font-bold uppercase tracking-[0.16em]">
+            CSF Global
+          </h3>
         </div>
 
         {/* Quick Links */}
         <div className="flex flex-col items-start justify-start gap-3">
-          <h3 className="font-afacad text-lg font-bold text-primary">Quick Links</h3>
+          <h3 className="font-afacad text-lg font-bold text-primary">
+            Quick Links
+          </h3>
           <Link
             href="/who-we-are"
             className="text-sm font-light transition-colors hover:underline sm:text-base"
@@ -99,7 +103,9 @@ export default function Footer() {
 
         {/* Resources */}
         <div className="flex flex-col items-start justify-start gap-3">
-          <h3 className="font-afacad text-lg font-bold text-primary">Resources</h3>
+          <h3 className="font-afacad text-lg font-bold text-primary">
+            Resources
+          </h3>
           <Link
             href="/what-we-do/our-research"
             className="text-sm font-light transition-colors hover:underline sm:text-base"

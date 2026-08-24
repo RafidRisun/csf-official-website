@@ -8,14 +8,6 @@ import { useEffect, useState } from "react";
 export default function SlideShow() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
-  // useEffect(() => {
-  //   const reduceMotion = window.matchMedia(
-  //     "(prefers-reduced-motion: reduce)",
-  //   ).matches;
-
-  //   if (reduceMotion) return;
-  // }, []);
-
   useEffect(() => {
     const interval = window.setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % slideImages.length);
