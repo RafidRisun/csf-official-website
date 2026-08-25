@@ -7,10 +7,11 @@ import Image from "next/image";
 import Link from "next/link";
 
 const impactStats = [
-  { number: 10000, description: "Children Served" },
-  { number: 1000, description: "Professionals Trained" },
-  { number: 500, description: "Papers Published" },
-  { number: 2141, description: "Assistive Devices Provided" },
+  { number: 36094, description: "Eye Care Support Beneficiaries" },
+  { number: 4870, description: "Children Registered under BCPR" },
+  { number: 5412, description: "Received Rehabilitation Support" },
+  { number: 4577, description: "Assistive Devices Enhancing Independence" },
+  { number: 32373, description: "Communities Strengthened Through Training" },
 ];
 
 export default function Home() {
@@ -22,7 +23,7 @@ export default function Home() {
         aria-label="Our approach"
         className="border-y border-black/10 bg-white text-black"
       >
-        <div className="mx-auto grid w-full max-w-7xl grid-cols-1 divide-y divide-black/10 px-4 sm:grid-cols-4 sm:divide-x sm:divide-y-0 sm:px-6 lg:px-4">
+        <div className="mx-auto grid w-full max-w-7xl grid-cols-2 divide-y divide-black/10 px-4 sm:grid-cols-5 sm:divide-x sm:divide-y-0 sm:px-6 lg:px-4">
           {impactStats.map(({ number, description }) => (
             <CountUpStat
               key={number}
@@ -33,17 +34,15 @@ export default function Home() {
         </div>
       </section>
 
-      <SectionWrapper title="A Vision of Inclusion" backgroundColor="primary">
+      <SectionWrapper title="About Us" backgroundColor="primary">
         <p className="font-lato text-base text-justify leading-8 text-white/90 sm:text-lg sm:leading-9">
-          Established in 2000, CSF Global is dedicated to building a
-          rights-based, fully inclusive society where no child suffers from
-          preventable or treatable disabilities. Guided by the UN Convention on
-          the Rights of Persons with Disabilities, we bridge critical gaps in
-          rural healthcare through community-based research and early
-          intervention. We work alongside families, local volunteers, and
-          international partners so marginalized children receive quality
-          treatment, therapy, education, and the social support they need to
-          participate equally in society.
+          CSF Global is an evidence driven non-profit organization dedicated to
+          building an inclusive society for children with disabilities. Since
+          2000, CSF Global has combined research, early detection, eye care,
+          rehabilitation, assistive technology, inclusive education, and
+          advocacy to prevent avoidable disability, strengthen communities, and
+          ensure children and families have access to essential services and
+          opportunities.
         </p>
       </SectionWrapper>
 

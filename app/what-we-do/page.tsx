@@ -14,9 +14,21 @@ import Image from "next/image";
 import Link from "next/link";
 
 const operatingPrinciples = [
-  ["01", "Find the need", "Community-led screening reveals children who formal systems often miss."],
-  ["02", "Respond directly", "Mobile teams connect diagnosis with treatment, therapy, and assistive devices."],
-  ["03", "Build lasting access", "Families, schools, and local leaders carry inclusion into everyday life."],
+  [
+    "01",
+    "Find the need",
+    "Community-led screening reveals children who formal systems often miss.",
+  ],
+  [
+    "02",
+    "Respond directly",
+    "Mobile teams connect diagnosis with treatment, therapy, and assistive devices.",
+  ],
+  [
+    "03",
+    "Build lasting access",
+    "Families, schools, and local leaders carry inclusion into everyday life.",
+  ],
 ];
 
 const approachPillars = [
@@ -56,14 +68,6 @@ export default function HowWeWork() {
         imageUrl="/images/group-therapy.jpg"
         imagePosition="center 52%"
         title="What We Do"
-        eyebrow="Our integrated model"
-        chapter="02"
-        description="Research, service delivery, and community inclusion working as one continuous cycle."
-        highlights={[
-          "Identify unmet need",
-          "Deliver practical care",
-          "Strengthen participation",
-        ]}
       />
 
       <section className="w-full border-b border-black/10 bg-white py-14 sm:py-20 lg:py-24">
@@ -88,9 +92,9 @@ export default function HowWeWork() {
               </p>
               <p className="mt-5 font-lato text-base leading-8 text-black/70 sm:text-lg sm:leading-9">
                 Clinical care is only one part of the work. We also strengthen
-                family groups, inclusive education, nutrition services,
-                national registration systems, and advocacy that removes the
-                barriers surrounding a child.
+                family groups, inclusive education, nutrition services, national
+                registration systems, and advocacy that removes the barriers
+                surrounding a child.
               </p>
             </div>
           </div>
@@ -100,7 +104,9 @@ export default function HowWeWork() {
               <div
                 key={number}
                 className={`min-h-56 border border-white/15 p-6 sm:p-8 ${
-                  index === 1 ? "bg-primary text-white" : "bg-secondary text-white"
+                  index === 1
+                    ? "bg-primary text-white"
+                    : "bg-secondary text-white"
                 }`}
               >
                 <span
@@ -204,10 +210,10 @@ export default function HowWeWork() {
               <span className="block text-primary">learning and action.</span>
             </h2>
             <p className="mt-6 max-w-3xl border-l-4 border-primary pl-5 font-lato text-base leading-8 text-white/75 sm:text-lg sm:leading-9">
-              Research identifies the gap. Services respond. Community
-              inclusion makes the result durable. New field evidence then
-              improves the next round of work, allowing the cycle to grow
-              stronger and reach further.
+              Research identifies the gap. Services respond. Community inclusion
+              makes the result durable. New field evidence then improves the
+              next round of work, allowing the cycle to grow stronger and reach
+              further.
             </p>
           </div>
 
@@ -217,14 +223,20 @@ export default function HowWeWork() {
               ["Service", "Respond"],
               ["Inclusion", "Sustain"],
             ].map(([label, action], index) => (
-              <div key={label} className="flex items-center justify-between border border-white/15 p-5 sm:p-6">
+              <div
+                key={label}
+                className="flex items-center justify-between border border-white/15 p-5 sm:p-6"
+              >
                 <div>
                   <p className="font-afacad text-xs font-bold uppercase tracking-[0.18em] text-primary">
                     0{index + 1} / {action}
                   </p>
                   <p className="mt-2 font-afacad text-2xl font-bold">{label}</p>
                 </div>
-                <span className="font-afacad text-3xl text-white/25" aria-hidden="true">
+                <span
+                  className="font-afacad text-3xl text-white/25"
+                  aria-hidden="true"
+                >
                   {index < 2 ? "→" : "↻"}
                 </span>
               </div>
@@ -252,7 +264,10 @@ export default function HowWeWork() {
 
           <div className="grid w-full border border-black bg-black lg:grid-cols-3">
             {approachPillars.map((pillar) => (
-              <article key={pillar.number} className="flex h-full flex-col border border-black bg-white">
+              <article
+                key={pillar.number}
+                className="flex h-full flex-col border border-black bg-white"
+              >
                 <div className="relative min-h-64 overflow-hidden">
                   <Image
                     src={pillar.image}
@@ -295,8 +310,13 @@ export default function HowWeWork() {
                 ["CP", "National register"],
                 ["Open", "Shared learning"],
               ].map(([value, label]) => (
-                <div key={label} className="min-h-28 border border-white/15 bg-secondary p-4 text-white">
-                  <p className="font-afacad text-2xl font-bold text-primary">{value}</p>
+                <div
+                  key={label}
+                  className="min-h-28 border border-white/15 bg-secondary p-4 text-white"
+                >
+                  <p className="font-afacad text-2xl font-bold text-primary">
+                    {value}
+                  </p>
                   <p className="mt-2 font-lato text-xs uppercase tracking-[0.1em] text-white/60">
                     {label}
                   </p>

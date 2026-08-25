@@ -7,7 +7,7 @@ type CountUpStatProps = {
   number: number;
 };
 
-const COUNT_DURATION_MS = 750;
+const COUNT_DURATION_MS = 2550;
 
 export default function CountUpStat({ description, number }: CountUpStatProps) {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -60,7 +60,7 @@ export default function CountUpStat({ description, number }: CountUpStatProps) {
       className="flex items-center py-6 font-lato sm:px-5 sm:py-7 first:sm:pl-0 last:sm:pr-0"
     >
       <div aria-hidden="true">
-        <p className="text-3xl font-bold leading-none tracking-[-0.025em] text-primary sm:text-5xl">
+        <p className="text-2xl font-bold leading-none tracking-[-0.025em] text-primary sm:text-4xl">
           {count.toLocaleString("en-US")}+
         </p>
         <p className="mt-2 text-xs font-regular text-black/65 sm:text-sm">

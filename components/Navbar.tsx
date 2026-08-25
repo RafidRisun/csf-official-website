@@ -22,7 +22,6 @@ export default function Navbar() {
   );
 
   const navLinks: NavItem[] = [
-    { href: "/", label: "Home" },
     {
       href: "/who-we-are",
       label: "Who We Are",
@@ -53,6 +52,7 @@ export default function Navbar() {
       ],
     },
     { href: "/resources", label: "Resources" },
+    { href: "/stay-connected", label: "Stay Connected" },
   ];
 
   const socialLinks = [

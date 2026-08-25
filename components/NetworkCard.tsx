@@ -13,7 +13,7 @@ export default function NetworkCard({
     <Link
       href={`/who-we-are/our-network/${id}`}
       data-clickable-card
-      className="group flex min-h-[16rem] w-full flex-col justify-between overflow-hidden border border-black/15 border-t-4 border-t-primary bg-white p-5 shadow-[6px_6px_0_0_rgba(33,30,32,0.16)] transition duration-300 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-secondary hover:shadow-[8px_8px_0_0_#ec1b23] sm:min-h-[18rem] sm:p-6"
+      className="group flex min-h-[16rem] w-full flex-col justify-between overflow-hidden border border-black/15 border-t-4 border-t-primary bg-white p-5 shadow-sm transition duration-300 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-secondary sm:min-h-[18rem] sm:p-6"
     >
       {/* Content Section */}
       <div className="flex flex-col gap-2.5 sm:gap-3">
