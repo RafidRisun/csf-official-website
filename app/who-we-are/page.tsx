@@ -40,7 +40,7 @@ export default function WhoWeAre() {
         title="Who We Are"
       />
       <section aria-label="Our approach" className="bg-white text-black">
-        <div className="mx-auto grid w-full max-w-7xl grid-cols-2 px-4 sm:grid-cols-5 sm:px-6 lg:px-4">
+        <div className="mx-auto my-5 grid w-full max-w-7xl grid-cols-2 px-4 sm:grid-cols-5 sm:px-6 lg:px-4">
           {impactStats.map(({ number, description }) => (
             <CountUpStat
               key={number}
@@ -202,15 +202,16 @@ export default function WhoWeAre() {
         </div>
       </SectionWrapper>
 
-      {/* <SectionWrapper title="Our Key Milestones" backgroundColor="secondary">
-        <div className="grid w-full gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-14">
+      <SectionWrapper title="Our Key Milestones" backgroundColor="secondary">
+        {/* Header Intro */}
+        <div className="grid w-full gap-8 lg:grid-cols-[0.7fr_1.3fr] lg:gap-14">
           <div>
-            <p className="font-afacad text-6xl font-bold leading-none tracking-[-0.05em] text-primary sm:text-7xl">
+            <p className="font-afacad text-5xl font-bold leading-none tracking-[-0.05em] text-primary sm:text-7xl">
               2000
               <span className="block text-white">→ Today</span>
             </p>
           </div>
-          <p className="border-l border-white/30 pl-6 font-lato text-base leading-8 text-white/75 sm:text-lg sm:leading-9">
+          <p className="border-l border-white/30 pl-6 font-lato text-base leading-7 text-white/75 sm:text-lg sm:leading-9">
             CSF Global began by mapping childhood blindness across all 64
             districts of Bangladesh. Since then, we have grown from a pediatric
             eye-care initiative into an international leader in
@@ -219,40 +220,58 @@ export default function WhoWeAre() {
           </p>
         </div>
 
-        <div className="w-full bg-white p-5 sm:p-8">
-          <Image
-            src="/svg/history.svg"
-            alt="CSF Global history timeline"
-            width={1000}
-            height={500}
-            className="mx-auto h-auto w-full max-w-5xl object-contain"
-          />
+        {/* Interactive Vertical Timeline Roadmap */}
+        <div className="relative my-8 w-full max-w-5xl mx-auto px-2">
+          {/* Central Vertical Line (Left aligned on mobile, centered on md+) */}
+          <div className="absolute left-4 top-2 bottom-2 w-0.5 bg-primary/40 md:left-1/2 md:-translate-x-1/2" />
+
+          <div className="space-y-8">
+            {milestones.map((item, index) => {
+              const isEven = index % 2 === 0;
+              return (
+                <div
+                  key={item.period}
+                  className={`relative flex flex-col md:flex-row items-start ${
+                    isEven ? "md:flex-row-reverse" : ""
+                  }`}
+                >
+                  {/* Timeline Dot */}
+                  <div className="absolute left-4 top-1.5 z-10 -translate-x-1/2 rounded-full border-4 border-secondary bg-primary p-1.5 md:left-1/2">
+                    <div className="h-2.5 w-2.5 rounded-full bg-white" />
+                  </div>
+
+                  {/* Content Box */}
+                  <div className="ml-10 w-[calc(100%-2.5rem)] md:ml-0 md:w-1/2 md:px-8">
+                    <div className="rounded-lg border border-white/10 bg-white/5 p-5 backdrop-blur-sm transition-all duration-300 hover:border-primary/50 hover:bg-white/10 sm:p-6">
+                      <span className="inline-block rounded-md bg-primary px-3 py-1 font-afacad text-sm font-bold tracking-wider text-white">
+                        {item.period}
+                      </span>
+                      <ul className="mt-3 space-y-2 font-lato text-sm text-white/85 sm:text-base">
+                        {item.points.map((point) => (
+                          <li key={point} className="flex items-start gap-2">
+                            <span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-primary" />
+                            <span>{point}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
         </div>
 
-        <div className="grid w-full border border-white/20 sm:grid-cols-3">
-          {[
-            ["Foundation", "National childhood blindness research"],
-            ["Expansion", "Cerebral palsy registration and therapy"],
-            ["Today", "Integrated disability inclusion programs"],
-          ].map(([year, milestone]) => (
-            <div key={year} className="border border-white/15 p-5 text-white">
-              <p className="font-afacad text-sm font-bold uppercase tracking-[0.16em] text-primary">
-                {year}
-              </p>
-              <p className="mt-2 font-lato text-sm leading-6 text-white/70 sm:text-base">
-                {milestone}
-              </p>
-            </div>
-          ))}
+        {/* Action Button */}
+        <div className="flex justify-start">
+          <Link
+            href="/who-we-are/our-history"
+            className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-secondary sm:w-fit"
+          >
+            Read our full history →
+          </Link>
         </div>
-
-        <Link
-          href="/who-we-are/our-history"
-          className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-secondary sm:w-fit"
-        >
-          Read our full history →
-        </Link>
-      </SectionWrapper> */}
+      </SectionWrapper>
 
       <SectionWrapper title="Our Network" backgroundColor="white">
         <p className="max-w-3xl font-lato text-base leading-8 text-black/70 sm:text-lg">
@@ -311,3 +330,83 @@ export default function WhoWeAre() {
     </div>
   );
 }
+
+interface Milestone {
+  period: string;
+  points: string[];
+}
+
+const milestones: Milestone[] = [
+  {
+    period: "2000-02",
+    points: [
+      "Registered with Ministry of Social Welfare",
+      "Launched Bangladesh Childhood Blindness Study",
+    ],
+  },
+  {
+    period: "2003-05",
+    points: [
+      "Registered with NGO Affairs Bureau",
+      "Innovated Key Informant Methodology (KIM)",
+      "Established Child Disability Network in Bangladesh",
+    ],
+  },
+  {
+    period: "2006-08",
+    points: [
+      "Established Wahida & Matin Memorial CSF Eye Hospital",
+      "Expanded services and research to all cause disability",
+    ],
+  },
+  {
+    period: "2009-11",
+    points: [
+      "Conducted ground breaking research into childhood disability",
+      "Provision of Int. training on the KIM",
+    ],
+  },
+  {
+    period: "2012-14",
+    points: [
+      'Opened "Shishu Shorgo" Therapy Centre',
+      "Initiated Inclusive Children Club",
+      "Established CSF Australia",
+      "Expanded research activities in Indonesia",
+    ],
+  },
+  {
+    period: "2015-17",
+    points: [
+      "Established Bangladesh Cerebral Palsy Register (BCPR)",
+      "Established Assistive Device Centre (ADC)",
+      "Opened 6 EI Centres",
+      "Established CSF Nepal",
+    ],
+  },
+  {
+    period: "2018-20",
+    points: [
+      "Research on Early Detection",
+      "Started Support CP Program Initiated",
+      "Established 5 Vision Centres (Dristi Kendro) in Northern region of Bangladesh",
+    ],
+  },
+  {
+    period: "2021-23",
+    points: [
+      "Conducted SMART-CP Trial",
+      'Established "Shishu Shorgo" special school',
+      "Started Ability Club & vocational training for adolescents and young adults with disabilities",
+    ],
+  },
+  {
+    period: "2024-26",
+    points: [
+      "Established multipurpose Centre for Integrated services",
+      "Started CP Nutrition Trial",
+      "GLMCPR Regional Hub Initiated",
+      "Orthosis production initiated at ADC",
+    ],
+  },
+];

@@ -21,7 +21,7 @@ export default function ResearchCard({
     <Link
       href={`/what-we-do/our-research/${id}`}
       data-clickable-card
-      className="group flex h-[25rem] w-full flex-col overflow-hidden border border-black/15 bg-white shadow-[6px_6px_0_0_rgba(33,30,32,0.16)] transition duration-300 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-primary hover:shadow-[8px_8px_0_0_#ec1b23] sm:h-[27rem]"
+      className="group flex h-[25rem] w-full flex-col overflow-hidden border border-black/15 bg-white transition duration-300 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-primary sm:h-[27rem]"
     >
       {/* Image Container */}
       <div className="relative flex-1 min-h-[160px] w-full overflow-hidden">
