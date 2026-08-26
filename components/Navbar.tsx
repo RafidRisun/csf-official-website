@@ -26,9 +26,9 @@ export default function Navbar() {
       href: "/who-we-are",
       label: "Who We Are",
       children: [
-        { href: "/who-we-are/our-people", label: "Our People" },
-        { href: "/who-we-are/our-history", label: "Our History" },
         { href: "/who-we-are/where-we-work", label: "Where We Work" },
+        { href: "/who-we-are/our-history", label: "Our History" },
+        { href: "/who-we-are/our-people", label: "Our People" },
         { href: "/who-we-are/our-network", label: "Our Network" },
       ],
     },

@@ -268,7 +268,7 @@ export default function WhoWeAre() {
             href="/who-we-are/our-history"
             className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-secondary sm:w-fit"
           >
-            Read our full history →
+            Learn more about our history →
           </Link>
         </div>
       </SectionWrapper>
