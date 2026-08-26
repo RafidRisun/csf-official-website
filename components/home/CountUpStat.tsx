@@ -3,14 +3,20 @@
 import { useEffect, useRef, useState } from "react";
 
 type CountUpStatProps = {
-  description: string;
-  number: number;
+  description?: string;
+  number?: number;
+  end?: number;
+  duration?: number;
 };
 
-const COUNT_DURATION_MS = 2550;
-
-export default function CountUpStat({ description, number }: CountUpStatProps) {
+export default function CountUpStat({
+  description,
+  number,
+  end,
+  duration = 2550,
+}: CountUpStatProps) {
   const containerRef = useRef<HTMLDivElement>(null);
+  const targetValue = end ?? number ?? 0;
   const [count, setCount] = useState(0);
 
   useEffect(() => {
@@ -26,13 +32,10 @@ export default function CountUpStat({ description, number }: CountUpStatProps) {
         const startTime = performance.now();
 
         const updateCount = (currentTime: number) => {
-          const progress = Math.min(
-            (currentTime - startTime) / COUNT_DURATION_MS,
-            1,
-          );
+          const progress = Math.min((currentTime - startTime) / duration, 1);
           const easedProgress = 1 - Math.pow(1 - progress, 3);
 
-          setCount(Math.floor(number * easedProgress));
+          setCount(Math.floor(targetValue * easedProgress));
 
           if (progress < 1) {
             animationFrame = window.requestAnimationFrame(updateCount);
@@ -42,7 +45,7 @@ export default function CountUpStat({ description, number }: CountUpStatProps) {
         animationFrame = window.requestAnimationFrame(updateCount);
         observer.disconnect();
       },
-      { threshold: 0.35 },
+      { threshold: 0.2 },
     );
 
     observer.observe(container);
@@ -51,12 +54,18 @@ export default function CountUpStat({ description, number }: CountUpStatProps) {
       observer.disconnect();
       window.cancelAnimationFrame(animationFrame);
     };
-  }, [number]);
+  }, [targetValue, duration]);
 
+  // Render purely the animated number if description is omitted (e.g., inside Marquee card)
+  if (!description) {
+    return <span ref={containerRef}>{count.toLocaleString("en-US")}</span>;
+  }
+
+  // Full card render layout
   return (
     <div
       ref={containerRef}
-      aria-label={`${number.toLocaleString("en-US")} plus ${description}`}
+      aria-label={`${targetValue.toLocaleString("en-US")} plus ${description}`}
       className="flex items-center py-6 font-lato sm:px-5 sm:py-7 first:sm:pl-0 last:sm:pr-0"
     >
       <div aria-hidden="true">
