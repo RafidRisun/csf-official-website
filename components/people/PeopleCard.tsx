@@ -18,8 +18,7 @@ export default function PeopleCard({
   return (
     <Link
       href={`/who-we-are/our-people/${id}`}
-      data-clickable-card
-      className="group flex h-[28rem] w-full flex-col overflow-hidden border border-black/15 bg-white transition duration-300 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-primary sm:h-[30rem]"
+      className="group flex h-[28rem] w-full flex-col overflow-hidden rounded-md bg-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:h-[30rem]"
     >
       {/* Profile Image Area */}
       <div className="relative flex-1 min-h-0 w-full overflow-hidden bg-gray-100">
@@ -29,7 +28,7 @@ export default function PeopleCard({
             alt={name}
             fill
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-            className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+            className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
           />
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-gray-200">
@@ -41,7 +40,7 @@ export default function PeopleCard({
       </div>
 
       {/* Card Info Content */}
-      <div className="flex h-40 flex-col justify-between gap-3 border-t-4 border-primary bg-white p-5 text-black transition-colors duration-300 group-hover:bg-black group-hover:text-white">
+      <div className="flex flex-col h-40 justify-between gap-3 p-5 bg-white text-black transition-colors duration-300 group-hover:bg-black group-hover:text-white">
         <div className="flex flex-col gap-1">
           <h3 className="font-afacad text-xl font-bold tracking-tight text-gray-900 group-hover:text-white transition-colors duration-300 sm:text-2xl">
             {name}

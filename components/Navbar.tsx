@@ -8,6 +8,7 @@ import { usePathname } from "next/navigation";
 type NavItem = {
   href: string;
   label: string;
+  parentActionLabel?: string;
   children?: Array<{ href: string; label: string }>;
 };
 
@@ -25,6 +26,7 @@ export default function Navbar() {
     {
       href: "/who-we-are",
       label: "Who We Are",
+      parentActionLabel: "Learn about us →",
       children: [
         { href: "/who-we-are/where-we-work", label: "Where We Work" },
         { href: "/who-we-are/our-history", label: "Our History" },
@@ -35,6 +37,7 @@ export default function Navbar() {
     {
       href: "/what-we-do",
       label: "What We Do",
+      parentActionLabel: "Explore Our Work →",
       children: [
         { href: "/what-we-do/our-services", label: "Our Services" },
         { href: "/what-we-do/news-stories", label: "News & Stories" },
@@ -45,6 +48,7 @@ export default function Navbar() {
     {
       href: "/work-with-us",
       label: "Work With Us",
+      parentActionLabel: "Contribute to our cause →",
       children: [
         { href: "/donate", label: "Donate" },
         { href: "/work-with-us/volunteering", label: "Volunteer" },
@@ -134,7 +138,7 @@ export default function Navbar() {
 
           {/* Desktop Primary Nav */}
           <div className="flex min-h-0 flex-1 items-center justify-center font-lato text-black">
-            {navLinks.map(({ href, label, children }) => {
+            {navLinks.map(({ href, label, parentActionLabel, children }) => {
               const isActive =
                 href === "/" ? pathname === "/" : pathname.startsWith(href);
               const isSubmenuOpen = desktopSubmenuOpen === href;
@@ -180,31 +184,45 @@ export default function Navbar() {
                     )}
                   </Link>
 
+                  {/* Mega Menu Dropdown */}
                   {children && (
                     <div
                       aria-label={`${label} submenu`}
-                      className={`absolute left-0 top-full z-50 min-w-64 border-t-4 border-primary bg-white transition-[opacity,transform,visibility] duration-200 ${
+                      className={`absolute left-0 top-full z-50 min-w-64 divide-y divide-gray-100 border-t-4 border-primary bg-white shadow-xl transition-[opacity,transform,visibility] duration-200 ${
                         isSubmenuOpen
                           ? "pointer-events-auto visible translate-y-0 opacity-100"
                           : "pointer-events-none invisible translate-y-2 opacity-0"
                       }`}
                     >
-                      {children.map((child) => {
-                        const isChildActive = pathname.startsWith(child.href);
+                      {/* Submenu List Container */}
+                      <div className="flex flex-col">
+                        {/* Highlighted Main Page Link at the top of the list */}
+                        <Link
+                          href={href}
+                          onClick={() => setDesktopSubmenuOpen(null)}
+                          className="block border-b border-gray-100 bg-primary/10 px-5 py-3.5 text-xs font-bold uppercase tracking-[0.09em] text-primary transition-colors hover:bg-primary hover:text-white"
+                        >
+                          {parentActionLabel}
+                        </Link>
 
-                        return (
-                          <Link
-                            key={child.href}
-                            href={child.href}
-                            onClick={() => setDesktopSubmenuOpen(null)}
-                            className={`block border-b border-white/15 px-5 py-4 text-sm font-regular uppercase tracking-[0.09em] text-black transition-colors last:border-b-0 hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:outline-none ${
-                              isChildActive ? "bg-primary text-white" : ""
-                            }`}
-                          >
-                            {child.label}
-                          </Link>
-                        );
-                      })}
+                        {/* Child Links */}
+                        {children.map((child) => {
+                          const isChildActive = pathname.startsWith(child.href);
+
+                          return (
+                            <Link
+                              key={child.href}
+                              href={child.href}
+                              onClick={() => setDesktopSubmenuOpen(null)}
+                              className={`block px-5 py-3 text-xs font-bold uppercase tracking-[0.09em] text-black transition-colors hover:bg-primary hover:text-white ${
+                                isChildActive ? "bg-primary text-white" : ""
+                              }`}
+                            >
+                              {child.label}
+                            </Link>
+                          );
+                        })}
+                      </div>
                     </div>
                   )}
                 </div>
@@ -344,6 +362,18 @@ export default function Navbar() {
 
                   {children && isSubmenuOpen && (
                     <div className="border-l-4 border-primary bg-secondary py-1">
+                      {/* Overview Mobile Link */}
+                      <Link
+                        href={href}
+                        onClick={closeMobileMenu}
+                        className={`block border-b border-white/10 px-6 py-3 text-xs font-bold uppercase tracking-[0.1em] text-primary transition-colors hover:text-white ${
+                          pathname === href ? "bg-primary text-white" : ""
+                        }`}
+                      >
+                        {label} Overview →
+                      </Link>
+
+                      {/* Children Links */}
                       {children.map((child) => (
                         <Link
                           key={child.href}
