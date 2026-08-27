@@ -31,7 +31,7 @@ export const servicesData = [
   {
     id: 1,
     image: "/images/services/1.jpg",
-    title: "CSF Global Celebrated Int. Day of Person with Disabilities",
+    title: "Case Detection and Treatment",
     description:
       "Community based diagnosis, treatment and assistive device dissemination program for children and adolescents.",
   },
