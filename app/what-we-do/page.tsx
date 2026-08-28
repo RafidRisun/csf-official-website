@@ -1,3 +1,4 @@
+"use client";
 import AssistiveDeviceCard from "@/components/AssistiveDeviceCard";
 import NewsCard from "@/components/NewsCard";
 import PageHeader from "@/components/PageHeader";
@@ -12,6 +13,8 @@ import {
 } from "@/constants/data";
 import Image from "next/image";
 import Link from "next/link";
+import { useState } from "react";
+import { impactStats } from "./our-services/page";
 
 const operatingPrinciples = [
   [
@@ -62,6 +65,7 @@ const approachPillars = [
 ];
 
 export default function HowWeWork() {
+  const [isExpanded, setIsExpanded] = useState(false);
   return (
     <div className="flex w-full flex-col items-center overflow-hidden bg-white">
       <PageHeader
@@ -72,58 +76,85 @@ export default function HowWeWork() {
 
       <section className="w-full border-b border-black/10 bg-white py-14 sm:py-20 lg:py-24">
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-12 px-4 sm:px-6 lg:px-4">
-          <div className="grid gap-8 lg:grid-cols-[0.78fr_1.22fr] lg:gap-16">
-            <div>
-              <p className="mb-4 font-afacad text-xs font-bold uppercase tracking-[0.22em] text-primary sm:text-sm">
-                From evidence to action
-              </p>
-              <h2 className="font-afacad text-4xl font-bold leading-[0.95] tracking-[-0.035em] text-secondary sm:text-5xl lg:text-6xl">
-                One connected
-                <span className="block text-primary">system of support.</span>
-              </h2>
-            </div>
-            <div className="border-l-4 border-primary pl-6">
-              <p className="font-lato text-base leading-8 text-black/70 sm:text-lg sm:leading-9">
-                CSF Global uses an integrated, community-based approach to
-                disability and child health. The Key Informant Method helps
-                local volunteers find children who may otherwise remain unseen;
-                mobile medical teams then connect diagnosis to treatment,
-                rehabilitation, assistive technology, and continued support.
-              </p>
-              <p className="mt-5 font-lato text-base leading-8 text-black/70 sm:text-lg sm:leading-9">
-                Clinical care is only one part of the work. We also strengthen
-                family groups, inclusive education, nutrition services, national
-                registration systems, and advocacy that removes the barriers
-                surrounding a child.
-              </p>
+          <div className="border-l-4 border-primary pl-6">
+            <p className="font-lato text-base leading-8 text-black/70 sm:text-lg sm:leading-9">
+              CSF Global uses an integrated, community-based approach to
+              disability and child health. The Key Informant Method helps local
+              volunteers find children who may otherwise remain unseen; mobile
+              medical teams then connect diagnosis to treatment, rehabilitation,
+              assistive technology, and continued support.
+            </p>
+            <p className="mt-5 font-lato text-base leading-8 text-black/70 sm:text-lg sm:leading-9">
+              Clinical care is only one part of the work. We also strengthen
+              family groups, inclusive education, nutrition services, national
+              registration systems, and advocacy that removes the barriers
+              surrounding a child.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        aria-label="Our impact in numbers"
+        className="w-full bg-white py-8"
+      >
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-4">
+          {/* Grid Container with Expandable Mask & Max-Height */}
+          <div
+            className={`relative transition-[max-height] duration-500 ease-in-out ${
+              isExpanded
+                ? "max-h-[2000px] [mask-image:none]"
+                : "max-h-[170px] overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent_100%)] sm:max-h-[160px]"
+            }`}
+          >
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+              {impactStats.map((stat) => {
+                const IconComponent = stat.icon;
+                return (
+                  <div
+                    key={stat.description}
+                    className="flex items-center gap-3.5 rounded-lg border border-gray-100 bg-gray-50/70 p-4 transition-colors hover:border-primary/20 hover:bg-white hover:shadow-sm"
+                  >
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-primary/10 text-primary">
+                      <IconComponent className="h-5 w-5" />
+                    </div>
+                    <div className="flex flex-col">
+                      <span className="font-afacad text-2xl font-bold leading-none text-black">
+                        {stat.count.toLocaleString("en-US")}+
+                      </span>
+                      <span className="mt-1 font-lato text-xs font-medium leading-tight text-gray-600">
+                        {stat.description}
+                      </span>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
 
-          <div className="grid w-full border border-black bg-black md:grid-cols-3">
-            {operatingPrinciples.map(([number, title, description], index) => (
-              <div
-                key={number}
-                className={`min-h-56 border border-white/15 p-6 sm:p-8 ${
-                  index === 1
-                    ? "bg-primary text-white"
-                    : "bg-secondary text-white"
+          {/* Show More / Show Less Toggle Button */}
+          <div className="mt-6 flex justify-center">
+            <button
+              type="button"
+              onClick={() => setIsExpanded(!isExpanded)}
+              className="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-5 py-2 text-xs font-bold uppercase tracking-[0.1em] text-black shadow-sm transition-all hover:border-primary hover:bg-primary hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              <span>{isExpanded ? "Show Less" : "Show All Stats"}</span>
+              <svg
+                viewBox="0 0 12 8"
+                aria-hidden="true"
+                className={`h-2.5 w-2.5 transition-transform duration-300 ${
+                  isExpanded ? "rotate-180" : ""
                 }`}
               >
-                <span
-                  className={`font-afacad text-sm font-bold tracking-[0.18em] ${
-                    index === 1 ? "text-secondary" : "text-primary"
-                  }`}
-                >
-                  {number}
-                </span>
-                <h3 className="mt-8 font-afacad text-2xl font-bold sm:text-3xl">
-                  {title}
-                </h3>
-                <p className="mt-3 font-lato text-sm leading-6 text-white/70 sm:text-base">
-                  {description}
-                </p>
-              </div>
-            ))}
+                <path
+                  d="M1 1.25 6 6.25l5-5"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                />
+              </svg>
+            </button>
           </div>
         </div>
       </section>
@@ -160,17 +191,6 @@ export default function HowWeWork() {
       </SectionWrapper>
 
       <SectionWrapper title="News & Stories" backgroundColor="white">
-        <div className="grid w-full gap-6 lg:grid-cols-[0.75fr_1.25fr] lg:items-end">
-          <p className="font-afacad text-3xl font-bold leading-tight text-secondary sm:text-4xl">
-            The work is measured in lives, not only outputs.
-          </p>
-          <p className="font-lato text-base leading-8 text-black/65 sm:text-lg">
-            Follow the programs, people, and community partnerships behind the
-            numbers—from awareness events and volunteer action to clinical and
-            rehabilitation milestones.
-          </p>
-        </div>
-
         <div className="flex w-full snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-4">
           {newsData.slice(0, 4).map((news) => (
             <div
@@ -190,7 +210,7 @@ export default function HowWeWork() {
         </Link>
       </SectionWrapper>
 
-      <section className="relative isolate flex min-h-[36rem] w-full items-center overflow-hidden border-y-8 border-primary bg-black px-4 py-20 sm:px-6 lg:px-4">
+      <section className="relative isolate flex min-h-[36rem] w-full items-center overflow-hidden bg-black px-4 py-20 sm:px-6 lg:px-4">
         <Image
           src="/images/momandson.jpg"
           alt="A mother and child supported by CSF Global"
@@ -198,13 +218,10 @@ export default function HowWeWork() {
           sizes="100vw"
           className="-z-20 object-cover object-center"
         />
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(0,0,0,0.96),rgba(0,0,0,0.72)_55%,rgba(0,0,0,0.18))]" />
+        <div className="absolute inset-0 -z-10 bg-black/30" />
 
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-12 text-white">
           <div className="max-w-4xl">
-            <p className="font-afacad text-xs font-bold uppercase tracking-[0.22em] text-primary sm:text-sm">
-              Our approach
-            </p>
             <h2 className="mt-4 font-afacad text-4xl font-bold leading-[0.95] tracking-[-0.035em] sm:text-5xl lg:text-6xl">
               A continuous cycle of
               <span className="block text-primary">learning and action.</span>
@@ -217,7 +234,7 @@ export default function HowWeWork() {
             </p>
           </div>
 
-          <div className="grid w-full border border-white/25 bg-black/65 backdrop-blur-sm md:grid-cols-3">
+          <div className="grid w-full bg-black/65 backdrop-blur-sm md:grid-cols-3">
             {[
               ["Research", "Understand"],
               ["Service", "Respond"],
@@ -225,7 +242,7 @@ export default function HowWeWork() {
             ].map(([label, action], index) => (
               <div
                 key={label}
-                className="flex items-center justify-between border border-white/15 p-5 sm:p-6"
+                className="flex items-center justify-between p-5 sm:p-6"
               >
                 <div>
                   <p className="font-afacad text-xs font-bold uppercase tracking-[0.18em] text-primary">
@@ -247,7 +264,7 @@ export default function HowWeWork() {
 
       <section className="w-full bg-white py-14 sm:py-20 lg:py-24">
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-10 px-4 sm:px-6 lg:px-4">
-          <div className="grid gap-6 lg:grid-cols-[1fr_0.7fr] lg:items-end">
+          {/* <div className="grid gap-6 lg:grid-cols-[1fr_0.7fr] lg:items-end">
             <div>
               <p className="font-afacad text-xs font-bold uppercase tracking-[0.22em] text-primary sm:text-sm">
                 The three pillars
@@ -260,15 +277,12 @@ export default function HowWeWork() {
               Every pillar strengthens the others, keeping the model practical,
               accountable, and rooted in real lives.
             </p>
-          </div>
+          </div> */}
 
-          <div className="grid w-full border border-black bg-black lg:grid-cols-3">
+          <div className="flex flex-col gap-4 w-full">
             {approachPillars.map((pillar) => (
-              <article
-                key={pillar.number}
-                className="flex h-full flex-col border border-black bg-white"
-              >
-                <div className="relative min-h-64 overflow-hidden">
+              <article key={pillar.number} className="flex h-full bg-white">
+                <div className="relative min-h-64 w-1/2 overflow-hidden">
                   <Image
                     src={pillar.image}
                     alt={pillar.alt}
@@ -303,26 +317,6 @@ export default function HowWeWork() {
             <p className="font-afacad text-3xl font-bold leading-tight text-secondary sm:text-4xl">
               Field evidence shapes every practical decision.
             </p>
-            <div className="mt-6 grid grid-cols-2 border border-black bg-black">
-              {[
-                ["64", "District roots"],
-                ["KIM", "Early detection"],
-                ["CP", "National register"],
-                ["Open", "Shared learning"],
-              ].map(([value, label]) => (
-                <div
-                  key={label}
-                  className="min-h-28 border border-white/15 bg-secondary p-4 text-white"
-                >
-                  <p className="font-afacad text-2xl font-bold text-primary">
-                    {value}
-                  </p>
-                  <p className="mt-2 font-lato text-xs uppercase tracking-[0.1em] text-white/60">
-                    {label}
-                  </p>
-                </div>
-              ))}
-            </div>
           </div>
           <p className="font-lato text-base leading-8 text-black/70 sm:text-lg sm:leading-9">
             Population-based studies and clinical insights reveal the visual,
