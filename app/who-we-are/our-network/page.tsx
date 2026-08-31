@@ -2,7 +2,7 @@
 
 import NetworkCard from "@/components/NetworkCard";
 import SectionWrapper from "@/components/SectionWrapper";
-import { networksData } from "@/constants/data";
+import { networksData } from "@/constants/network";
 
 export default function OurNetwork() {
   return (
@@ -15,6 +15,8 @@ export default function OurNetwork() {
               id={service.id}
               title={service.title}
               description={service.description}
+              logo={service.logo}
+              link={service.link}
             />
           ))}
         </div>

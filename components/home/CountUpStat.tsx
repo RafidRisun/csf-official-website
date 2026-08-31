@@ -68,7 +68,10 @@ export default function CountUpStat({
       aria-label={`${targetValue.toLocaleString("en-US")} plus ${description}`}
       className="flex items-center py-6 font-lato sm:px-5 sm:py-7 first:sm:pl-0 last:sm:pr-0"
     >
-      <div aria-hidden="true">
+      <div
+        aria-hidden="true"
+        className="flex flex-col text-center gap-2 items-start sm:items-center"
+      >
         <p className="text-2xl font-bold leading-none tracking-[-0.025em] text-primary sm:text-4xl">
           {count.toLocaleString("en-US")}+
         </p>

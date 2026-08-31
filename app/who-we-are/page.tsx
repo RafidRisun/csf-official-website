@@ -6,7 +6,8 @@ import InteractiveMap from "@/components/InteractiveMap";
 import NetworkCard from "@/components/NetworkCard";
 import PageHeader from "@/components/PageHeader";
 import SectionWrapper from "@/components/SectionWrapper";
-import { networksData, partners } from "@/constants/data";
+import { partners } from "@/constants/data";
+import { networksData } from "@/constants/network";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -280,18 +281,16 @@ export default function WhoWeAre() {
           practical knowledge move in both directions.
         </p>
 
-        <div className="flex w-full snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-4">
-          {networksData.slice(0, 4).map((network) => (
-            <div
-              key={network.id}
-              className="w-[82vw] min-w-[280px] shrink-0 snap-start md:w-full md:min-w-0"
-            >
-              <NetworkCard
-                id={network.id}
-                title={network.title}
-                description={network.description}
-              />
-            </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-2 w-full items-stretch">
+          {networksData.slice(0, 4).map((service) => (
+            <NetworkCard
+              key={service.id}
+              id={service.id}
+              title={service.title}
+              description={service.description}
+              logo={service.logo}
+              link={service.link}
+            />
           ))}
         </div>
 

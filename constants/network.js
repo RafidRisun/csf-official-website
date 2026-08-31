@@ -231,3 +231,34 @@ export const networkDetailsData = [
     ],
   },
 ];
+
+export const networksData = [
+  {
+    id: 1,
+    title: "Asian Institute of Disability & Development (AIDD)",
+    logo: "/images/partners/3.png",
+    link: "https://www.disabilityasia.org/",
+    description:
+      "Our vision is to serve as a hub for regional and global disability experts, researchers, trainers to increase expertise and competence on disability in order to help improve the lives of people with disabilities.",
+  },
+  {
+    id: 2,
+    title: "Global LMIC Cerebral Palsy Register (GLM CPR)",
+    logo: "/images/partners/Picture9.png",
+    link: "https://www.glmcpr.org/",
+    description:
+      "The Gobal Low and Middle Income Cerebral Palsy Register (GLM CPR) is a collaborative network involving a group of organisations and individuals with no documented obligations. Our purpose is to collect and share information, resources, tools, and lessons and enhance communication and support.",
+  },
+  {
+    id: 3,
+    title: "Child Disability Network (CDN)",
+    description:
+      "Enforcing a barrier-free environment promoting social equity and full participation.",
+  },
+  {
+    id: 4,
+    title: "Asian Childhood Cataracts Special Interest Group (ACC-SIG)",
+    description:
+      "ACC-SIG is a free network of Asian eye care professionals dedicated to standardizing childhood cataract management to eliminate preventable blindness in the region.",
+  },
+];

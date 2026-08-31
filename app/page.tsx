@@ -34,17 +34,30 @@ export default function Home() {
         </div>
       </section>
 
-      <SectionWrapper title="About Us" backgroundColor="primary">
-        <p className="font-lato text-base text-justify leading-8 text-white/90 sm:text-lg sm:leading-9">
-          CSF Global is an evidence driven non-profit organization dedicated to
-          building an inclusive society for children with disabilities. Since
-          2000, CSF Global has combined research, early detection, eye care,
-          rehabilitation, assistive technology, inclusive education, and
-          advocacy to prevent avoidable disability, strengthen communities, and
-          ensure children and families have access to essential services and
-          opportunities.
-        </p>
-      </SectionWrapper>
+      <section
+        className={`relative flex w-full items-center justify-center bg-[#E0000B]`}
+      >
+        <div
+          className={`mx-auto flex w-full max-w-7xl flex-col items-start justify-start text-black gap-5 px-4 py-14 sm:gap-7 sm:px-6 sm:py-20 lg:gap-9 lg:px-4 lg:py-24`}
+        >
+          <div className="flex items-center gap-4">
+            <h2
+              className={`font-afacad text-3xl font-bold tracking-[-0.025em] sm:text-4xl lg:text-5xl text-white`}
+            >
+              About Us
+            </h2>
+          </div>
+          <p className="font-lato text-base text-justify leading-8 text-white/90 sm:text-lg sm:leading-9">
+            CSF Global is an evidence driven non-profit organization dedicated
+            to building an inclusive society for children with disabilities.
+            Since 2000, CSF Global has combined research, early detection, eye
+            care, rehabilitation, assistive technology, inclusive education, and
+            advocacy to prevent avoidable disability, strengthen communities,
+            and ensure children and families have access to essential services
+            and opportunities.
+          </p>
+        </div>
+      </section>
 
       <section
         aria-labelledby="core-work-heading"
@@ -159,7 +172,7 @@ export default function Home() {
       </SectionWrapper>
 
       <SectionWrapper
-        title="Our Gratitude Goes To Our Partners"
+        title="Thank you for standing besides us!"
         backgroundColor="white"
       >
         <div className="mt-4 w-full overflow-hidden py-7 sm:mt-6 sm:py-9">

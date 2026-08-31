@@ -26,18 +26,18 @@ export default function Navbar() {
     {
       href: "/who-we-are",
       label: "Who We Are",
-      parentActionLabel: "Learn about us →",
+      parentActionLabel: "About us →",
       children: [
-        { href: "/who-we-are/where-we-work", label: "Where We Work" },
         { href: "/who-we-are/our-history", label: "Our History" },
         { href: "/who-we-are/our-people", label: "Our People" },
+        { href: "/who-we-are/where-we-work", label: "Our Geographical Reach" },
         { href: "/who-we-are/our-network", label: "Our Network" },
       ],
     },
     {
       href: "/what-we-do",
       label: "What We Do",
-      parentActionLabel: "Explore Our Work →",
+      parentActionLabel: "Our Work →",
       children: [
         { href: "/what-we-do/our-services", label: "Our Services" },
         { href: "/what-we-do/news-stories", label: "News & Stories" },
@@ -66,19 +66,9 @@ export default function Navbar() {
       mark: "f",
     },
     {
-      href: "https://www.instagram.com/csfglobal/",
-      label: "Instagram",
-      mark: "ig",
-    },
-    {
       href: "https://www.youtube.com/@csfglobal9926",
       label: "YouTube",
       mark: "▶",
-    },
-    {
-      href: "https://www.linkedin.com/company/csf-global",
-      label: "LinkedIn",
-      mark: "in",
     },
   ];
 

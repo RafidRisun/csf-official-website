@@ -177,31 +177,6 @@ export const partners = [
   "/images/partners/Picture22.jpg",
 ];
 
-export const networksData = [
-  {
-    id: 1,
-    title: "Child Disability Network (CDN)",
-    description:
-      "Enforcing a barrier-free environment promoting social equity and full participation.",
-  },
-  {
-    id: 2,
-    title: "Asian Childhood Cataracts Special Interest Group (ACC-SIG)",
-    description:
-      "ACC-SIG is a free network of Asian eye care professionals dedicated to standardizing childhood cataract management to eliminate preventable blindness in the region.",
-  },
-  {
-    id: 3,
-    title: "National Forum of Organizations Working with Disabled (NFOWD)",
-    description:
-      "As an active member of the National Forum of Organizations Working with the Disabled (NFOWD), CSF collaborates with civil society organizations to advocate for disability rights, contribute to national policy, and advance inclusive development across Bangladesh.",
-  },
-  {
-    id: 4,
-    title: "Health Alliance Bangladesh (HAB)",
-  },
-];
-
 export const researchData = [
   {
     id: 1,

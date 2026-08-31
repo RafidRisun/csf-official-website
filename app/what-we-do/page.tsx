@@ -113,10 +113,10 @@ export default function HowWeWork() {
                 return (
                   <div
                     key={stat.description}
-                    className="flex items-center gap-3.5 rounded-lg border border-gray-100 bg-gray-50/70 p-4 transition-colors hover:border-primary/20 hover:bg-white hover:shadow-sm"
+                    className="flex items-center gap-3.5 rounded-lg border border-gray-100 bg-gray-50/70 p-4 transition-colors hover:border-primary/20 hover:bg-white hover:shadow-sm cursor-default"
                   >
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-primary/10 text-primary">
-                      <IconComponent className="h-5 w-5" />
+                    <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-md bg-primary/10 text-primary">
+                      <IconComponent className="h-9 w-9" />
                     </div>
                     <div className="flex flex-col">
                       <span className="font-afacad text-2xl font-bold leading-none text-black">
@@ -171,7 +171,7 @@ export default function HowWeWork() {
           </p>
         </div>
 
-        <div className="flex w-full snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-3">
+        <div className="flex w-full snap-x snap-mandatory gap-4 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-3">
           {servicesData.map((service) => (
             <div
               key={service.id}
@@ -191,7 +191,7 @@ export default function HowWeWork() {
       </SectionWrapper>
 
       <SectionWrapper title="News & Stories" backgroundColor="white">
-        <div className="flex w-full snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-4">
+        <div className="flex w-full snap-x snap-mandatory gap-2 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-4">
           {newsData.slice(0, 4).map((news) => (
             <div
               key={news.id}
@@ -216,9 +216,9 @@ export default function HowWeWork() {
           alt="A mother and child supported by CSF Global"
           fill
           sizes="100vw"
-          className="-z-20 object-cover object-center"
+          className="-z-20 object-cover object-center -scale-x-100"
         />
-        <div className="absolute inset-0 -z-10 bg-black/30" />
+        <div className="absolute inset-0 -z-10 bg-black/40" />
 
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-12 text-white">
           <div className="max-w-4xl">
@@ -329,7 +329,7 @@ export default function HowWeWork() {
           </p>
         </div>
 
-        <div className="flex w-full snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-4">
+        <div className="flex w-full snap-x snap-mandatory gap-4 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-4">
           {researchData.slice(0, 4).map((research) => (
             <div
               key={research.id}

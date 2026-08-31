@@ -1,34 +1,52 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function NetworkCard({
   id,
   title,
   description,
+  link,
+  logo,
 }: {
   id: number;
   title: string;
   description?: string;
+  link?: string;
+  logo?: string;
 }) {
   return (
     <Link
-      href={`/who-we-are/our-network/${id}`}
+      href={link || `/who-we-are/our-network/${id}`}
       data-clickable-card
-      className="group flex min-h-[16rem] w-full flex-col justify-between overflow-hidden border border-black/15 border-t-4 border-t-primary bg-white p-5 shadow-sm transition duration-300 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-secondary sm:min-h-[18rem] sm:p-6"
+      className="group flex min-h-[18rem] w-full flex-col justify-between overflow-hidden border border-black/15 border-t-4 border-t-primary bg-white p-5 shadow-sm transition duration-300 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-secondary sm:min-h-[20rem] sm:p-6"
     >
-      {/* Content Section */}
-      <div className="flex flex-col gap-2.5 sm:gap-3">
-        <h2 className="text-xl sm:text-2xl font-afacad font-bold text-black group-hover:text-white transition-colors duration-300 line-clamp-2">
+      {/* Top Header: Optional Logo & Title */}
+      <div className="flex flex-col items-center gap-3">
+        {/* Logo Container (Handles light/dark hover contrast) */}
+        {logo && (
+          <div className="relative h-22 w-32 shrink-0 overflow-hidden rounded p-1.5 transition-colors duration-300">
+            <Image
+              src={logo}
+              alt={`${title} logo`}
+              fill
+              className="object-contain"
+            />
+          </div>
+        )}
+
+        <h2 className="font-afacad text-xl font-bold text-black transition-colors duration-300 group-hover:text-white sm:text-2xl line-clamp-2">
           {title}
         </h2>
+
         {description && (
-          <p className="text-xs sm:text-sm font-lato font-normal sm:font-medium text-gray-700 group-hover:text-white/90 transition-colors duration-300 line-clamp-4">
+          <p className="font-lato text-xs text-gray-600 transition-colors duration-300 group-hover:text-white/80 sm:text-sm line-clamp-3">
             {description}
           </p>
         )}
       </div>
 
       {/* Action CTA */}
-      <span className="text-right w-full text-base sm:text-lg font-lato font-medium text-primary group-hover:text-white transition-colors duration-300 pt-4">
+      <span className="pt-4 text-right font-lato text-base font-medium text-primary transition-colors duration-300 group-hover:text-white sm:text-lg">
         Read More &rarr;
       </span>
     </Link>
