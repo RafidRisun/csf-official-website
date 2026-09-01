@@ -2,7 +2,7 @@ export const homeCoreAreas = [
   {
     title: "Research",
     description:
-      "We turn field data into practical evidence that strengthens programs, informs policy, and improves outcomes for children with disabilities.",
+      "Epidemiological, cohort, case-control, randomized controlled trials and implementation science research to generate evidence for policy and practice, and to inform the design of programs and services.",
     image: "/images/research/1.jpg",
     alt: "CSF Global researchers working with community data",
     href: "/what-we-do/our-research",
@@ -10,7 +10,7 @@ export const homeCoreAreas = [
   {
     title: "Service",
     description:
-      "We connect children and families with early detection, rehabilitation, therapy, education, and essential assistive devices.",
+      "We connect children and families with early detection, rehabilitation, therapy, education, vocational and community services promoting social inclusion and essential assistive devices.",
     image: "/images/services/1.jpg",
     alt: "A child receiving support through a CSF Global service",
     href: "/what-we-do/our-services",
@@ -18,7 +18,7 @@ export const homeCoreAreas = [
   {
     title: "Empowerment",
     description:
-      "We equip families and local communities with the knowledge, confidence, networks, and opportunities to lead lasting change.",
+      "We equip families and local communities with Allied health, community rehabilitation, research capacity and caregiver support to ensure children with disabilities can participate fully in their communities.",
     image: "/images/parents.jpg",
     alt: "Parents participating in a CSF Global community program",
     href: "/what-we-do/our-services/4",
@@ -26,7 +26,7 @@ export const homeCoreAreas = [
   {
     title: "Advocacy",
     description:
-      "We challenge barriers, advance disability rights, and promote inclusive systems where every child can participate fully.",
+      "Advocacy and awareness for stigma reduction, social inclusion, risk prevention, and timely access and adherence to essential services for children with disabilities and their families.",
     image: "/images/news/2.jpeg",
     alt: "CSF Global advocates engaging with their community",
     href: "/what-we-do/our-services/6",

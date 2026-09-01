@@ -1,415 +1,407 @@
 export const servicesDetailsData = [
   {
     id: "1",
-    slug: "Case Detection and Treatment",
-    title: "Case Detection and Treatment",
+    slug: "medical-services",
+    title: "Medical Services",
     tagline:
-      "A cost-effective social mobilization strategy identifying children with disabilities across hard-to-reach communities.",
-    category: "Community Mobilization & Health",
+      "Delivering early clinical diagnosis, specialized medical care, surgical referrals, and free sight-saving operations for children and individuals with disabilities across Bangladesh.",
+    category: "Clinical & Surgical Interventions",
     body: [
       {
         type: "heading",
         level: 1,
-        content: "Key informant methodology (KIM)",
+        content: "Comprehensive Medical & Surgical Interventions",
       },
       {
         type: "paragraph",
         content:
-          "The Key Informant Methodology (KIM) is a foundation for all our projects and services. Pioneered in partnership with the London School of Hygiene and Tropical Medicine, KIM provides a cost-effective mechanism for identifying children in low- and middle-income countries, like Bangladesh, where the remoteness of rural communities and poor access to health, education, and rehabilitation services renders other methods ineffective.",
-      },
-      {
-        type: "paragraph",
-        content:
-          "KIM was piloted by means of extensive field research in Bangladesh, and has been successfully replicated in China, India, Iran, Ghana, and Malawi.",
+          "Our Medical Services unit focuses on early clinical evaluation, direct treatment, and surgical correction for infants, children, and adolescents suffering from congenital conditions, physical impairments, and underlying co-morbidities. By bringing specialist medical teams directly to regional communities, we bridge the gap between rural populations and critical healthcare.",
       },
       {
         type: "heading",
         level: 2,
-        content: "What is KIM?",
+        content: "Core Clinical & Treatment Services",
       },
       {
         type: "paragraph",
         content:
-          "KIM is an innovative social mobilization strategy to enable community-based diagnosis, treatment, and provision of assistive devices for children and adolescents with disability throughout hard-to-reach regional and rural areas of Bangladesh.",
-      },
-      {
-        type: "callout",
-        variant: "info",
-        title: "Two Key Roles of KIM",
-        content:
-          "1. Providing data on the frequency and causes of disability in children and adolescents in the community.\n2. Identifying and providing services to children and adolescents with disability, be it clinical, educational, or rehabilitative.",
-      },
-      {
-        type: "heading",
-        level: 2,
-        content: "Community Volunteers are Essential to the Success of KIM",
-      },
-      {
-        type: "paragraph",
-        content:
-          "Our innovative approach to case finding requires well-trained and highly motivated community volunteers to act in the role of key informants. Key informants are people who know their community well, either through their occupational or social roles. They are commonly health workers, school teachers, NGO staff, government staff, religious leaders, traditional healers, local journalists, or other people actively involved in their local social networks.",
-      },
-      {
-        type: "callout",
-        variant: "success",
-        title: "Volunteer Impact Milestone",
-        content:
-          "Over 25,000 community volunteers have received training on case detection and primary eye care using the key informant method.",
-      },
-      {
-        type: "paragraph",
-        content:
-          "Adults with disability play an important role as key informants. Challenging stigma and assumptions about the impact of disability, KIs educate families of children with disability and forge linkages between families and local services.",
-      },
-      {
-        type: "heading",
-        level: 2,
-        content: "Diagnosis, Treatment, and Provision of Assistive Devices",
-      },
-      {
-        type: "image",
-        src: "/images/services/1.jpg",
-        alt: "Young girl receiving admission to the CSF mobile medical camp for diagnosis of suspected vision impairment",
-        caption:
-          "Young girl receiving admission to the CSF mobile medical camp for diagnosis of suspected vision impairment",
-      },
-      {
-        type: "paragraph",
-        content:
-          "For children identified through KIM, we arrange medical camps where our specialist mobile medical team travels to local communities to perform examinations, provide diagnosis, identify causality, provide advice, give information, and refer children to appropriate project-subsidized services and treatments.",
-      },
-      {
-        type: "quote",
-        quoteText:
-          "Using KIM, we have identified more than 18,500 blind children and adolescents and over 6,500 children and adolescents with other forms of impairments such as cleft palate, cleft lip, visual impairment, hearing loss, epilepsy, hydrocephalus, clubfoot, and cerebral palsy throughout Bangladesh.",
-      },
-      {
-        type: "heading",
-        level: 3,
-        content: "Core Interventions Provided",
+          "We manage a broad spectrum of medical needs ranging from primary health camps to specialized surgical procedures arranged in collaboration with partner healthcare institutions.",
       },
       {
         type: "list",
         format: "bullet",
         items: [
-          "Providing free assistive devices to children and adolescents with impairments (including glasses, white canes, wheelchairs, special chairs, special shoes, and crutches).",
-          "Providing fully subsidized surgeries to children and adolescents with disabilities in partnership with partner hospitals.",
+          "Physiotherapy assessments and physical rehabilitation planning",
+          "Specialized health services for spasticity, malnutrition, and congenital conditions",
+          "Mobile health camps for rapid diagnosis and medical consultation",
+          "Free eye care screenings, vision tests, and advanced cataract surgeries",
+          "Targeted nutritional counseling for children with developmental delays",
+          "Direct medical interventions and ongoing management for children with epilepsy",
         ],
+      },
+      {
+        type: "image",
+        src: "/images/services/1.jpg",
+        alt: "Mobile health camp medical checkup for children",
+        caption:
+          "CSF Global specialized medical camp providing preliminary health assessments and surgical referrals in Sirajganj.",
+      },
+      {
+        type: "callout",
+        variant: "info",
+        title: "Surgical & Ophthalmological Care",
+        content:
+          "Through our partner hospital networks, we provide fully subsidized surgical referrals for conditions including congenital cataracts, strabismus, clubfoot, cleft lip, cleft palate, and hydrocephalus.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        content: "Medical Impact & Achievements",
+      },
+      {
+        type: "paragraph",
+        content:
+          "Our clinical interventions have reached thousands of families across hard-to-reach districts, drastically reducing preventable blindness and untreated chronic conditions.",
+      },
+      {
+        type: "list",
+        format: "bullet",
+        items: [
+          "25,570+ individuals received free spectacles to restore clear vision",
+          "9,250+ children received free cataract surgery, restoring their functional sight",
+          "1,274+ persons with disabilities received comprehensive ophthalmological assessments",
+          "1,250+ children received specialized medical consultations at regional health centers",
+          "420+ children diagnosed with epilepsy received specialized ongoing treatment",
+        ],
+      },
+      {
+        type: "quote",
+        quoteText:
+          "By providing early diagnosis, free optical appliances, and corrective surgeries, we give children with disabilities a clear path toward education, mobility, and community participation.",
       },
     ],
   },
   {
     id: "2",
-    slug: "wahida-matin-child-vision-centre",
-    title: "CSF Wahida Matin Child Vision Centre",
+    slug: "allied-health-and-rehabilitation",
+    title: "Allied Health and Rehabilitation",
     tagline:
-      "A modern pediatric hospital providing specialized sight-restoring surgeries and comprehensive eye care services to children across Bangladesh.",
-    category: "Pediatric Hospital & Surgical Care",
+      "Providing early interventions, goal-directed physical therapy, speech therapy, tele-rehabilitation, and assistive devices to empower children and youth with disabilities.",
+    category: "Rehabilitation & Developmental Therapy",
     body: [
       {
-        type: "image",
-        src: "/images/services/patch.jpg",
-        alt: "Young girl wearing an eye patch after receiving cataract surgery.",
-        caption:
-          "Young girl wearing an eye patch after receiving cataract surgery.",
+        type: "heading",
+        level: 1,
+        content: "Empowering Growth Through Allied Health Services",
       },
       {
         type: "paragraph",
         content:
-          "Established in 2008, the Wahida Matin Child Vision Centre is a modern pediatric hospital dedicated to providing specialized eye services to blind and vision-impaired children.",
-      },
-      {
-        type: "paragraph",
-        content:
-          "Based in Dhaka, our hospital has a specialized human resource infrastructure and the necessary equipment to perform sight-restoring cataract surgery for blind children. Additionally, counseling is provided to children and their parents prior to and post-surgery to ensure optimum vision outcomes following treatment.",
-      },
-      {
-        type: "paragraph",
-        content:
-          "The Wahida Matin Child Vision Centre is closely linked to our case detection and treatment program. Children and adolescents identified through the Key Informant Methodology (KIM) are supported to travel to Dhaka to receive sight-restoring surgery. All costs associated with travel and treatment are fully subsidized by our program.",
-      },
-      {
-        type: "callout",
-        variant: "success",
-        title: "Surgical Impact Milestone",
-        content:
-          "Since the hospital was established, we have provided free cataract surgery to over 7,500 children and adolescents.",
+          "Our Allied Health and Rehabilitation services are designed to maximize functional independence and social inclusion for children and adolescents with developmental delays and physical impairments. By combining specialized therapeutic disciplines with community-level delivery, we ensure continuous care from early infancy through adolescence.",
       },
       {
         type: "heading",
         level: 2,
-        content: "Our Activities",
+        content: "Key Service Components",
+      },
+      {
+        type: "paragraph",
+        content:
+          "We offer age-tailored therapeutic interventions and modern digital health solutions to reach families both in specialized clinics and within their homes.",
       },
       {
         type: "list",
         format: "bullet",
         items: [
-          "Comprehensive Eye Care: Provides vision screening, refraction, and treatment for common childhood eye conditions.",
-          "Rehabilitation and Low Vision Support: Offers vision therapy, assistive devices, and guidance for children with low or partial vision.",
-          "Community Outreach: Conducts school vision programs, awareness campaigns, and parent education sessions on eye health.",
-          "Training and Collaboration: Works with local health workers, teachers, and government partners to strengthen community-based child eye health systems.",
+          "Early Intervention (0–2 years): Timely screening and early therapeutic support to foster optimal early childhood development.",
+          "Active Goal-Directed Therapy (2–10 years): Structured rehabilitation programs focusing on motor skills, mobility, and functional independence.",
+          "Speech and Language Therapy (2–10 years): Interventions targeting communication barriers, speech articulation, and swallowing difficulties.",
+          "Assistive Devices & Mobility Aids: Custom fitting, distribution, and maintenance of mobility and sensory adaptive equipment.",
+          "Tele-Rehabilitation (<18 years): Remote consultation, monitoring, and guidance for families unable to visit physical centers regularly.",
+          "Community Screening & Home Therapy: Extending therapy frameworks directly into local communities and family homes.",
         ],
       },
       {
-        type: "paragraph",
+        type: "image",
+        src: "/images/services/2.jpg",
+        alt: "Child receiving physical therapy and assistive device fitting",
+        caption:
+          "A physical therapist conducting a goal-directed rehabilitation session with a young child.",
+      },
+      {
+        type: "callout",
+        variant: "info",
+        title: "Holistic Rehabilitation Approach",
         content:
-          "The Wahida Matin Child Vision Centre stands as a model for accessible pediatric eye care, combining clinical services, education, and advocacy to protect the sight and future of children across Bangladesh.",
+          "Therapy plans are personalized to match each child's developmental goals, integrating adaptive equipment, parental guidance, and ongoing progress tracking.",
       },
       {
         type: "heading",
         level: 2,
-        content: "Research & Program Evaluation",
+        content: "Rehabilitation Impact & Accomplishments",
       },
       {
         type: "paragraph",
         content:
-          "In addition, our hospital conducts epidemiological and qualitative research with support from the International Centre for Eye Health (ICEH) and conducts frequent program monitoring and evaluation.",
+          "Through integrated early screening, mobility distribution, and tele-health outreach, our programs have created measurable improvements in quality of life across rural communities.",
+      },
+      {
+        type: "list",
+        format: "bullet",
+        items: [
+          "1,255+ infants and children benefited from Early Detection & Early Intervention programs",
+          "2,141+ wheelchairs and other assistive mobility devices distributed",
+          "3,882+ children received specialized rehabilitation and therapy services",
+          "2,078+ white canes provided to visually impaired children and youth",
+          "600+ children received continuous care through Telerehabilitation Services",
+          "358+ hearing aids provided to children with hearing impairments",
+          "238+ children received speech and language therapy",
+        ],
+      },
+      {
+        type: "quote",
+        quoteText:
+          "Providing early therapeutic support and appropriate adaptive technology allows children with disabilities to gain independence, attend school, and participate fully in daily life.",
       },
     ],
   },
   {
     id: "3",
-    slug: "Rehabilitation and Therapy",
-    title: "Rehabilitation and Therapy",
+    slug: "shishu-shorgo-special-school",
+    title: "“Shishu Shorgo” Special School",
     tagline:
-      "Empowering children with Cerebral Palsy and developmental disabilities through localized therapy, home-based care, and adaptive education.",
-    category: "Rehabilitation & Special Education",
+      "A dedicated center delivering individualized learning, therapeutic education, life skills training, and inclusive school transition programs for children with cerebral palsy and severe disabilities.",
+    category: "Inclusive Education & Special Needs",
     body: [
       {
-        type: "image",
-        src: "/images/gallery/1.jpg",
-        alt: "Group Therapy Session.",
-        caption: "Group therapy session for children with cerebral palsy.",
+        type: "heading",
+        level: 1,
+        content: "Nurturing Growth at Shishu Shorgo Special School",
       },
       {
         type: "paragraph",
         content:
-          "Children with cerebral palsy (CP) can experience movement problems varying from barely noticeable to extremely severe. Although there is no cure for CP, physiotherapy from an early age can help children with cerebral palsy improve their quality of life.",
-      },
-      {
-        type: "paragraph",
-        content:
-          "We provide physiotherapy as well as hands-on training to the parents of children with CP to help them learn correct movement practices, maximizing their child's abilities while preventing deformities and contractures.",
+          "The “Shishu Shorgo” (Children's Haven) Special School provides an intensive, holistic educational and therapeutic environment tailored specifically for children with cerebral palsy, intellectual disabilities, and complex developmental needs. By combining specialized teaching methodologies with active physical and speech therapy, the school prepares children for everyday independence and mainstream academic integration.",
       },
       {
         type: "heading",
         level: 2,
-        content: "Shishu Shorgo Centre",
+        content: "Core Educational & Therapeutic Features",
       },
       {
         type: "paragraph",
         content:
-          "Shishu Shorgo is a specialized education and rehabilitation program operated under the CSF Centre in Nukali, Shahjadpur, Sirajganj. The centre is dedicated to supporting children with Cerebral Palsy (CP) and other disabilities by promoting their mental, physical, emotional, and social development in an inclusive and nurturing environment.",
+          "Shishu Shorgo operates on child-centered learning models designed to address both cognitive development and daily living skills.",
+      },
+      {
+        type: "list",
+        format: "bullet",
+        items: [
+          "Individualized Education Plans (IEPs): Tailored academic and developmental roadmaps created for every student based on individual assessments.",
+          "Therapeutic Learning Integration: Seamless combining of classroom instruction with daily physical, occupational, and speech therapy routines.",
+          "Functional & Life Skills Training: Practical training in self-care, mobility, communication, and social interaction.",
+          "Creative Arts & Physical Wellness: Engaging activities involving music, art therapy, recreational sports, and creative expression.",
+          "Mainstream Education Transition: Preparing and placing students into mainstream primary schools with ongoing support.",
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/services/3.jpg",
+        alt: "Children participating in classroom activities at Shishu Shorgo Special School",
+        caption:
+          "Students engaged in interactive learning and therapeutic exercises at the Shishu Shorgo center.",
       },
       {
         type: "callout",
         variant: "info",
-        title: "Our Vision & Mission",
+        title: "Intensive 6-Month Rehabilitation Program",
         content:
-          "Vision: Help children with cerebral palsy and special needs reach their fullest potential and gradually integrate into mainstream education and society with dignity, confidence, and independence.\n\nMission: Provide child-centered, ability-based education using adaptive teaching tools, assistive devices, play-based learning, and individualized education plans (IEPs).",
+          "The Shishu Shorgo center offers a specialized 6-month intensive therapy and learning program designed to accelerate physical mobility and cognitive milestones for children with cerebral palsy.",
       },
       {
         type: "heading",
-        level: 3,
-        content: "Core Activities at Shishu Shorgo",
+        level: 2,
+        content: "Educational Impact & Achievements",
+      },
+      {
+        type: "paragraph",
+        content:
+          "Our specialized educational framework has opened doors for hundreds of children who were previously excluded from formal education.",
       },
       {
         type: "list",
         format: "bullet",
         items: [
-          "Inclusive Education: Implements individualized education plans (IEPs) using adaptive materials and play-based methods.",
-          "Therapeutic Support: Provides physiotherapy, occupational therapy, and early intervention services.",
-          "Parental and Community Involvement: Trains caregivers, conducts regular parent meetings, and promotes inclusion through awareness.",
-          "Continuous Assessment: Regularly monitors each child’s academic and functional progress for tailored development.",
+          "499+ children with disabilities received pre-school and early childhood education through Shishu Shorgo centers",
+          "200+ students with disabilities provided with scholarships to support higher and ongoing education",
+          "Dozens of students successfully transitioned into mainstream schools following primary intervention",
         ],
       },
       {
-        type: "heading",
-        level: 2,
-        content: "Home-Based Rehabilitation",
-      },
-      {
-        type: "paragraph",
-        content:
-          "Children and adolescents with disability in regional and remote areas of Bangladesh often face numerous barriers when accessing therapy and rehabilitation services. To increase the uptake of rehabilitation in rural areas, we train parents to deliver home-based physiotherapy, early stimulation, and speech therapy.",
-      },
-      {
-        type: "paragraph",
-        content:
-          "Our trained field workers visit children at their homes and conduct assessments to guide the development of individualized therapy and rehabilitation programs. Parents are taught skills spanning daily living activities, communication, social interaction, orientation, safe movement, play, household tasks, and the use of adaptive devices for schooling.",
-      },
-      {
-        type: "callout",
-        variant: "success",
-        title: "Community Reach",
-        content:
-          "Over 1,250 parents of children with cerebral palsy have participated in our training. Additionally, through our community-based rehabilitation workers, we provide direct home-based rehabilitation to 350 children with vision impairments across 6 thanas (sub-districts).",
-      },
-      {
-        type: "heading",
-        level: 2,
-        content: "CSF Centre (Shahjadpur)",
-      },
-      {
-        type: "paragraph",
-        content:
-          "The CSF Centre in Shahjadpur is one of CSF Global’s flagship community-based rehabilitation initiatives, dedicated to improving the quality of life for children with cerebral palsy and other developmental disabilities in rural Bangladesh.",
-      },
-      {
-        type: "list",
-        format: "bullet",
-        items: [
-          "Therapeutic and Early Intervention Services: Providing physiotherapy, occupational therapy, and individualized care plans.",
-          "Family Empowerment: Training parents and caregivers to deliver effective home-based support and improve daily living outcomes.",
-          "Inclusive Education and Advocacy: Working with local schools and communities to promote accessibility, inclusion, and disability rights awareness.",
-        ],
+        type: "quote",
+        quoteText:
+          "Shishu Shorgo is more than a school—it is a sanctuary where children with severe impairments discover their potential, gain crucial life skills, and build a foundation for lifelong learning.",
       },
     ],
   },
   {
     id: "4",
-    slug: "family-self-help-groups",
-    title: "Family Self-Help Groups",
+    slug: "ability-club-vocational",
+    title: "Ability Club (Vocational)",
     tagline:
-      "Empowering families of children with disabilities through peer support, group problem-solving, self-advocacy, and income generation.",
-    category: "Community Empowerment & Advocacy",
+      "Empowering youth and adolescents with disabilities through life skills development, vocational training, caregiver capacity building, and sustainable livelihood support.",
+    category: "Vocational Training & Empowerment",
     body: [
       {
-        type: "paragraph",
-        content:
-          "Our family self-help groups provide children with disability and their parents with a network of peers with whom to exchange information and learn about disability and human rights, advocacy, and income generation.",
+        type: "heading",
+        level: 1,
+        content: "Building Pathways to Economic & Personal Independence",
       },
       {
         type: "paragraph",
         content:
-          "The groups provide an ideal forum for peer-education, group problem-solving, and the development of self-advocacy skills.",
+          "The Ability Club initiative focuses on bridging the transition from adolescence to adulthood for persons with disabilities. By offering tailored vocational training, life skills education, and caregiver empowerment, we foster self-reliance, community integration, and sustainable livelihood opportunities.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        content: "Key Focus Areas & Programs",
+      },
+      {
+        type: "paragraph",
+        content:
+          "Our structured youth development modules equip participants with practical capabilities needed to navigate daily life and secure economic independence.",
+      },
+      {
+        type: "list",
+        format: "bullet",
+        items: [
+          "Life Skills Development: Essential training in personal independence, decision-making, and social communication.",
+          "Vocational & Livelihood Training: Hands-on skills development in handicrafts, trade tools, and local income-generating activities.",
+          "Caregiver Training & Guidance: Capacity-building workshops for parents, focusing on home-based care, emotional support, and nutritional counseling.",
+          "Educational Support & Mentorship: Guiding adolescents through skill-building tracks and linking them with further educational opportunities.",
+          "Recreational & Cultural Engagement: Organizing inclusive sports, cultural events, and peer networking activities.",
+          "Social Protection Linkages: Connecting families and youth with government disability allowances, legal rights, and social safety nets.",
+        ],
       },
       {
         type: "image",
         src: "/images/services/4.jpg",
-        alt: "Group of parents and their children with disability attending a CSF Family Self-Help Group",
+        alt: "Youth with disabilities participating in a vocational training workshop",
         caption:
-          "Group of parents and their children with disability attending a CSF Family Self-Help Group",
+          "Participants engaging in practical skill-building and livelihood training at an Ability Club workshop.",
       },
       {
         type: "callout",
-        variant: "success",
-        title: "Nationwide Network",
+        variant: "info",
+        title: "Family & Community-Centered Growth",
         content:
-          "We have helped to establish 16 family self-help groups throughout Bangladesh.",
+          "Ability Club works hand-in-hand with parents and caregivers, ensuring that skills learned at the center are reinforced at home while fostering strong community support groups.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        content: "Empowerment Impact & Milestones",
+      },
+      {
+        type: "paragraph",
+        content:
+          "Through skill-building and caregiver support, Ability Club has empowered hundreds of young people with disabilities to contribute meaningfully to their households and local economies.",
+      },
+      {
+        type: "list",
+        format: "bullet",
+        items: [
+          "220+ persons with disabilities completed formal vocational training programs",
+          "430+ caregivers received expert nutritional guidance and home-care training",
+          "Dozens of youth successfully connected to local micro-enterprises and income-generating self-help groups",
+        ],
+      },
+      {
+        type: "quote",
+        quoteText:
+          "By equipping youth with disabilities with practical trade skills and building strong caregiver support systems, Ability Club turns dependency into self-reliance and community leadership.",
       },
     ],
   },
   {
     id: "5",
-    slug: "inclusive-education",
-    title: "Inclusive Education Program",
+    slug: "community-services",
+    title: "Community Services",
     tagline:
-      "Breaking barriers in primary and secondary schools to ensure children with disabilities gain equal access to education and independent futures.",
-    category: "Inclusive Education & Training",
+      "Building an inclusive and informed society through grassroots health education, stakeholder networks, referral networks, and disability rights advocacy across Bangladesh.",
+    category: "Community Mobilization & Advocacy",
     body: [
       {
-        type: "callout",
-        variant: "warning",
-        title: "Key Research Finding",
-        content:
-          "A CSF qualitative study found that of all the disabled children interviewed, only 39% of children with impairments were attending school, compared with 84% of children without impairments. The majority of children stated that a lack of acceptance by the school or parent refusal was the primary cause for non-attendance.",
+        type: "heading",
+        level: 1,
+        content: "Mobilizing Communities for Disability Rights & Health Equity",
       },
       {
         type: "paragraph",
         content:
-          "In response to this study, we developed a program to promote inclusive education in primary and secondary schools. Our inclusive education program is designed for school-aged children who are able to participate in inclusive schooling.",
+          "Our Community Services framework forms the backbone of CSF Global's field operations. By engaging local leaders, health workers, and family networks, we break down social stigma, raise public awareness, and establish sustainable healthcare and rehabilitation networks in rural and underserved regions.",
       },
       {
         type: "heading",
         level: 2,
-        content: "How Our Program Works",
+        content: "Core Community Initiatives",
       },
       {
         type: "paragraph",
         content:
-          "The program objective is to identify appropriate schools and teachers for specialized training in educating children with impairments. A community-based rehabilitation worker acts as an itinerant to support teachers once the child begins school—assisting by developing class teaching materials and providing ongoing guidance.",
+          "We combine grassroots health education with structural advocacy to create lasting social integration for persons with disabilities.",
       },
       {
-        type: "paragraph",
-        content:
-          "Children assessed as unsuitable for inclusive schooling are referred to special schools or vocational training programs where appropriate.",
-      },
-      {
-        type: "quote",
-        quoteText:
-          "We believe that Inclusive Education can provide disabled children with the chance to live successfully and independently, furnishing these children with the necessary means to gain employment and become active members of society.",
-      },
-      {
-        type: "callout",
-        variant: "success",
-        title: "Educational Impact",
-        content:
-          "Over 300 children have benefited from our program, receiving admission to school after their teachers participated in our inclusive education training program.",
-      },
-    ],
-  },
-  {
-    id: "6",
-    slug: "advocacy-and-awareness-raising",
-    title: "Advocacy & Awareness Raising",
-    tagline:
-      "Building an inclusive and informed society through disability rights education, community workshops, and policy advocacy.",
-    category: "Advocacy & Public Awareness",
-    body: [
-      {
-        type: "paragraph",
-        content:
-          "CSF Global actively works to build a more inclusive and informed society through its awareness and advocacy programs. These initiatives educate communities about disability rights, inclusion, and support systems for children with disabilities and their families.",
+        type: "list",
+        format: "bullet",
+        items: [
+          "Community Health Education: Delivering targeted awareness programs on disability prevention, early health screening, and nutrition.",
+          "Stakeholder & Referral Networks: Building strong linkages between local communities, regional hospitals, and specialized rehabilitation facilities.",
+          "Social Inclusion & Rights Advocacy: Conducting workshops and policy outreach to ensure equal access, legal rights, and social protection.",
+          "Infrastructure Accessibility: Constructing physical ramps and adaptive structures across public institutions and community spaces.",
+          "National Disability Registries: Registering children with disabilities (such as BCPR) to track health outcomes and secure government support.",
+        ],
       },
       {
         type: "image",
-        src: "/images/services/6.jpeg",
-        alt: "CSF volunteers speak to passersby at a petition and awareness campaign at Dhaka University",
+        src: "/images/services/5.jpg",
+        alt: "Community health workshop and key informant training session",
         caption:
-          "CSF volunteers speak to passersby at a petition and awareness campaign at Dhaka University.",
-      },
-      {
-        type: "heading",
-        level: 2,
-        content: "Awareness Activities",
-      },
-      {
-        type: "paragraph",
-        content:
-          "CSF conducts community workshops, educational tours, seminars, petitions, and media events to raise public understanding of disability issues. Additional communication efforts include leaflets, posters, written publications, and television and radio programs, which share vital information on protecting children’s health and vision and promoting inclusion.",
-      },
-      {
-        type: "paragraph",
-        content:
-          "The organization also observes international events such as the World Health Organization’s International Day of Persons with Disabilities and White Cane Day, highlighting the rights and contributions of people with disabilities.",
-      },
-      {
-        type: "heading",
-        level: 2,
-        content: "Advocacy and Social Support",
-      },
-      {
-        type: "paragraph",
-        content:
-          "Through its advocacy program, CSF Global informs families about their legal entitlements—including stipends, social security benefits, and low-interest loans offered by the Government’s social protection schemes.",
-      },
-      {
-        type: "paragraph",
-        content:
-          "CSF’s advocacy officers guide parents in accessing these supports and encourage them to develop small businesses for greater independence and financial stability.",
-      },
-      {
-        type: "heading",
-        level: 2,
-        content: "Recent Initiatives",
+          "Community rehabilitation therapists and key informants gathering for a local referral network training session.",
       },
       {
         type: "callout",
         variant: "info",
-        title: "Community Outreach & Petitions",
+        title: "Grassroots Network Strength",
         content:
-          "CSF Global and its volunteers have conducted public petition drives advocating for improved accessibility and inclusion within educational institutions and communities, helping to amplify the voices of persons with disabilities and promote long-term social change.",
+          "Our model relies on training key informants—including teachers, religious leaders, and local health workers—who serve as vital bridges between rural families and essential clinical services.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        content: "Community Impact & Outreach Milestones",
+      },
+      {
+        type: "paragraph",
+        content:
+          "Through extensive field mobilization and volunteer training, our community initiatives have established a self-sustaining ecosystem of care.",
+      },
+      {
+        type: "list",
+        format: "bullet",
+        items: [
+          "31,560+ Key Informants trained to detect disabilities and mobilize local families",
+          "4,870+ children registered with the Bangladesh Cerebral Palsy Register (BCPR)",
+          "457+ community members trained within our primary referral network",
+          "150+ physical access ramps constructed in public spaces and educational centers",
+          "136+ Community Rehabilitation Therapists trained for grassroots interventions",
+        ],
+      },
+      {
+        type: "quote",
+        quoteText:
+          "True inclusion begins at the community level. By educating local networks and building referral pathways, we ensure no child with a disability remains invisible or isolated.",
       },
     ],
   },

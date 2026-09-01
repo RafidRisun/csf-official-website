@@ -152,10 +152,25 @@ export default function OurServices() {
         </div>
       </SectionWrapper>
 
+      {/* Main Services Grid */}
+      <SectionWrapper title="" backgroundColor="white">
+        <div className="grid w-full grid-cols-1 items-stretch sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+          {servicesData.map((service) => (
+            <ServicesCard
+              key={service.id}
+              id={service.id}
+              icon={service.icon}
+              title={service.title}
+              description={service.description}
+            />
+          ))}
+        </div>
+      </SectionWrapper>
+
       {/* Infinite Scroll Marquee Banner */}
       <section
         aria-label="Our impact in numbers"
-        className="w-full overflow-hidden bg-white py-6"
+        className="w-full overflow-hidden bg-white"
       >
         <div className="group flex w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
           <div className="flex w-max animate-marquee gap-4 group-hover:[animation-play-state:paused]">
@@ -183,21 +198,6 @@ export default function OurServices() {
           </div>
         </div>
       </section>
-
-      {/* Main Services Grid */}
-      <SectionWrapper title="" backgroundColor="white">
-        <div className="grid w-full grid-cols-1 items-stretch gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-          {servicesData.map((service) => (
-            <ServicesCard
-              key={service.id}
-              id={service.id}
-              image={service.image}
-              title={service.title}
-              description={service.description}
-            />
-          ))}
-        </div>
-      </SectionWrapper>
     </div>
   );
 }

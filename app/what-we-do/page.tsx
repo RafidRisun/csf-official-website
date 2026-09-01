@@ -159,7 +159,7 @@ export default function HowWeWork() {
         </div>
       </section>
 
-      <SectionWrapper title="Our Services" backgroundColor="grey">
+      <SectionWrapper title="Our Services" backgroundColor="white">
         <div className="grid w-full gap-6 lg:grid-cols-[1fr_0.65fr] lg:items-end">
           <p className="max-w-3xl font-lato text-base leading-8 text-black/70 sm:text-lg">
             Our services form a continuum—from early detection and specialist
@@ -170,24 +170,17 @@ export default function HowWeWork() {
             Care works best when no step stands alone.
           </p>
         </div>
-
-        <div className="flex w-full snap-x snap-mandatory gap-4 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-3">
+        <div className="grid w-full grid-cols-1 items-stretch sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
           {servicesData.map((service) => (
-            <div
+            <ServicesCard
               key={service.id}
-              className="w-[82vw] min-w-[280px] shrink-0 snap-start md:w-full md:min-w-0"
-            >
-              <ServicesCard {...service} />
-            </div>
+              id={service.id}
+              icon={service.icon}
+              title={service.title}
+              description={service.description}
+            />
           ))}
         </div>
-
-        <Link
-          href="/what-we-do/our-services"
-          className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-secondary sm:w-fit sm:self-end"
-        >
-          Explore all services →
-        </Link>
       </SectionWrapper>
 
       <SectionWrapper title="News & Stories" backgroundColor="white">

@@ -3,48 +3,39 @@ import Link from "next/link";
 
 export default function ServicesCard({
   id,
-  image,
+  icon,
   title,
   description,
 }: {
   id: number;
-  image: string;
+  icon: string;
   title: string;
   description: string;
 }) {
-  function truncate(text: string, maxLength: number) {
-    if (text.length <= maxLength) return text;
-    return text.slice(0, maxLength).trimEnd() + "...";
-  }
-
   return (
     <Link
       href={`/what-we-do/our-services/${id}`}
-      className="group flex flex-col h-[26rem] sm:h-[28rem] lg:h-[30rem] w-full shadow-md rounded-sm overflow-hidden bg-white cursor-pointer transition-all duration-300 hover:shadow-xl"
+      className="group relative flex h-[24rem] sm:h-[24rem] lg:h-[26rem] w-full flex-col overflow-hidden rounded-sm bg-white transition-all duration-300 hover:shadow-xl"
     >
-      {/* Image Container */}
-      <div className="relative flex-1 min-h-[160px] w-full overflow-hidden">
-        <Image
-          src={image}
-          alt={title}
-          fill
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-        />
+      {/* Centered SVG Icon Container (Background area) */}
+      <div className="flex h-2/5 w-full items-center justify-center pb-6 transition-opacity duration-300 group-hover:opacity-20">
+        <div className="relative h-20 w-20 sm:h-28 sm:w-28 transition-transform duration-500 ease-out group-hover:scale-110">
+          <Image src={icon} alt={title} fill className="object-contain" />
+        </div>
       </div>
 
-      {/* Content Container */}
-      <div className="flex flex-col h-44 md:h-48 md:group-hover:h-56 items-start justify-between gap-2 p-4 sm:p-5 bg-white group-hover:bg-black transition-all duration-300 shrink-0">
-        <div className="flex flex-col gap-1.5 sm:gap-2 w-full overflow-hidden">
-          <h2 className="text-lg sm:text-xl font-afacad font-bold text-black group-hover:text-white transition-colors duration-300 line-clamp-2">
+      {/* Content Container (Slides UP to cover 100% height on hover) */}
+      <div className="absolute inset-x-0 bottom-0 top-[35%] flex flex-col justify-between bg-white p-5 transition-all duration-500 ease-in-out group-hover:top-0 group-hover:bg-black">
+        <div className="flex flex-col gap-2.5 overflow-hidden">
+          <h2 className="font-afacad text-xl font-bold text-black transition-colors duration-300 group-hover:text-white sm:text-2xl">
             {title}
           </h2>
-          <p className="text-xs sm:text-sm font-lato font-normal text-left sm:text-justify text-gray-800 group-hover:text-gray-200 transition-colors duration-300 line-clamp-3">
-            {truncate(description, 117)}
+          <p className="font-lato text-xs font-normal text-gray-700 transition-colors duration-300 line-clamp-4 group-hover:line-clamp-none group-hover:text-gray-200 sm:text-sm">
+            {description}
           </p>
         </div>
 
-        <span className="text-right w-full text-base sm:text-lg font-lato font-medium text-primary transition-colors duration-300">
+        <span className="w-full pt-3 text-right font-lato text-base font-medium text-primary transition-colors duration-300 group-hover:text-white sm:text-lg">
           Read More &rarr;
         </span>
       </div>

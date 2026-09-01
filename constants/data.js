@@ -30,45 +30,38 @@ export const gallery = [
 export const servicesData = [
   {
     id: 1,
-    image: "/images/services/1.jpg",
-    title: "Case Detection and Treatment",
+    icon: "/svg/services/health.svg",
+    title: "Medical Services",
     description:
-      "Community based diagnosis, treatment and assistive device dissemination program for children and adolescents.",
+      "Diagnosis, medical care (infection, epilepsy, malnutrition, spasticity, congenital conditions), and surgical referral",
   },
   {
     id: 2,
-    image: "/images/services/2.jpg",
-    title: "Wahida Matin Child Vision Centre",
+    icon: "/svg/services/rehab.svg",
+    title: "Allied health and Rehabilitation",
     description:
-      "Specialized eye hospital dedicated to meeting the medical needs of blind and visually impaired children and adolescents.",
+      "Early intervention (0–2 y); active, goal-directed therapy (2–10 y); speech and language therapy (2–10 y); assistive devices and nutrition support (all ages); and tele-rehabilitation (<18 years)",
   },
   {
     id: 3,
-    image: "/images/services/3.jpg",
-    title: "Rehabilitation and Therapy",
+    icon: "/svg/services/study.svg",
+    title: "“Shishu Shorgo” Special School",
     description:
-      "The Shishu Shorgo Centre provides a six-month intensive therapy program for children with cerebral palsy.",
+      "Individualized learning (IEPs), therapeutic interventions, functional and life skills training, creative arts, physical and wellness activities, creative expression, and transition planning",
   },
   {
     id: 4,
-    image: "/images/services/4.jpg",
-    title: "Family Self-help Groups",
+    icon: "/svg/services/vocational.svg",
+    title: "Ability Club (Vocational)",
     description:
-      "Community based income generating support groups for parents and their children with disability.",
+      "Life skills development, Vocational skills and livelihood, educational support, cultural and recreational engagement, advocacy and social protection linkage",
   },
   {
     id: 5,
-    image: "/images/services/5.jpg",
-    title: "Inclusive Education",
+    icon: "/svg/services/community.svg",
+    title: "Community Services",
     description:
-      "Teacher training program to support inclusion of children and adolescents with disability in mainstream schools.",
-  },
-  {
-    id: 6,
-    image: "/images/services/6.jpeg",
-    title: "Advocacy & Awareness Raising",
-    description:
-      "Building an inclusive and informed society through disability rights education, community workshops, and policy advocacy.",
+      "Community health education, nutrition and rehabilitation services, stakeholder networks, referral and social integration",
   },
 ];
 
