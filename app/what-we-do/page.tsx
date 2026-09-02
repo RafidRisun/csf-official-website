@@ -211,7 +211,7 @@ export default function HowWeWork() {
         </div>
       </section>
 
-      <section className="w-full bg-white py-14 sm:py-20 lg:py-24">
+      {/* <section className="w-full bg-white py-14 sm:py-20 lg:py-24">
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-10 px-4 sm:px-6 lg:px-4">
           {/* <div className="grid gap-6 lg:grid-cols-[1fr_0.7fr] lg:items-end">
             <div>
@@ -226,7 +226,7 @@ export default function HowWeWork() {
               Every pillar strengthens the others, keeping the model practical,
               accountable, and rooted in real lives.
             </p>
-          </div> */}
+          </div>
 
           <div className="flex flex-col gap-4 w-full">
             {approachPillars.map((pillar) => (
@@ -258,7 +258,7 @@ export default function HowWeWork() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       <SectionWrapper title="Our Services" backgroundColor="white">
         <div className="grid w-full gap-6 lg:grid-cols-[1fr_0.65fr] lg:items-end">

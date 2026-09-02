@@ -1,12 +1,12 @@
 "use client";
 
-import Counter from "@/components/Counter";
 import CountUpStat from "@/components/home/CountUpStat";
 import InteractiveMap from "@/components/InteractiveMap";
 import NetworkCard from "@/components/NetworkCard";
 import PageHeader from "@/components/PageHeader";
 import SectionWrapper from "@/components/SectionWrapper";
 import { partners } from "@/constants/data";
+import { milestones } from "@/constants/milestones";
 import { networksData } from "@/constants/network";
 import Image from "next/image";
 import Link from "next/link";
@@ -17,19 +17,6 @@ const impactStats = [
   { number: 5412, description: "Received Rehabilitation Support" },
   { number: 4577, description: "Assistive Devices Enhancing Independence" },
   { number: 32373, description: "Communities Strengthened Through Training" },
-];
-
-const countries = [
-  ["BD", "Bangladesh", "Programs & research"],
-  ["NP", "Nepal", "Regional collaboration"],
-  ["ID", "Indonesia", "Knowledge exchange"],
-  ["AU", "Australia", "Research partnership"],
-];
-
-const peopleRoles = [
-  ["01", "Public health", "Evidence that identifies unmet need"],
-  ["02", "Clinical care", "Treatment close to communities"],
-  ["03", "Local leadership", "Change that continues after we leave"],
 ];
 
 export default function WhoWeAre() {
@@ -330,82 +317,3 @@ export default function WhoWeAre() {
   );
 }
 
-interface Milestone {
-  period: string;
-  points: string[];
-}
-
-const milestones: Milestone[] = [
-  {
-    period: "2000-02",
-    points: [
-      "Registered with Ministry of Social Welfare",
-      "Launched Bangladesh Childhood Blindness Study",
-    ],
-  },
-  {
-    period: "2003-05",
-    points: [
-      "Registered with NGO Affairs Bureau",
-      "Innovated Key Informant Methodology (KIM)",
-      "Established Child Disability Network in Bangladesh",
-    ],
-  },
-  {
-    period: "2006-08",
-    points: [
-      "Established Wahida & Matin Memorial CSF Eye Hospital",
-      "Expanded services and research to all cause disability",
-    ],
-  },
-  {
-    period: "2009-11",
-    points: [
-      "Conducted ground breaking research into childhood disability",
-      "Provision of Int. training on the KIM",
-    ],
-  },
-  {
-    period: "2012-14",
-    points: [
-      'Opened "Shishu Shorgo" Therapy Centre',
-      "Initiated Inclusive Children Club",
-      "Established CSF Australia",
-      "Expanded research activities in Indonesia",
-    ],
-  },
-  {
-    period: "2015-17",
-    points: [
-      "Established Bangladesh Cerebral Palsy Register (BCPR)",
-      "Established Assistive Device Centre (ADC)",
-      "Opened 6 EI Centres",
-      "Established CSF Nepal",
-    ],
-  },
-  {
-    period: "2018-20",
-    points: [
-      "Research on Early Detection",
-      "Started Support CP Program Initiated",
-      "Established 5 Vision Centres (Dristi Kendro) in Northern region of Bangladesh",
-    ],
-  },
-  {
-    period: "2021-23",
-    points: [
-      "Conducted SMART-CP Trial",
-      'Established "Shishu Shorgo" special school',
-      "Started Ability Club & vocational training for adolescents and young adults with disabilities",
-    ],
-  },
-  {
-    period: "2024-26",
-    points: [
-      "Established multipurpose Centre for Integrated services",
-      "Started CP Nutrition Trial",
-      "GLMCPR Regional Hub Initiated",
-      "Orthosis production initiated at ADC",
-    ],
-  },
-];
