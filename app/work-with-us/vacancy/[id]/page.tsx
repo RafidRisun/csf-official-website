@@ -60,7 +60,7 @@ export default function OpeningDetails() {
             <div className="mb-8 font-lato">
               <strong className="block text-lg mb-2">Responsibilities:</strong>
               <ul className="list-disc list-inside space-y-2 text-base pl-2">
-                {opening.responsibilities.map((resp, index) => (
+                {opening.responsibilities.map((resp: string, index: number) => (
                   <li key={index} className="leading-relaxed">
                     {resp}
                   </li>

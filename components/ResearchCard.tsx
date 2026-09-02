@@ -10,9 +10,10 @@ import {
   Scroll,
   Accessibility,
 } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
 // Map string keys to Lucide React components
-const iconMap: Record<string, any> = {
+const iconMap: Record<string, LucideIcon> = {
   ClipboardList,
   Stethoscope,
   Apple,
@@ -24,31 +25,37 @@ const iconMap: Record<string, any> = {
 export default function ResearchCard({
   id,
   iconName,
+  image,
   title,
   description,
 }: {
   id: number;
-  iconName: string;
+  iconName?: string;
+  image?: string;
   title: string;
-  description: string;
+  description?: string;
 }) {
   // Fallback to ClipboardList if name doesn't match
-  const IconComponent = iconMap[iconName] || ClipboardList;
-  console.log(
-    "ResearchCard - iconName:",
-    iconName,
-    "Found:",
-    iconMap[iconName] ? "✓" : "✗",
-  );
+  const IconComponent = (iconName && iconMap[iconName]) || ClipboardList;
 
   return (
     <Link
       href={`/what-we-do/our-research/${id}`}
       className="group relative flex h-[24rem] lg:h-[26rem] w-full flex-col overflow-hidden rounded-sm bg-white transition-all duration-300 hover:shadow-xl"
     >
-      {/* Centered Lucide Icon Container */}
-      <div className="flex h-3/5 w-full items-center justify-center p-6 transition-colors duration-500 group-hover:bg-primary/5">
-        <IconComponent className="h-20 w-20 sm:h-28 sm:w-28 stroke-[1.25] text-primary transition-transform duration-500 ease-out group-hover:scale-110" />
+      {/* Supports both current icon-based and legacy image-based cards. */}
+      <div className="relative flex h-3/5 w-full items-center justify-center overflow-hidden transition-colors duration-500 group-hover:bg-primary/5">
+        {image ? (
+          <Image
+            src={image}
+            alt=""
+            fill
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            className="object-cover transition-transform duration-500 group-hover:scale-105"
+          />
+        ) : (
+          <IconComponent className="h-20 w-20 stroke-[1.25] text-primary transition-transform duration-500 ease-out group-hover:scale-110 sm:h-28 sm:w-28" />
+        )}
       </div>
 
       {/* Content Container (Slides UP on Hover) */}
@@ -57,9 +64,11 @@ export default function ResearchCard({
           <h2 className="font-afacad text-xl font-bold text-black transition-colors duration-300 group-hover:text-white sm:text-2xl">
             {title}
           </h2>
-          <p className="font-lato text-xs font-normal text-gray-700 transition-colors duration-300 line-clamp-4 group-hover:line-clamp-none group-hover:text-gray-200 sm:text-sm">
-            {description}
-          </p>
+          {description && (
+            <p className="line-clamp-4 font-lato text-xs font-normal text-gray-700 transition-colors duration-300 group-hover:line-clamp-none group-hover:text-gray-200 sm:text-sm">
+              {description}
+            </p>
+          )}
         </div>
 
         <span className="w-full pt-3 text-right font-lato text-base font-medium text-primary transition-colors duration-300 group-hover:text-white sm:text-lg">
