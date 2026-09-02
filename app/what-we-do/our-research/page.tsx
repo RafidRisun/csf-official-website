@@ -32,12 +32,12 @@ export default function OurResearch() {
         </div>
 
         {/* Research Cards Grid */}
-        <div className="grid w-full grid-cols-1 items-stretch gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        <div className="grid w-full grid-cols-1 items-stretch gap-4 sm:grid-cols-2 md:grid-cols-3">
           {researchData.map((research) => (
             <ResearchCard
               key={research.id}
               id={research.id}
-              image={research.image}
+              iconName={research.iconName}
               title={research.title}
               description={research.description}
             />

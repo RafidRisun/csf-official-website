@@ -159,50 +159,6 @@ export default function HowWeWork() {
         </div>
       </section>
 
-      <SectionWrapper title="Our Services" backgroundColor="white">
-        <div className="grid w-full gap-6 lg:grid-cols-[1fr_0.65fr] lg:items-end">
-          <p className="max-w-3xl font-lato text-base leading-8 text-black/70 sm:text-lg">
-            Our services form a continuum—from early detection and specialist
-            treatment to rehabilitation, family support, inclusive education,
-            and rights-based advocacy.
-          </p>
-          <p className="border-l-4 border-primary pl-5 font-afacad text-2xl font-bold leading-tight text-secondary lg:justify-self-end">
-            Care works best when no step stands alone.
-          </p>
-        </div>
-        <div className="grid w-full grid-cols-1 items-stretch sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
-          {servicesData.map((service) => (
-            <ServicesCard
-              key={service.id}
-              id={service.id}
-              icon={service.icon}
-              title={service.title}
-              description={service.description}
-            />
-          ))}
-        </div>
-      </SectionWrapper>
-
-      <SectionWrapper title="News & Stories" backgroundColor="white">
-        <div className="flex w-full snap-x snap-mandatory gap-2 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-4">
-          {newsData.slice(0, 4).map((news) => (
-            <div
-              key={news.id}
-              className="w-[82vw] min-w-[280px] shrink-0 snap-start md:w-full md:min-w-0"
-            >
-              <NewsCard {...news} />
-            </div>
-          ))}
-        </div>
-
-        <Link
-          href="/what-we-do/news-stories"
-          className="w-full bg-secondary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-primary sm:w-fit sm:self-end"
-        >
-          See all news & stories →
-        </Link>
-      </SectionWrapper>
-
       <section className="relative isolate flex min-h-[36rem] w-full items-center overflow-hidden bg-black px-4 py-20 sm:px-6 lg:px-4">
         <Image
           src="/images/momandson.jpg"
@@ -304,7 +260,80 @@ export default function HowWeWork() {
         </div>
       </section>
 
-      <SectionWrapper title="Our Research" backgroundColor="grey">
+      <SectionWrapper title="Our Services" backgroundColor="white">
+        <div className="grid w-full gap-6 lg:grid-cols-[1fr_0.65fr] lg:items-end">
+          <p className="max-w-3xl font-lato text-base leading-8 text-black/70 sm:text-lg">
+            Our services form a continuum—from early detection and specialist
+            treatment to rehabilitation, family support, inclusive education,
+            and rights-based advocacy.
+          </p>
+          <p className="border-l-4 border-primary pl-5 font-afacad text-2xl font-bold leading-tight text-secondary lg:justify-self-end">
+            Care works best when no step stands alone.
+          </p>
+        </div>
+        <div className="grid w-full grid-cols-1 items-stretch sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 pt-8">
+          {servicesData.map((service) => (
+            <ServicesCard
+              key={service.id}
+              id={service.id}
+              icon={service.icon}
+              title={service.title}
+              description={service.description}
+            />
+          ))}
+        </div>
+      </SectionWrapper>
+
+      <section className="relative isolate flex min-h-[36rem] w-full items-center overflow-hidden bg-black px-4 py-20 sm:px-6 lg:px-4">
+        <Image
+          src="/images/gallery/3.jpg"
+          alt="A mother and child supported by CSF Global"
+          fill
+          sizes="100vw"
+          className="-z-20 object-cover object-center -scale-x-100"
+        />
+        <div className="absolute inset-0 -z-10 bg-black/60" />
+
+        {/* <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
+          <h1 className="font-afacad text-4xl font-bold text-white sm:text-5xl lg:text-6xl">
+            Comprehensive Support for Children & Families
+          </h1>
+          <p className="mt-4 font-lato text-base text-gray-200 sm:text-lg">
+            We deliver integrated healthcare, speech and physical therapy,
+            special education, and grassroots community programs designed to
+            empower individuals with disabilities across Bangladesh.
+          </p>
+        </div> */}
+        <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
+          <span className="font-lato text-sm font-semibold uppercase tracking-wider text-primary sm:text-base">
+            Making an Impact Together
+          </span>
+          <h2 className="mt-2 font-afacad text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl">
+            Building a Inclusive Future for Every Child
+          </h2>
+          <p className="mt-4 max-w-2xl font-lato text-base text-gray-200 sm:text-lg md:text-xl">
+            From early diagnosis and physical therapy to specialized education
+            and vocational training, our integrated care model ensures children
+            with disabilities receive the life-changing support they deserve.
+          </p>
+          <div className="mt-8 flex flex-wrap justify-center gap-4">
+            <Link
+              href="/stay-connected"
+              className="rounded bg-primary px-6 py-3 font-lato text-base font-semibold text-white transition-colors duration-300 hover:bg-primary/90"
+            >
+              Partner With Us
+            </Link>
+            <Link
+              href="/donate"
+              className="rounded border border-white/30 bg-white/10 px-6 py-3 font-lato text-base font-semibold text-white transition-colors duration-300 hover:bg-white/20"
+            >
+              Donate
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <SectionWrapper title="Our Research" backgroundColor="white">
         <div className="grid w-full gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:gap-14">
           <div>
             <p className="font-afacad text-3xl font-bold leading-tight text-secondary sm:text-4xl">
@@ -322,25 +351,38 @@ export default function HowWeWork() {
           </p>
         </div>
 
-        <div className="flex w-full snap-x snap-mandatory gap-4 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-4">
-          {researchData.slice(0, 4).map((research) => (
-            <div
+        <div className="grid w-full grid-cols-1 items-stretch gap-4 sm:grid-cols-2 md:grid-cols-3">
+          {researchData.map((research) => (
+            <ResearchCard
               key={research.id}
+              id={research.id}
+              iconName={research.iconName}
+              title={research.title}
+              description={research.description}
+            />
+          ))}
+        </div>
+      </SectionWrapper>
+
+      <SectionWrapper title="News & Stories" backgroundColor="white">
+        <div className="flex w-full snap-x snap-mandatory gap-2 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-2 md:overflow-visible lg:grid-cols-4">
+          {newsData.slice(0, 4).map((news) => (
+            <div
+              key={news.id}
               className="w-[82vw] min-w-[280px] shrink-0 snap-start md:w-full md:min-w-0"
             >
-              <ResearchCard {...research} />
+              <NewsCard {...news} />
             </div>
           ))}
         </div>
 
         <Link
-          href="/what-we-do/our-research"
-          className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-secondary sm:w-fit sm:self-end"
+          href="/what-we-do/news-stories"
+          className="w-full bg-secondary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-primary sm:w-fit sm:self-end"
         >
-          View all research →
+          See all news & stories →
         </Link>
       </SectionWrapper>
-
       <SectionWrapper title="Our Assistive Devices" backgroundColor="white">
         <div className="grid w-full gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
           <p className="font-afacad text-3xl font-bold leading-tight text-secondary sm:text-4xl">

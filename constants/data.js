@@ -173,43 +173,45 @@ export const partners = [
 export const researchData = [
   {
     id: 1,
-    title: "Childhood Blindness Project Bangladesh (CBPB)",
+    iconName: "ClipboardList",
+    title: "Bangladesh Cerebral Palsy Register (BCPR)",
     description:
-      "The Bangladesh Childhood Blindness Project was an extensive collaborative field research undertaken by a group of ophthalmologists, eye care workers, social workers, experienced eye care program planners and civil society members.",
-    image: "/images/research/1.jpg",
+      "Population-based registry tracking epidemiology, rehabilitation status, and long-term outcomes of children with cerebral palsy across Bangladesh.",
   },
   {
     id: 2,
-    title: "Childhood Disability Study",
+    iconName: "Stethoscope",
+    title: "Child Health and Disability Research",
     description:
-      "The priority of this study was to develop a methodology for developing countries like Bangladesh to identify children with disabilities while also gathering useful epidemiological data on childhood disabilities in Bangladesh using the Key Informant Method (KIM).",
-    image: "/images/research/2.jpg",
+      "Studies on pediatric visual impairment, causes of severe blindness, and prospective cohort trials for improving epilepsy control.",
   },
   {
     id: 3,
-    title: "Rapid Assessment of Avoidable Blindness (RAAB)",
+    iconName: "Apple",
+    title: "Nutrition Research",
     description:
-      "Rapid Assessment of Avoidable Blindness (RAAB) is a simple and rapid survey methodology that can provide data on the prevalence and causes of avoidable blindness.",
-    image: "/images/research/3.jpg",
+      "Epidemiological research on malnutrition prevalence, dietary interventions, and caregiver health among children with disabilities in LMICs.",
   },
   {
     id: 4,
-    title: "Rapid Assessment of Refractive Error (RARE)",
+    iconName: "Earth",
+    title: "National & International Data Collaboration",
     description:
-      "Rapid Assessment of Refractive Error (RARE) is a simple and rapid survey methodology that can provide data on the prevalence and causes of refractive error.",
-    image: "/images/research/4.jpg",
+      "Global research networks expanding CP registers across South Asia (Nepal) and evaluating service utilization in low- and middle-income countries.",
   },
   {
     id: 5,
-    title: "CP Visual Morbidity Study",
-    image: "/images/research/5.jpg",
+    iconName: "Scroll",
+    title: "Evidence-Based Policy Support",
+    description:
+      "Peer-reviewed research and the Key Informant Method (KIM) driving health system planning, caregiver mental health support, and disability advocacy.",
   },
   {
     id: 6,
-    title: "Bangladesh Cerebral Palsy Register (BCPR)",
+    iconName: "Accessibility",
+    title: "Grassroots Assistive Device Innovation",
     description:
-      "BCPR is a collaborative project between CSF Global, Cerebral Palsy Alliance Research Foundation and the University of Sydney, Australia.  BCPR aims to develop a platform for a national Cerebral Palsy Register in Bangladesh to facilitate studies on prevalence, severity, aetiology, associated impairments and risk factors for CP in Bangladesh.",
-    image: "/images/research/6.jpg",
+      "Field-testing and evaluating community-based early intervention outcomes, adaptive equipment utilization, and local rehabilitation models.",
   },
 ];
 
