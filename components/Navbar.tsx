@@ -40,9 +40,9 @@ export default function Navbar() {
       parentActionLabel: "Our Work →",
       children: [
         { href: "/what-we-do/our-services", label: "Our Services" },
-        { href: "/what-we-do/news-stories", label: "News & Stories" },
-        { href: "/what-we-do/our-research", label: "Our Research" },
         { href: "/what-we-do/assistive-devices", label: "Assistive Devices" },
+        { href: "/what-we-do/our-research", label: "Our Research" },
+        { href: "/what-we-do/news-stories", label: "News & Stories" },
       ],
     },
     {
@@ -50,9 +50,9 @@ export default function Navbar() {
       label: "Work With Us",
       parentActionLabel: "Contribute to our cause →",
       children: [
-        { href: "/donate", label: "Donate" },
-        { href: "/work-with-us/volunteering", label: "Volunteer" },
+        { href: "/work-with-us/vacancy", label: "Vacancy" },
         { href: "/work-with-us/internship", label: "Internship" },
+        { href: "/donate", label: "Donate" },
       ],
     },
     { href: "/resources", label: "Resources" },

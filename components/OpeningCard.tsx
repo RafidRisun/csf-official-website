@@ -13,7 +13,7 @@ export default function OpeningCard({
 }) {
   return (
     <Link
-      href={`/work-with-us/volunteering/${id}`}
+      href={`/work-with-us/vacancy/${id}`}
       data-clickable-card
       className="group flex min-h-[16rem] w-full flex-col justify-between overflow-hidden border border-black/15 border-t-4 border-t-primary bg-white p-5 transition duration-300 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-secondary sm:min-h-[18rem] sm:p-6"
     >

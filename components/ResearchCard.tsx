@@ -43,7 +43,7 @@ export default function ResearchCard({
 
   return (
     <Link
-      href={`our-research/${id}`}
+      href={`/what-we-do/our-research/${id}`}
       className="group relative flex h-[24rem] lg:h-[26rem] w-full flex-col overflow-hidden rounded-sm bg-white transition-all duration-300 hover:shadow-xl"
     >
       {/* Centered Lucide Icon Container */}

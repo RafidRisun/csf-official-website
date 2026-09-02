@@ -240,92 +240,92 @@ export const assistiveDevicesData = [
 ];
 
 export const openingData = [
-  {
-    id: 1,
-    slug: "community-field-officer-key-informant-network",
-    title: "Community Field Officer (Key Informant Network)",
-    location: "Sirajganj / Remote Project Sites",
-    type: "Field-based / Flexible",
-    department: "Community Outreach & Identification",
-    commitment: "10-15 hours/week",
-    duration: "6 months (renewable)",
-    overview:
-      "Join our field operations team to facilitate the Key Informant Method (KIM) in rural communities. You will work closely with local community leaders, teachers, and healthcare workers to identify children with unaddressed visual impairments, cerebral palsy, and other neurodevelopmental conditions.",
-    responsibilities: [
-      "Conduct community awareness workshops on early detection of childhood disabilities.",
-      "Train local Key Informants (teachers, religious leaders, healthcare workers) using standardized identification guides.",
-      "Coordinate mobile screening camps and help families travel to diagnostic sites.",
-      "Maintain field logs and submit monthly screening summaries to the project coordinator.",
-    ],
-    requirements: [
-      "Active student or graduate in Social Work, Sociology, Public Health, or related fields.",
-      "Fluency in Bengali; familiarity with local dialects in rural Bangladesh is a strong plus.",
-      "Strong interpersonal communication skills and empathy for underserved communities.",
-      "Willingness to travel to field locations within Sirajganj sub-districts.",
-    ],
-    benefits: [
-      "Hands-on field experience in public health and community-based rehabilitation.",
-      "Certificate of Volunteering and recommendation letter upon successful completion.",
-      "Local field travel allowance provided.",
-    ],
-  },
-  {
-    id: 2,
-    slug: "pediatric-disability-data-research-assistant",
-    title: "Pediatric Disability Data & Research Assistant",
-    location: "Hybrid (Dhaka Office / Remote)",
-    type: "Part-time / Project-based",
-    department: "Research & Surveillance (BCPR)",
-    commitment: "15-20 hours/week",
-    duration: "3 to 6 months",
-    overview:
-      "Assist the research team behind the Bangladesh Cerebral Palsy Register (BCPR) and related epidemiology studies. You will help clean, code, and organize clinical assessment data collected from field diagnostic camps.",
-    responsibilities: [
-      "Perform data entry, validation, and quality checks for BCPR survey responses.",
-      "Assist researchers in preparing literature reviews on pediatric eye health and cerebral palsy in LMICs.",
-      "Format data tables and charts for research publications and national progress reports.",
-      "Collaborate with international partners on dataset organization.",
-    ],
-    requirements: [
-      "Background in Computer Science, Public Health, Statistics, or Health Informatics.",
-      "Proficiency in Excel, Google Sheets, or data analysis tools (R, SPSS, or Python).",
-      "High attention to detail and commitment to data privacy/confidentiality.",
-      "Basic understanding of clinical/medical terminology is preferred.",
-    ],
-    benefits: [
-      "Direct exposure to international research collaborations (e.g., University of Sydney, ICEH).",
-      "Co-authorship or acknowledgment opportunities in project working papers.",
-      "Flexible schedule with remote options.",
-    ],
-  },
-  {
-    id: 3,
-    slug: "inclusive-education-therapy-support-aide",
-    title: "Inclusive Education & Therapy Support Aide",
-    location: "Shishu Shorgo Centre (Shahjadpur, Sirajganj)",
-    type: "On-site / Full or Part-time",
-    department: "Child Rehabilitation & Special Education",
-    commitment: "Flexible (Minimum 2 days/week on-site)",
-    duration: "3 months minimum",
-    overview:
-      "Support teachers and pediatric physiotherapists at our Shishu Shorgo Child Development Centre. You will assist in daily classroom activities, therapy sessions, and play-based learning for children with cerebral palsy and low vision.",
-    responsibilities: [
-      "Assist therapists during group motor-skill exercises and individual therapy routines.",
-      "Help special education instructors prepare adaptive learning materials and visual aids.",
-      "Engage children in inclusive play, art, and music activities.",
-      "Provide physical assistance and guidance during student meals and group mobility drills.",
-    ],
-    requirements: [
-      "Background or interest in Special Education, Physiotherapy, Occupational Therapy, or Child Psychology.",
-      "Patience, warm demeanor, and passion for child welfare.",
-      "Prior experience working with children with special needs is a plus, though not required.",
-    ],
-    benefits: [
-      "Practical experience under the mentorship of licensed physiotherapists and special educators.",
-      "Official certificate of service from CSF Global.",
-      "Direct positive impact on children's daily development and rehabilitation.",
-    ],
-  },
+  // {
+  //   id: 1,
+  //   slug: "community-field-officer-key-informant-network",
+  //   title: "Community Field Officer (Key Informant Network)",
+  //   location: "Sirajganj / Remote Project Sites",
+  //   type: "Field-based / Flexible",
+  //   department: "Community Outreach & Identification",
+  //   commitment: "10-15 hours/week",
+  //   duration: "6 months (renewable)",
+  //   overview:
+  //     "Join our field operations team to facilitate the Key Informant Method (KIM) in rural communities. You will work closely with local community leaders, teachers, and healthcare workers to identify children with unaddressed visual impairments, cerebral palsy, and other neurodevelopmental conditions.",
+  //   responsibilities: [
+  //     "Conduct community awareness workshops on early detection of childhood disabilities.",
+  //     "Train local Key Informants (teachers, religious leaders, healthcare workers) using standardized identification guides.",
+  //     "Coordinate mobile screening camps and help families travel to diagnostic sites.",
+  //     "Maintain field logs and submit monthly screening summaries to the project coordinator.",
+  //   ],
+  //   requirements: [
+  //     "Active student or graduate in Social Work, Sociology, Public Health, or related fields.",
+  //     "Fluency in Bengali; familiarity with local dialects in rural Bangladesh is a strong plus.",
+  //     "Strong interpersonal communication skills and empathy for underserved communities.",
+  //     "Willingness to travel to field locations within Sirajganj sub-districts.",
+  //   ],
+  //   benefits: [
+  //     "Hands-on field experience in public health and community-based rehabilitation.",
+  //     "Certificate of Volunteering and recommendation letter upon successful completion.",
+  //     "Local field travel allowance provided.",
+  //   ],
+  // },
+  // {
+  //   id: 2,
+  //   slug: "pediatric-disability-data-research-assistant",
+  //   title: "Pediatric Disability Data & Research Assistant",
+  //   location: "Hybrid (Dhaka Office / Remote)",
+  //   type: "Part-time / Project-based",
+  //   department: "Research & Surveillance (BCPR)",
+  //   commitment: "15-20 hours/week",
+  //   duration: "3 to 6 months",
+  //   overview:
+  //     "Assist the research team behind the Bangladesh Cerebral Palsy Register (BCPR) and related epidemiology studies. You will help clean, code, and organize clinical assessment data collected from field diagnostic camps.",
+  //   responsibilities: [
+  //     "Perform data entry, validation, and quality checks for BCPR survey responses.",
+  //     "Assist researchers in preparing literature reviews on pediatric eye health and cerebral palsy in LMICs.",
+  //     "Format data tables and charts for research publications and national progress reports.",
+  //     "Collaborate with international partners on dataset organization.",
+  //   ],
+  //   requirements: [
+  //     "Background in Computer Science, Public Health, Statistics, or Health Informatics.",
+  //     "Proficiency in Excel, Google Sheets, or data analysis tools (R, SPSS, or Python).",
+  //     "High attention to detail and commitment to data privacy/confidentiality.",
+  //     "Basic understanding of clinical/medical terminology is preferred.",
+  //   ],
+  //   benefits: [
+  //     "Direct exposure to international research collaborations (e.g., University of Sydney, ICEH).",
+  //     "Co-authorship or acknowledgment opportunities in project working papers.",
+  //     "Flexible schedule with remote options.",
+  //   ],
+  // },
+  // {
+  //   id: 3,
+  //   slug: "inclusive-education-therapy-support-aide",
+  //   title: "Inclusive Education & Therapy Support Aide",
+  //   location: "Shishu Shorgo Centre (Shahjadpur, Sirajganj)",
+  //   type: "On-site / Full or Part-time",
+  //   department: "Child Rehabilitation & Special Education",
+  //   commitment: "Flexible (Minimum 2 days/week on-site)",
+  //   duration: "3 months minimum",
+  //   overview:
+  //     "Support teachers and pediatric physiotherapists at our Shishu Shorgo Child Development Centre. You will assist in daily classroom activities, therapy sessions, and play-based learning for children with cerebral palsy and low vision.",
+  //   responsibilities: [
+  //     "Assist therapists during group motor-skill exercises and individual therapy routines.",
+  //     "Help special education instructors prepare adaptive learning materials and visual aids.",
+  //     "Engage children in inclusive play, art, and music activities.",
+  //     "Provide physical assistance and guidance during student meals and group mobility drills.",
+  //   ],
+  //   requirements: [
+  //     "Background or interest in Special Education, Physiotherapy, Occupational Therapy, or Child Psychology.",
+  //     "Patience, warm demeanor, and passion for child welfare.",
+  //     "Prior experience working with children with special needs is a plus, though not required.",
+  //   ],
+  //   benefits: [
+  //     "Practical experience under the mentorship of licensed physiotherapists and special educators.",
+  //     "Official certificate of service from CSF Global.",
+  //     "Direct positive impact on children's daily development and rehabilitation.",
+  //   ],
+  // },
 ];
 
 export const peopleData = [
