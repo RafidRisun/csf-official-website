@@ -172,7 +172,7 @@ export default function Home() {
       </SectionWrapper>
 
       <SectionWrapper
-        title="Thank you for standing besides us!"
+        title="Thank you for standing beside us!"
         backgroundColor="white"
       >
         <div className="mt-4 w-full overflow-hidden py-7 sm:mt-6 sm:py-9">
