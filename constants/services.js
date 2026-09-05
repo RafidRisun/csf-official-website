@@ -31,10 +31,10 @@ export const servicesDetailsData = [
         type: "list",
         format: "bullet",
         items: [
+          "Free eye care screenings, vision tests, and advanced cataract surgeries",
           "Physiotherapy assessments and physical rehabilitation planning",
           "Specialized health services for spasticity, malnutrition, and congenital conditions",
           "Mobile health camps for rapid diagnosis and medical consultation",
-          "Free eye care screenings, vision tests, and advanced cataract surgeries",
           "Targeted nutritional counseling for children with developmental delays",
           "Direct medical interventions and ongoing management for children with epilepsy",
         ],
