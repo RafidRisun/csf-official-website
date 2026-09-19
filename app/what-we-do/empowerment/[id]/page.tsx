@@ -1,0 +1,53 @@
+import BlockRenderer from "@/components/BlockRenderer";
+import SectionWrapper from "@/components/SectionWrapper";
+import { empowermentPrograms } from "@/constants/empowerment-advocacy";
+import Image from "next/image";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+
+export function generateStaticParams() {
+  return empowermentPrograms.map((program) => ({ id: String(program.id) }));
+}
+
+export default async function EmpowermentDetailsPage({
+  params,
+}: PageProps<"/what-we-do/empowerment/[id]">) {
+  const { id } = await params;
+  const program = empowermentPrograms.find(
+    (item) => String(item.id) === id,
+  );
+
+  if (!program) notFound();
+
+  return (
+    <div className="flex min-h-screen w-full flex-col items-center overflow-hidden bg-white">
+      <div className="flex w-full max-w-7xl px-4 pt-5 sm:px-6 lg:px-4">
+        <Link
+          href="/what-we-do/empowerment"
+          className="bg-primary px-5 py-3 font-lato text-sm font-bold text-white transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        >
+          ← Back to Empowerment
+        </Link>
+      </div>
+      <SectionWrapper title={program.title} backgroundColor="white">
+        <figure className="relative h-[20rem] w-full overflow-hidden border-y border-black/10 sm:h-[28rem] lg:h-[34rem]">
+          <Image
+            src={program.image}
+            alt={program.imageAlt}
+            fill
+            priority
+            sizes="(max-width: 1280px) 100vw, 1280px"
+            className="object-cover"
+          />
+          <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/55 to-transparent" />
+          <figcaption className="absolute bottom-0 left-0 border-l-4 border-primary bg-black/75 px-5 py-3 font-lato text-xs font-bold uppercase tracking-[0.12em] text-white sm:text-sm">
+            {program.title}
+          </figcaption>
+        </figure>
+        <div className="w-full font-lato">
+          <BlockRenderer blocks={program.body} />
+        </div>
+      </SectionWrapper>
+    </div>
+  );
+}

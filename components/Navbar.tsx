@@ -42,6 +42,8 @@ export default function Navbar() {
         { href: "/what-we-do/our-services", label: "Our Services" },
         { href: "/what-we-do/assistive-devices", label: "Assistive Devices" },
         { href: "/what-we-do/our-research", label: "Our Research" },
+        { href: "/what-we-do/empowerment", label: "Empowerment" },
+        { href: "/what-we-do/advocacy", label: "Advocacy" },
         { href: "/what-we-do/news-stories", label: "News & Stories" },
       ],
     },
