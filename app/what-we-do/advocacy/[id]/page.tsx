@@ -36,12 +36,14 @@ export default async function AdvocacyDetailsPage({
             fill
             priority
             sizes="(max-width: 1280px) 100vw, 1280px"
-            className={program.id === 2 ? "object-contain bg-[#f4f4f4]" : "object-cover"}
+            className={
+              program.id === 2 ? "object-contain bg-[#f4f4f4]" : "object-cover"
+            }
           />
           <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/55 to-transparent" />
-          <figcaption className="absolute bottom-0 left-0 border-l-4 border-primary bg-black/75 px-5 py-3 font-lato text-xs font-bold uppercase tracking-[0.12em] text-white sm:text-sm">
+          {/* <figcaption className="absolute bottom-0 left-0 border-l-4 border-primary bg-black/75 px-5 py-3 font-lato text-xs font-bold uppercase tracking-[0.12em] text-white sm:text-sm">
             {program.title}
-          </figcaption>
+          </figcaption> */}
         </figure>
         <div className="w-full font-lato">
           <BlockRenderer blocks={program.body} />
