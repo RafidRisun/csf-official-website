@@ -21,7 +21,7 @@ export const homeCoreAreas = [
       "We equip families and local communities with Allied health, community rehabilitation, research capacity and caregiver support to ensure children with disabilities can participate fully in their communities.",
     image: "/images/parents.jpg",
     alt: "Parents participating in a CSF Global community program",
-    href: "/what-we-do/our-services/4",
+    href: "/what-we-do/empowerment",
   },
   {
     title: "Advocacy",
@@ -29,6 +29,6 @@ export const homeCoreAreas = [
       "Advocacy and awareness for stigma reduction, social inclusion, risk prevention, and timely access and adherence to essential services for children with disabilities and their families.",
     image: "/images/news/2.jpeg",
     alt: "CSF Global advocates engaging with their community",
-    href: "/what-we-do/our-services/6",
+    href: "/what-we-do/advocacy",
   },
 ] as const;
