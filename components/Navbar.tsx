@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { facebookUrl, youtubeChannels } from "@/constants/site";
 
 type NavItem = {
   href: string;
@@ -63,14 +64,9 @@ export default function Navbar() {
 
   const socialLinks = [
     {
-      href: "https://www.facebook.com/csfglobal/",
+      href: facebookUrl,
       label: "Facebook",
       mark: "f",
-    },
-    {
-      href: "https://www.youtube.com/@csfglobal9926",
-      label: "YouTube",
-      mark: "▶",
     },
   ];
 
@@ -120,6 +116,34 @@ export default function Navbar() {
                 <span className="hidden xl:inline">{label}</span>
               </Link>
             ))}
+            <div className="group relative h-full">
+              <button
+                type="button"
+                aria-haspopup="true"
+                className="flex h-full items-center gap-1.5 border-l border-white/15 px-3 text-[10px] font-bold uppercase tracking-[0.1em] transition-colors hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:text-white focus-visible:outline-none"
+              >
+                <span
+                  aria-hidden="true"
+                  className="min-w-3.5 text-center text-[11px] font-black leading-none"
+                >
+                  ▶
+                </span>
+                <span className="hidden xl:inline">YouTube</span>
+              </button>
+              <div className="invisible absolute right-0 top-full z-50 min-w-40 border-t-2 border-primary bg-gray-50 opacity-0 transition-[opacity,visibility] duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                {youtubeChannels.map((channel) => (
+                  <Link
+                    key={channel.href}
+                    href={channel.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block border-b border-black/10 px-4 py-3 text-xs font-bold uppercase tracking-[0.08em] text-black transition-colors last:border-b-0 hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:text-white focus-visible:outline-none"
+                  >
+                    {channel.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
             <Link
               href="/what-we-do/news-stories"
               className="flex h-full items-center bg-primary px-4 text-[10px] font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black focus-visible:outline-none xl:px-5"
@@ -289,6 +313,18 @@ export default function Navbar() {
                   >
                     {mark}
                   </span>
+                </Link>
+              ))}
+              {youtubeChannels.map((channel, index) => (
+                <Link
+                  key={channel.href}
+                  href={channel.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`YouTube ${channel.label}`}
+                  className="flex h-11 items-center justify-center border-r border-white/15 bg-secondary px-3 text-[10px] font-bold uppercase tracking-[0.08em] text-white transition-colors hover:bg-primary"
+                >
+                  YT {index + 1}
                 </Link>
               ))}
               <Link

@@ -75,30 +75,19 @@ function getPublicImageTitle(relativePath: string) {
   return `${getCategoryName(parentFolder)} ${title}`;
 }
 
-async function getPublicImagePaths(
-  directory: string,
-  relativeDirectory = "",
-): Promise<string[]> {
-  const entries = await readdir(directory, { withFileTypes: true });
-  const imagePaths = await Promise.all(
-    entries.map(async (entry) => {
-      const relativePath = path.join(relativeDirectory, entry.name);
-
-      if (entry.isDirectory()) {
-        return getPublicImagePaths(path.join(directory, entry.name), relativePath);
-      }
-
-      return entry.isFile() && imageExtensions.has(path.extname(entry.name).toLowerCase())
-        ? [relativePath]
-        : [];
-    }),
-  );
-
-  return imagePaths.flat();
-}
-
-async function getAllPublicImages(publicRoot: string): Promise<ResourceItem[]> {
-  const imagePaths = await getPublicImagePaths(publicRoot);
+async function getGalleryImages(publicRoot: string): Promise<ResourceItem[]> {
+  const galleryRelativePath = path.join("images", "gallery");
+  const galleryDirectory = path.join(publicRoot, galleryRelativePath);
+  const galleryEntries = await readdir(galleryDirectory, {
+    withFileTypes: true,
+  });
+  const imagePaths = galleryEntries
+    .filter(
+      (entry) =>
+        entry.isFile() &&
+        imageExtensions.has(path.extname(entry.name).toLowerCase()),
+    )
+    .map((entry) => path.join(galleryRelativePath, entry.name));
   const resources = await Promise.all(
     imagePaths.map(async (relativePath) => {
       const href = getPublicHref(relativePath);
@@ -190,31 +179,23 @@ export async function getResourceLibrary(): Promise<ResourceCollection[]> {
 
   return Promise.all(
     categoryFolders.map(async (folderName) => {
+      if (folderName.toLowerCase() === "media") {
+        return {
+          name: getCategoryName(folderName),
+          slug: folderName,
+          resources: await getGalleryImages(publicRoot),
+        };
+      }
+
       const folderResources = await getResourcesFromFolder(
         resourceRoot,
         folderName,
       );
 
-      if (folderName.toLowerCase() !== "media") {
-        return {
-          name: getCategoryName(folderName),
-          slug: folderName,
-          resources: folderResources,
-        };
-      }
-
-      const publicImages = await getAllPublicImages(publicRoot);
-      const resourcesByHref = new Map(
-        [...folderResources, ...publicImages].map((resource) => [
-          resource.href,
-          resource,
-        ]),
-      );
-
       return {
         name: getCategoryName(folderName),
         slug: folderName,
-        resources: [...resourcesByHref.values()],
+        resources: folderResources,
       };
     }),
   );

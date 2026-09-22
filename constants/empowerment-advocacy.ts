@@ -248,7 +248,7 @@ export const advocacyPrograms: WorkArea[] = [
   {
     id: 2,
     icon: "/svg/services/study.svg",
-    image: "/images/resources/guidelines/Early detection.jpg",
+    image: "/images/resources/posters/Early detection.jpg",
     imageAlt: "CSF Global early detection and early intervention poster",
     title: "Posters & Advocacy Materials",
     description:

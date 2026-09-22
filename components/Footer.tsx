@@ -1,200 +1,139 @@
-"use client";
+import { contactDetails, facebookUrl, youtubeChannels } from "@/constants/site";
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
+
+const footerLinks = [
+  { href: "/who-we-are", label: "Who We Are" },
+  { href: "/what-we-do", label: "What We Do" },
+  { href: "/resources", label: "Resources" },
+  { href: "/work-with-us", label: "Work With Us" },
+  { href: "/donate", label: "Donate" },
+  { href: "/stay-connected", label: "Contact Us" },
+];
 
 export default function Footer() {
   return (
-    <footer className="flex w-full flex-col items-center justify-center bg-black font-lato">
-      {/* Top Banner / Newsletter Section */}
-      {/* <div className="relative isolate flex w-full flex-col items-center justify-center overflow-hidden px-4 py-16 sm:py-20 md:py-24">
-        <Image
-          src="/images/gallery/9.jpg"
-          alt="Newsletter background"
-          fill
-          sizes="100vw"
-          className="-z-20 object-cover"
-        />
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(0,0,0,0.94),rgba(0,0,0,0.65)),linear-gradient(0deg,rgba(236,27,35,0.25),transparent)]" />
-
-        <div className="flex w-full max-w-7xl flex-col items-start justify-center gap-7 sm:gap-9">
-          <div>
-            <p className="mb-2 font-afacad text-xs font-bold uppercase tracking-[0.22em] text-primary sm:text-sm">
-              The latest from CSF Global
-            </p>
-            <h2 className="font-afacad text-4xl font-bold tracking-[-0.03em] text-white sm:text-5xl md:text-6xl">
-              Stay connected.
-            </h2>
-          </div>
-
-          <div className="flex w-full flex-col items-start justify-center gap-4 border-t-8 border-primary bg-white p-6 text-black sm:gap-6 sm:p-10 md:flex-row md:items-end md:justify-between md:p-12">
-            <div className="max-w-xl">
-            <h3 className="font-afacad text-2xl font-bold sm:text-3xl">
-              Subscribe to our Newsletter
-            </h3>
-            <p className="mt-2 font-lato text-sm leading-6 text-black/60 sm:text-base">
-              Stay up to date with our activities, events, volunteering
-              opportunities, research, and stories from the field.
-            </p>
-            </div>
-
-            <form
-              onSubmit={(e) => e.preventDefault()}
-              className="flex w-full max-w-xl flex-col gap-2 sm:flex-row md:justify-end"
-            >
-              <input
-                type="email"
-                placeholder="Enter your email"
-                aria-label="Email address"
-                className="w-full flex-1 border border-black/30 bg-white px-4 py-3 text-sm text-black outline-none transition-colors placeholder:text-black/45 focus:border-primary sm:text-base"
-                required
-              />
-              <button
-                type="submit"
-                className="w-full bg-primary px-7 py-3 font-afacad text-sm font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-black sm:w-auto"
-              >
-                Subscribe
-              </button>
-            </form>
-          </div>
-        </div>
-      </div> */}
-
-      {/* Main Footer Content */}
-      <div className="flex w-full max-w-7xl flex-col gap-10 border-t border-white/15 px-4 py-12 text-white sm:px-6 md:grid md:grid-cols-[1.1fr_0.7fr_0.7fr_1.5fr] md:items-start md:py-16 lg:px-4">
-        {/* Brand Column */}
-        <div className="flex flex-col items-start justify-start gap-3">
-          <Image
-            src="/logo.png"
-            alt="CSF Global logo"
-            width={150}
-            height={150}
-            className="h-20 w-20 object-contain sm:h-24 sm:w-24"
-          />
-          <h3 className="font-afacad text-base font-bold uppercase tracking-[0.16em]">
+    <footer className="w-full bg-black font-lato text-white">
+      <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1fr_0.8fr_1.6fr_0.8fr] md:py-14 lg:px-4">
+        <div className="flex flex-col items-start gap-2">
+          <Link href="/" aria-label="CSF Global home" className="inline-block">
+            <Image
+              src="/logo.png"
+              alt="CSF Global logo"
+              width={112}
+              height={112}
+              className="h-20 w-20 object-contain"
+            />
+          </Link>
+          <span className="text-lg font-bold uppercase tracking-[0.14em] text-primary mt-2">
             CSF Global
-          </h3>
-        </div>
-
-        {/* Quick Links */}
-        <div className="flex flex-col items-start justify-start gap-3">
-          <h3 className="font-afacad text-lg font-bold text-primary">
-            Quick Links
-          </h3>
-          <Link
-            href="/who-we-are"
-            className="text-sm font-light transition-colors hover:underline sm:text-base"
-          >
-            About Us
-          </Link>
-          <Link
-            href="/work-with-us/volunteering"
-            className="text-sm font-light transition-colors hover:underline sm:text-base"
-          >
-            Career
-          </Link>
-          <Link
-            href="/donate"
-            className="text-sm font-light transition-colors hover:underline sm:text-base"
-          >
-            Donate
-          </Link>
-        </div>
-
-        {/* Resources */}
-        <div className="flex flex-col items-start justify-start gap-3">
-          <h3 className="font-afacad text-lg font-bold text-primary">
-            Resources
-          </h3>
-          <Link
-            href="/what-we-do/our-research"
-            className="text-sm font-light transition-colors hover:underline sm:text-base"
-          >
-            Our Research
-          </Link>
-          <Link
-            href="/resources"
-            className="text-sm font-light transition-colors hover:underline sm:text-base"
-          >
-            Brochure
-          </Link>
-          <Link
-            href="/"
-            className="text-sm font-light transition-colors hover:underline sm:text-base"
-          >
-            Contact Us
-          </Link>
-        </div>
-
-        {/* Contact Info & Social Links */}
-        <div className="flex flex-col items-start gap-4 sm:gap-3 md:items-end md:text-right">
-          <div className="flex gap-3">
-            <Link
-              href="https://www.facebook.com/CSFGlobal"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook Page"
-              className="flex items-center justify-center border border-white/25 bg-white p-2 transition-colors hover:border-primary hover:bg-primary"
-            >
-              <Image
-                src="/svg/icons/FacebookLogo.svg"
-                alt="Facebook"
-                width={24}
-                height={24}
-                className="h-6 w-6 object-contain"
-              />
-            </Link>
-            <Link
-              href="https://wa.me/1234567890"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="WhatsApp Contact"
-              className="flex items-center justify-center border border-white/25 bg-white p-2 transition-colors hover:border-primary hover:bg-primary"
-            >
-              <Image
-                src="/svg/icons/WhatsappLogo.svg"
-                alt="WhatsApp"
-                width={24}
-                height={24}
-                className="h-6 w-6 object-contain"
-              />
-            </Link>
-            <Link
-              href="https://www.linkedin.com/company/csf-global"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn Profile"
-              className="flex items-center justify-center border border-white/25 bg-white p-2 transition-colors hover:border-primary hover:bg-primary"
-            >
-              <Image
-                src="/svg/icons/LinkedinLogo.svg"
-                alt="LinkedIn"
-                width={24}
-                height={24}
-                className="h-6 w-6 object-contain"
-              />
-            </Link>
-          </div>
-
-          <div className="flex flex-wrap gap-2 text-sm sm:text-base">
-            <span className="text-white font-medium">Mail us:</span>
-            <Link
-              href="mailto:csglobal@gmail.com"
-              className="font-light text-primary hover:underline"
-            >
-              csglobal@gmail.com
-            </Link>
-          </div>
-
-          <div className="flex flex-wrap gap-2 text-sm sm:text-base">
-            <span className="text-white font-medium">Address:</span>
-            <span className="font-light text-primary">Banani, Dhaka</span>
-          </div>
-
-          <p className="mt-2 text-xs font-light text-gray-400 sm:text-sm">
-            © {new Date().getFullYear()} CSF Global. All rights reserved.
+          </span>
+          <p className="max-w-xs text-sm leading-6 text-white/65">
+            Enabling Children, Empowering People
           </p>
         </div>
+
+        <nav aria-label="Footer navigation">
+          <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-primary">
+            Explore
+          </h2>
+          <div className="mt-5 flex flex-col items-start gap-3">
+            {footerLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="text-sm text-white transition-colors hover:text-primary focus-visible:text-primary focus-visible:outline-none"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+        </nav>
+
+        <div>
+          <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-primary">
+            Contact
+          </h2>
+          <address className="mt-5 not-italic text-sm leading-6 text-white/75">
+            <p className="max-w-md text-white">{contactDetails.address}</p>
+            <dl className="mt-5 grid grid-cols-[auto_1fr] gap-x-3 gap-y-2">
+              <dt className="font-bold text-white">Tel:</dt>
+              <dd>
+                <a
+                  href={contactDetails.telephoneHref}
+                  className="transition-colors hover:text-primary focus-visible:text-primary focus-visible:outline-none"
+                >
+                  {contactDetails.telephone}
+                </a>
+              </dd>
+              <dt className="font-bold text-white">Cell:</dt>
+              <dd>
+                <a
+                  href={contactDetails.cellHref}
+                  className="transition-colors hover:text-primary focus-visible:text-primary focus-visible:outline-none"
+                >
+                  {contactDetails.cell}
+                </a>
+              </dd>
+              <dt className="font-bold text-white">Fax:</dt>
+              <dd>{contactDetails.fax}</dd>
+              <dt className="font-bold text-white">Email:</dt>
+              <dd className="min-w-0 break-words">
+                <a
+                  href={contactDetails.emailHref}
+                  className="text-primary transition-colors hover:text-white focus-visible:text-white focus-visible:outline-none"
+                >
+                  {contactDetails.email}
+                </a>
+              </dd>
+            </dl>
+          </address>
+        </div>
+
+        <div>
+          <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-primary">
+            Follow Us
+          </h2>
+          <div className="mt-5 flex flex-col items-start gap-3">
+            <Link
+              href={facebookUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border-b border-white/25 pb-1 text-sm font-bold transition-colors hover:border-primary hover:text-primary focus-visible:text-primary focus-visible:outline-none"
+            >
+              Facebook
+            </Link>
+
+            <div className="group relative">
+              <button
+                type="button"
+                aria-haspopup="true"
+                className="border-b border-white/25 pb-1 text-sm font-bold transition-colors hover:border-primary hover:text-primary focus-visible:border-primary focus-visible:text-primary focus-visible:outline-none"
+              >
+                YouTube
+              </button>
+              <div className="invisible absolute top--10 left-0 z-10 mb-2 min-w-40 border-l-2 border-primary bg-white opacity-0 transition-[opacity,visibility] duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                {youtubeChannels.map((channel) => (
+                  <Link
+                    key={channel.href}
+                    href={channel.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block border-b border-black/10 px-4 py-3 text-xs font-bold uppercase tracking-[0.08em] text-black transition-colors last:border-b-0 hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:text-white focus-visible:outline-none"
+                  >
+                    {channel.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="border-t border-white/15">
+        <p className="mx-auto w-full max-w-7xl px-4 py-5 text-xs text-white/45 sm:px-6 lg:px-4">
+          © {new Date().getFullYear()} CSF Global. All rights reserved.
+        </p>
       </div>
     </footer>
   );

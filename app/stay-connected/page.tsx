@@ -1,43 +1,52 @@
 "use client";
 
 import PageHeader from "@/components/PageHeader";
+import { contactDetails, facebookUrl, youtubeChannels } from "@/constants/site";
 import { Mail, Phone, MapPin, Send, Share2, PlayCircle } from "lucide-react";
 
 const contactMethods = [
   {
     label: "Head Office",
-    value: "House 09, Road 2/1, Banani R/A, Dhaka 1213, Bangladesh",
+    value: contactDetails.address,
     action: "View on map",
     href: "#office-location-heading",
     Icon: MapPin,
   },
   {
     label: "Email Us",
-    value: "info@csf-global.org",
+    value: contactDetails.email,
     action: "Write an email",
-    href: "mailto:info@csf-global.org",
+    href: contactDetails.emailHref,
     Icon: Mail,
   },
   {
     label: "Call Us",
-    value: "+880 2 9855731",
+    value: contactDetails.cell,
     action: "Call the office",
-    href: "tel:+88029855731",
+    href: contactDetails.cellHref,
     Icon: Phone,
   },
   {
     label: "Facebook",
-    value: "facebook.com/csfglobal",
+    value: "CSF Global on Facebook",
     action: "Follow our work",
-    href: "https://www.facebook.com/CSFGlobal",
+    href: facebookUrl,
     Icon: Share2,
     external: true,
   },
   {
-    label: "YouTube",
+    label: "YouTube Channel 1",
     value: "youtube.com/@csfglobal9926",
     action: "Watch our stories",
-    href: "https://www.youtube.com/@csfglobal9926",
+    href: youtubeChannels[0].href,
+    Icon: PlayCircle,
+    external: true,
+  },
+  {
+    label: "YouTube Channel 2",
+    value: "youtube.com/@csfglobal9073",
+    action: "Watch our stories",
+    href: youtubeChannels[1].href,
     Icon: PlayCircle,
     external: true,
   },
@@ -216,7 +225,7 @@ export default function StayConnected() {
             </div>
           </div>
 
-          <div className="grid gap-px bg-white/20 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-px bg-white/20 sm:grid-cols-2 lg:grid-cols-3">
             {contactMethods.map(
               ({ label, value, action, href, Icon, ...method }) => (
                 <a
@@ -261,7 +270,7 @@ export default function StayConnected() {
               Find Our Head Office
             </h2>
             <p className="mt-2 font-lato text-sm leading-6 text-black/60 sm:text-base">
-              House 09, Road 2/1, Banani R/A, Dhaka 1213, Bangladesh
+              {contactDetails.address}
             </p>
           </div>
 
