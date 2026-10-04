@@ -1,21 +1,20 @@
-import BlockRenderer from "@/components/BlockRenderer";
+import { getSiteContent } from "@/sanity/lib/content";
+import BlockRenderer, { type BodyBlock } from "@/components/BlockRenderer";
 import SectionWrapper from "@/components/SectionWrapper";
-import { empowermentPrograms } from "@/constants/empowerment-advocacy";
+
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-export function generateStaticParams() {
-  return empowermentPrograms.map((program) => ({ id: String(program.id) }));
-}
-
 export default async function EmpowermentDetailsPage({
   params,
 }: PageProps<"/what-we-do/empowerment/[id]">) {
+  const site = await getSiteContent();
+  const copy = site.app_what_we_do_empowerment_detail_page;
+  const empowermentPrograms = site.empowermentPrograms.items;
+
   const { id } = await params;
-  const program = empowermentPrograms.find(
-    (item) => String(item.id) === id,
-  );
+  const program = empowermentPrograms.find((item) => String(item.id) === id);
 
   if (!program) notFound();
 
@@ -23,10 +22,10 @@ export default async function EmpowermentDetailsPage({
     <div className="flex min-h-screen w-full flex-col items-center overflow-hidden bg-white">
       <div className="flex w-full max-w-7xl px-4 pt-5 sm:px-6 lg:px-4">
         <Link
-          href="/what-we-do/empowerment"
+          href={copy.href__what_we_do_empowerment}
           className="bg-primary px-5 py-3 font-lato text-sm font-bold text-white transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
-          ← Back to Empowerment
+          {copy.text___Back_to_Empowerment}
         </Link>
       </div>
       <SectionWrapper title={program.title} backgroundColor="white">
@@ -45,7 +44,7 @@ export default async function EmpowermentDetailsPage({
           </figcaption>
         </figure>
         <div className="w-full font-lato">
-          <BlockRenderer blocks={program.body} />
+          <BlockRenderer blocks={program.body as BodyBlock[]} />
         </div>
       </SectionWrapper>
     </div>

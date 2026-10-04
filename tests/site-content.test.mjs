@@ -21,7 +21,7 @@ test("both resource libraries classify the former guideline files as posters", a
   }
 });
 
-test("both resource libraries limit Media to the public gallery folder", async () => {
+test("both resource libraries retain the 16 gallery entries after CMS asset migration", async () => {
   for (const pathname of ["/resources", "/what-we-do/advocacy/2"]) {
     const html = await getPage(pathname);
 
@@ -29,8 +29,13 @@ test("both resource libraries limit Media to the public gallery folder", async (
       html,
       />Media<\/span><span aria-hidden="true" class="text-primary">16<\/span>/,
     );
-    assert.match(html, /\/images\/gallery\/1\.jpg/);
-    assert.match(html, /\/images\/gallery\/16\.jpg/);
+    assert.match(html, /Gallery 1/);
+    assert.match(html, /Gallery 16/);
+    // Sanity serves uploaded assets by hash; local URLs remain the outage fallback.
+    assert.match(
+      html,
+      /\/images\/gallery\/1\.jpg|https:\/\/cdn\.sanity\.io\/files\/ye4vm28j\/production\//,
+    );
     assert.doesNotMatch(html, /\/images\/home\/1\.jpg/);
     assert.doesNotMatch(html, /\/images\/partners\/1\.png/);
   }
@@ -50,10 +55,9 @@ test("sitewide social and footer information uses the current CSF details", asyn
   const html = await getPage("/");
 
   assert.match(html, /facebook\.com\/profile\.php\?id=61571724431877/);
-  assert.match(html, /youtube\.com\/@csfglobal9926/);
+  assert.doesNotMatch(html, /youtube\.com\/@csfglobal9926/);
   assert.match(html, /youtube\.com\/@csfglobal9073/);
-  assert.match(html, /Channel 1/);
-  assert.match(html, /Channel 2/);
+  assert.doesNotMatch(html, /Channel [12]/);
   assert.match(html, /Apartment -A1 &amp; B3, House– 09, Road– 2\/1/);
   assert.match(html, /\+880-2-9855731/);
   assert.match(html, /\+880-1620408676/);
@@ -61,4 +65,37 @@ test("sitewide social and footer information uses the current CSF details", asyn
   assert.match(html, /csfglobalinfo@gmail\.com/);
   assert.doesNotMatch(html, /WhatsApp/i);
   assert.doesNotMatch(html, /LinkedIn/i);
+});
+
+test("navbar and footer use image icons and a single direct YouTube link", async () => {
+  const html = await getPage("/");
+  for (const tag of ["nav", "footer"]) {
+    const section = html.match(
+      new RegExp(`<${tag}\\b[^>]*>[\\s\\S]*?<\\/${tag}>`),
+    )?.[0];
+    assert.ok(section, `${tag} should render`);
+    const links = [
+      ...section.matchAll(/<a\b[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g),
+    ];
+    const youtube = links.filter((link) => link[1].includes("youtube.com"));
+    assert.equal(
+      youtube.length,
+      1,
+      `${tag} should have one YouTube destination`,
+    );
+    assert.ok(youtube[0][1].includes("@csfglobal9073"));
+    assert.ok(
+      /<img\b/.test(youtube[0][2]),
+      `${tag} YouTube link should have an image icon`,
+    );
+    const facebook = links.find((link) => link[1].includes("facebook.com"));
+    assert.ok(
+      facebook && /<img\b/.test(facebook[2]),
+      `${tag} Facebook link should have an image icon`,
+    );
+    assert.ok(
+      !/<button\b[^>]*>[\s\S]*?YouTube[\s\S]*?<\/button>/i.test(section),
+      `${tag} should not have a YouTube dropdown button`,
+    );
+  }
 });

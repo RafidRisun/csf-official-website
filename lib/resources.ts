@@ -6,6 +6,12 @@ import type {
 import { readdir, stat } from "node:fs/promises";
 import path from "node:path";
 
+export async function getResourceLibrary(): Promise<ResourceCollection[]> {
+  const { getSiteContent } = await import("@/sanity/lib/content");
+  const content = await getSiteContent();
+  return content.resourceLibrary.categories as ResourceCollection[];
+}
+
 const imageExtensions = new Set([
   ".avif",
   ".gif",
@@ -30,8 +36,7 @@ const titleOverrides: Record<string, string> = {
 };
 
 const pdfThumbnailOverrides: Record<string, string> = {
-  "CSF at a glance v2.pdf":
-    "/images/resources/thumbnails/csf-at-a-glance.png",
+  "CSF at a glance v2.pdf": "/images/resources/thumbnails/csf-at-a-glance.png",
   "Poster1.pdf": "/images/resources/thumbnails/poster1.png",
   "Poster2.pdf": "/images/resources/thumbnails/poster2.png",
   "Poster3.pdf": "/images/resources/thumbnails/poster3.png",
@@ -96,10 +101,7 @@ async function getGalleryImages(publicRoot: string): Promise<ResourceItem[]> {
       const folderLabel =
         relativeFolder === "."
           ? "the public folder"
-          : relativeFolder
-              .split(path.sep)
-              .map(getCategoryName)
-              .join(" / ");
+          : relativeFolder.split(path.sep).map(getCategoryName).join(" / ");
 
       return {
         title: getPublicImageTitle(relativePath),
@@ -134,7 +136,9 @@ async function getResourcesFromFolder(
         const extension = path.extname(entry.name).toLowerCase();
         const format = getFormat(extension);
         const href = `/images/resources/${encodeURIComponent(folderName)}/${encodeURIComponent(entry.name)}`;
-        const fileDetails = await stat(path.join(categoryDirectory, entry.name));
+        const fileDetails = await stat(
+          path.join(categoryDirectory, entry.name),
+        );
 
         return {
           title: getDisplayTitle(entry.name),
@@ -162,17 +166,14 @@ async function getResourcesFromFolder(
   );
 }
 
-export async function getResourceLibrary(): Promise<ResourceCollection[]> {
+export async function getLocalResourceLibrary(): Promise<ResourceCollection[]> {
   const publicRoot = path.join(process.cwd(), "public");
-  const resourceRoot = path.join(
-    publicRoot,
-    "images",
-    "resources",
-  );
+  const resourceRoot = path.join(publicRoot, "images", "resources");
   const entries = await readdir(resourceRoot, { withFileTypes: true });
   const categoryFolders = entries
     .filter(
-      (entry) => entry.isDirectory() && entry.name.toLowerCase() !== "thumbnails",
+      (entry) =>
+        entry.isDirectory() && entry.name.toLowerCase() !== "thumbnails",
     )
     .map((entry) => entry.name)
     .sort((first, second) => first.localeCompare(second, "en"));

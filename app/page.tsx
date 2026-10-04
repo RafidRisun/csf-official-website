@@ -1,26 +1,26 @@
+import { getSiteContent } from "@/sanity/lib/content";
+import { formatContent } from "@/sanity/lib/format";
 import SectionWrapper from "@/components/SectionWrapper";
 import SlideShow from "@/components/SlideShow";
 import CountUpStat from "@/components/home/CountUpStat";
-import { gallery, partners } from "@/constants/data";
-import { homeCoreAreas } from "@/constants/home";
+
 import Image from "next/image";
 import Link from "next/link";
 
-const impactStats = [
-  { number: 36094, description: "Eye Care Support Beneficiaries" },
-  { number: 4870, description: "Children Registered under BCPR" },
-  { number: 5412, description: "Received Rehabilitation Support" },
-  { number: 4577, description: "Assistive Devices Enhancing Independence" },
-  { number: 32373, description: "Communities Strengthened Through Training" },
-];
+export default async function Home() {
+  const site = await getSiteContent();
+  const copy = site.app_page;
+  const gallery = site.gallery.items;
+  const partners = site.partners.items;
+  const homeCoreAreas = site.homeCoreAreas.items;
+  const impactStats = copy.impactStats;
 
-export default function Home() {
   return (
     <main className="w-full overflow-x-hidden bg-white text-black">
       <SlideShow />
 
       <section
-        aria-label="Our approach"
+        aria-label={copy.aria_label_Our_approach}
         className="border-y border-black/10 bg-white text-black"
       >
         <div className="mx-auto grid w-full max-w-7xl grid-cols-2 divide-y divide-black/10 px-4 sm:grid-cols-5 sm:divide-x sm:divide-y-0 sm:px-6 lg:px-4">
@@ -44,17 +44,11 @@ export default function Home() {
             <h2
               className={`font-afacad text-3xl font-bold tracking-[-0.025em] sm:text-4xl lg:text-5xl text-white`}
             >
-              About Us
+              {copy.text_About_Us}
             </h2>
           </div>
           <p className="font-lato text-base text-justify leading-8 text-white/90 sm:text-lg sm:leading-9">
-            CSF Global is an evidence driven non-profit organization dedicated
-            to building an inclusive society for children with disabilities.
-            Since 2000, CSF Global has combined research, early detection, eye
-            care, rehabilitation, assistive technology, inclusive education, and
-            advocacy to prevent avoidable disability, strengthen communities,
-            and ensure children and families have access to essential services
-            and opportunities.
+            {copy.text_CSF_Global_is_an_evidence_driven_non_pro}
           </p>
         </div>
       </section>
@@ -76,13 +70,12 @@ export default function Home() {
               id="core-work-heading"
               className="max-w-4xl font-afacad text-4xl font-bold leading-[0.95] tracking-[-0.03em] text-secondary sm:text-5xl lg:text-6xl"
             >
-              What We Do <br className="hidden sm:inline" />
-              to Create Inclusive Communities
+              {copy.text_What_We_Do}
+              <br className="hidden sm:inline" />
+              {copy.text_to_Create_Inclusive_Communities}
             </h2>
             <p className="max-w-xl border-l-4 border-primary pl-5 font-lato text-base leading-7 text-black/70 lg:justify-self-end">
-              We connect early intervention, inclusive education, research, and
-              family support so children with disabilities can participate fully
-              in their communities.
+              {copy.text_We_connect_early_intervention__inclusive}
             </p>
           </div>
 
@@ -91,7 +84,10 @@ export default function Home() {
               <Link
                 key={area.title}
                 href={area.href}
-                aria-label={`Learn more about ${area.title}`}
+                aria-label={formatContent(
+                  copy.template_Learn_more_about__value0_,
+                  { value0: area.title },
+                )}
                 className="group relative isolate min-h-[26rem] cursor-pointer overflow-hidden focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-primary lg:min-h-[32rem]"
               >
                 <Image
@@ -113,7 +109,7 @@ export default function Home() {
                         {area.description}
                       </p>
                       <span className="mt-5 inline-flex border-b-2 border-primary pb-1 font-lato text-xs font-bold uppercase tracking-[0.14em] text-white">
-                        Learn More →
+                        {copy.text_Learn_More__}
                       </span>
                     </div>
                   </div>
@@ -132,7 +128,10 @@ export default function Home() {
               src={src}
               alt={
                 index < gallery.length
-                  ? `CSF Global community work ${index + 1}`
+                  ? formatContent(
+                      copy.template_CSF_Global_community_work__value0_,
+                      { value0: index + 1 },
+                    )
                   : ""
               }
               width={420}
@@ -144,35 +143,30 @@ export default function Home() {
       </div>
 
       <SectionWrapper
-        title="Help transform a child's life"
+        title={copy.title_Help_transform_a_child_s_life}
         backgroundColor="secondary"
       >
         <div className="flex w-full justify-between lg:items-end">
           <div className="max-w-3xl space-y-5">
             <p className="font-lato text-base leading-8 text-white sm:text-lg">
-              Your donation funds medical interventions and essential assistive
-              devices—from sight-restoring surgery and specialized wheelchairs
-              to hearing aids, Braille books, and eyeglasses.
+              {copy.text_Your_donation_funds_medical_intervention}
             </p>
             <p className="font-lato text-base font-light leading-8 text-white sm:text-lg">
-              It also helps families access rehabilitation, inclusive education,
-              and community-based support close to home. Together, these
-              services give children the opportunity to learn, participate, and
-              live with greater independence.
+              {copy.text_It_also_helps_families_access_rehabilita}
             </p>
           </div>
 
           <Link
-            href="/donate"
+            href={copy.href__donate}
             className="inline-flex w-full items-center justify-center bg-primary px-8 py-4 font-lato text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-secondary lg:w-auto"
           >
-            Donate now →
+            {copy.text_Donate_now__}
           </Link>
         </div>
       </SectionWrapper>
 
       <SectionWrapper
-        title="Thank you for standing beside us!"
+        title={copy.title_Thank_you_for_standing_beside_us_}
         backgroundColor="white"
       >
         <div className="mt-4 w-full overflow-hidden py-7 sm:mt-6 sm:py-9">
@@ -183,7 +177,10 @@ export default function Home() {
                 src={src}
                 alt={
                   index < partners.length
-                    ? `Partner organization ${index + 1}`
+                    ? formatContent(
+                        copy.template_Partner_organization__value0_,
+                        { value0: index + 1 },
+                      )
                     : ""
                 }
                 width={280}

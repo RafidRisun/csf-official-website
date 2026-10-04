@@ -1,3 +1,6 @@
+"use client";
+import { useSiteContent } from "@/sanity/lib/provider";
+
 import Link from "next/link";
 
 export default function OpeningCard({
@@ -11,6 +14,9 @@ export default function OpeningCard({
   location: string;
   type: string;
 }) {
+  const site = useSiteContent();
+  const copy = site.components_OpeningCard;
+
   return (
     <Link
       href={`/work-with-us/vacancy/${id}`}
@@ -24,17 +30,17 @@ export default function OpeningCard({
         </h2>
         <div className="flex flex-col gap-1 text-sm sm:text-base font-lato font-medium text-gray-900 group-hover:text-white transition-colors duration-300">
           <p>
-            <span className="font-bold">Location:</span> {location}
+            <span className="font-bold">{copy.text_Location_}</span> {location}
           </p>
           <p>
-            <span className="font-bold">Type:</span> {type}
+            <span className="font-bold">{copy.text_Type_}</span> {type}
           </p>
         </div>
       </div>
 
       {/* Action CTA */}
       <span className="text-right w-full text-base sm:text-lg font-lato font-medium text-primary group-hover:text-white transition-colors duration-300 pt-4">
-        Read More &rarr;
+        {copy.text_Read_More__}
       </span>
     </Link>
   );

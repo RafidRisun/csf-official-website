@@ -1,41 +1,46 @@
-import { contactDetails, facebookUrl, youtubeChannels } from "@/constants/site";
+"use client";
+import { useSiteContent } from "@/sanity/lib/provider";
+
 import Image from "next/image";
 import Link from "next/link";
 
-const footerLinks = [
-  { href: "/who-we-are", label: "Who We Are" },
-  { href: "/what-we-do", label: "What We Do" },
-  { href: "/resources", label: "Resources" },
-  { href: "/work-with-us", label: "Work With Us" },
-  { href: "/donate", label: "Donate" },
-  { href: "/stay-connected", label: "Contact Us" },
-];
-
 export default function Footer() {
+  const site = useSiteContent();
+  const copy = site.components_Footer;
+  const contactDetails = site.contactDetails.items;
+  const facebookUrl = site.facebookUrl.items;
+  const youtubeChannel = site.youtubeChannels.items.at(-1);
+  const socialIcons = site.socialIcons;
+  const footerLinks = copy.footerLinks;
+
   return (
     <footer className="w-full bg-black font-lato text-white">
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1fr_0.8fr_1.6fr_0.8fr] md:py-14 lg:px-4">
         <div className="flex flex-col items-start gap-2">
-          <Link href="/" aria-label="CSF Global home" className="inline-block">
+          <Link
+            href={copy.href__}
+            aria-label={copy.aria_label_CSF_Global_home}
+            className="inline-block"
+          >
             <Image
-              src="/logo.png"
-              alt="CSF Global logo"
+              src={copy.src__logo_png}
+              alt={copy.alt_CSF_Global_logo}
               width={112}
               height={112}
               className="h-20 w-20 object-contain"
             />
           </Link>
           <span className="text-lg font-bold uppercase tracking-[0.14em] text-primary mt-2">
-            CSF Global
+            {copy.text_CSF_Global}
           </span>
           <p className="max-w-xs text-sm leading-6 text-white/65">
-            Enabling Children, Empowering People
+            {copy.text_Enabling_Children__Empowering_People}
           </p>
         </div>
 
-        <nav aria-label="Footer navigation">
+        <nav aria-label={copy.aria_label_Footer_navigation}>
           <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-primary">
-            Explore
+            {copy.text_Explore}
           </h2>
           <div className="mt-5 flex flex-col items-start gap-3">
             {footerLinks.map((link) => (
@@ -52,12 +57,12 @@ export default function Footer() {
 
         <div>
           <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-primary">
-            Contact
+            {copy.text_Contact}
           </h2>
           <address className="mt-5 not-italic text-sm leading-6 text-white/75">
             <p className="max-w-md text-white">{contactDetails.address}</p>
             <dl className="mt-5 grid grid-cols-[auto_1fr] gap-x-3 gap-y-2">
-              <dt className="font-bold text-white">Tel:</dt>
+              <dt className="font-bold text-white">{copy.text_Tel_}</dt>
               <dd>
                 <a
                   href={contactDetails.telephoneHref}
@@ -66,7 +71,7 @@ export default function Footer() {
                   {contactDetails.telephone}
                 </a>
               </dd>
-              <dt className="font-bold text-white">Cell:</dt>
+              <dt className="font-bold text-white">{copy.text_Cell_}</dt>
               <dd>
                 <a
                   href={contactDetails.cellHref}
@@ -75,9 +80,9 @@ export default function Footer() {
                   {contactDetails.cell}
                 </a>
               </dd>
-              <dt className="font-bold text-white">Fax:</dt>
+              <dt className="font-bold text-white">{copy.text_Fax_}</dt>
               <dd>{contactDetails.fax}</dd>
-              <dt className="font-bold text-white">Email:</dt>
+              <dt className="font-bold text-white">{copy.text_Email_}</dt>
               <dd className="min-w-0 break-words">
                 <a
                   href={contactDetails.emailHref}
@@ -92,47 +97,55 @@ export default function Footer() {
 
         <div>
           <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-primary">
-            Follow Us
+            {copy.text_Follow_Us}
           </h2>
           <div className="mt-5 flex flex-col items-start gap-3">
             <Link
               href={facebookUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="border-b border-white/25 pb-1 text-sm font-bold transition-colors hover:border-primary hover:text-primary focus-visible:text-primary focus-visible:outline-none"
+              className="flex items-center gap-2 border-b border-white/25 pb-1 text-sm font-bold transition-colors hover:border-primary hover:text-primary focus-visible:text-primary focus-visible:outline-none"
             >
-              Facebook
+              {socialIcons.facebook && (
+                <Image
+                  src={socialIcons.facebook}
+                  alt=""
+                  width={24}
+                  height={24}
+                  className="h-6 w-6 shrink-0 object-contain"
+                />
+              )}
+              {copy.text_Facebook}
             </Link>
 
-            <div className="group relative">
-              <button
-                type="button"
-                aria-haspopup="true"
-                className="border-b border-white/25 pb-1 text-sm font-bold transition-colors hover:border-primary hover:text-primary focus-visible:border-primary focus-visible:text-primary focus-visible:outline-none"
+            {youtubeChannel && (
+              <Link
+                href={youtubeChannel.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 border-b border-white/25 pb-1 text-sm font-bold transition-colors hover:border-primary hover:text-primary focus-visible:border-primary focus-visible:text-primary focus-visible:outline-none"
               >
-                YouTube
-              </button>
-              <div className="invisible absolute top--10 left-0 z-10 mb-2 min-w-40 border-l-2 border-primary bg-white opacity-0 transition-[opacity,visibility] duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                {youtubeChannels.map((channel) => (
-                  <Link
-                    key={channel.href}
-                    href={channel.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block border-b border-black/10 px-4 py-3 text-xs font-bold uppercase tracking-[0.08em] text-black transition-colors last:border-b-0 hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:text-white focus-visible:outline-none"
-                  >
-                    {channel.label}
-                  </Link>
-                ))}
-              </div>
-            </div>
+                {socialIcons.youtube && (
+                  <Image
+                    src={socialIcons.youtube}
+                    alt=""
+                    width={24}
+                    height={24}
+                    className="h-6 w-6 shrink-0 object-contain"
+                  />
+                )}
+                {copy.text_YouTube}
+              </Link>
+            )}
           </div>
         </div>
       </div>
 
       <div className="border-t border-white/15">
         <p className="mx-auto w-full max-w-7xl px-4 py-5 text-xs text-white/45 sm:px-6 lg:px-4">
-          © {new Date().getFullYear()} CSF Global. All rights reserved.
+          {copy.text__}
+          {new Date().getFullYear()}
+          {copy.text_CSF_Global__All_rights_reserved_}
         </p>
       </div>
     </footer>

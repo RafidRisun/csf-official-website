@@ -1,4 +1,5 @@
 "use client";
+import { useSiteContent } from "@/sanity/lib/provider";
 
 import ResourceCard from "@/components/ResourceCard";
 import type { ResourceCollection } from "@/constants/resources";
@@ -13,14 +14,18 @@ export default function ResourceLibraryBrowser({
   categories,
   idPrefix,
 }: ResourceLibraryBrowserProps) {
+  const site = useSiteContent();
+  const copy = site.components_resources_ResourceLibraryBrowser;
+
   const [activeSlug, setActiveSlug] = useState(categories[0]?.slug ?? "");
   const activeCategory =
-    categories.find((category) => category.slug === activeSlug) ?? categories[0];
+    categories.find((category) => category.slug === activeSlug) ??
+    categories[0];
 
   if (!activeCategory) {
     return (
       <p className="border-l-4 border-primary bg-red-50 p-5 font-lato text-sm text-black/70">
-        No resource categories are available yet.
+        {copy.text_No_resource_categories_are_available_yet}
       </p>
     );
   }
@@ -32,13 +37,17 @@ export default function ResourceLibraryBrowser({
   return (
     <div className="grid w-full gap-10 lg:grid-cols-[17rem_1fr] lg:gap-14">
       <aside
-        aria-label="Resource categories"
+        aria-label={copy.aria_label_Resource_categories}
         className="lg:sticky lg:top-36 lg:self-start"
       >
         <p className="mb-4 font-afacad text-xs font-bold uppercase tracking-[0.2em] text-primary">
-          Browse by category
+          {copy.text_Browse_by_category}
         </p>
-        <div role="tablist" aria-label="Resource categories" className="bg-white">
+        <div
+          role="tablist"
+          aria-label={copy.aria_label_Resource_categories}
+          className="bg-white"
+        >
           {categories.map((category, index) => {
             const isActive = activeCategory.slug === category.slug;
 
@@ -78,7 +87,7 @@ export default function ResourceLibraryBrowser({
       >
         <div className="mb-8 border-b-2 border-black/20 pb-6">
           <p className="font-afacad text-xs font-bold uppercase tracking-[0.2em] text-primary">
-            Resource library
+            {copy.text_Resource_library}
           </p>
           <h2 className="mt-2 font-afacad text-4xl font-bold text-secondary sm:text-5xl">
             {activeCategory.name}
@@ -91,6 +100,7 @@ export default function ResourceLibraryBrowser({
               <ResourceCard
                 key={`${activeCategory.slug}-${resource.href}`}
                 category={activeCategory.name}
+                categorySlug={activeCategory.slug}
                 resource={resource}
               />
             ))}
@@ -98,11 +108,12 @@ export default function ResourceLibraryBrowser({
         ) : (
           <div className="border-l-4 border-primary bg-[#f4f4f4] p-6">
             <p className="font-afacad text-xl font-bold text-black">
-              No resources added yet
+              {copy.text_No_resources_added_yet}
             </p>
             <p className="mt-2 font-lato text-sm leading-6 text-black/60">
-              Files placed in the {activeCategory.name} folder will appear here
-              after the next build.
+              {copy.text_Files_placed_in_the}
+              {activeCategory.name}
+              {copy.text_folder_will_appear_here_after_the_next_b}
             </p>
           </div>
         )}

@@ -1,3 +1,6 @@
+"use client";
+import { useSiteContent } from "@/sanity/lib/provider";
+
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -15,6 +18,9 @@ export default function PeopleCard({
   name,
   position,
 }: PeopleCardProps) {
+  const site = useSiteContent();
+  const copy = site.components_people_PeopleCard;
+
   return (
     <Link
       href={`/who-we-are/our-people/${id}`}
@@ -33,7 +39,7 @@ export default function PeopleCard({
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-gray-200">
             <span className="text-sm font-medium text-gray-500">
-              No Image Available
+              {copy.text_No_Image_Available}
             </span>
           </div>
         )}
@@ -51,8 +57,8 @@ export default function PeopleCard({
         </div>
 
         <div className="flex items-center justify-end gap-1 text-sm font-semibold text-primary transition-transform duration-300 group-hover:translate-x-1 sm:text-base">
-          <span>See Profile</span>
-          <span aria-hidden="true">&rarr;</span>
+          <span>{copy.text_See_Profile}</span>
+          <span aria-hidden="true">{copy.text__}</span>
         </div>
       </div>
     </Link>

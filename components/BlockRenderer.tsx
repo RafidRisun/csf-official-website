@@ -1,3 +1,6 @@
+"use client";
+import { useSiteContent } from "@/sanity/lib/provider";
+
 import React from "react";
 
 // ==========================================
@@ -71,6 +74,9 @@ export default function BlockRenderer({
   blocks,
   className = "",
 }: BlockRendererProps) {
+  const site = useSiteContent();
+  const copy = site.components_BlockRenderer;
+
   if (!blocks || blocks.length === 0) {
     return null;
   }
@@ -162,10 +168,15 @@ export default function BlockRenderer({
                 key={index}
                 className="italic border-l-4 border-gray-300 pl-4 py-1 my-6 text-gray-600"
               >
-                <p className="text-lg">“{block.quoteText}”</p>
+                <p className="text-lg">
+                  {copy.text__}
+                  {block.quoteText}
+                  {copy.text___2}
+                </p>
                 {block.author && (
                   <footer className="mt-2 text-sm font-semibold text-gray-800 not-italic">
-                    — {block.author}
+                    {copy.text___3}
+                    {block.author}
                   </footer>
                 )}
               </blockquote>
@@ -208,7 +219,7 @@ export default function BlockRenderer({
                 <div className="relative w-full aspect-video overflow-hidden border border-black/15 bg-black">
                   <iframe
                     src={getEmbedUrl(block.url)}
-                    title={block.title || "YouTube video player"}
+                    title={block.title || copy.text_YouTube_video_player}
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     allowFullScreen
                     className="absolute top-0 left-0 w-full h-full border-0"

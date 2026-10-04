@@ -1,14 +1,20 @@
 "use client";
+import { useSiteContent } from "@/sanity/lib/provider";
+import { formatContent } from "@/sanity/lib/format";
 
-import { slideImages } from "@/constants/data";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
 export default function SlideShow() {
+  const site = useSiteContent();
+  const copy = site.components_SlideShow;
+  const slideImages = site.slideImages.items;
+
   const [currentSlide, setCurrentSlide] = useState(0);
 
   useEffect(() => {
+    if (slideImages.length < 2) return;
     const interval = window.setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % slideImages.length);
     }, 6000);
@@ -16,11 +22,11 @@ export default function SlideShow() {
     return () => {
       window.clearInterval(interval);
     };
-  }, []);
+  }, [slideImages.length]);
 
   return (
     <section
-      aria-label="CSF Global introduction"
+      aria-label={copy.aria_label_CSF_Global_introduction}
       className="relative isolate flex min-h-[600px] w-full items-center overflow-hidden bg-black sm:min-h-[640px] lg:h-[calc(100svh-117px)] lg:min-h-[620px] lg:max-h-[780px]"
     >
       {slideImages.map((src, index) => (
@@ -42,31 +48,34 @@ export default function SlideShow() {
       <div className="mx-auto flex w-full max-w-7xl px-5 py-20 sm:px-8 lg:px-4">
         <div className="max-w-5xl">
           <h1 className="font-roboto text-[5.25rem] font-bold leading-[0.72] tracking-[-0.065em] sm:text-[7rem] md:text-[8rem] lg:text-[9.5rem]">
-            <span className="block text-primary lg:inline">CSF</span>
-            <span className="block text-white lg:ml-6 lg:inline">Global</span>
+            <span className="block text-primary lg:inline">
+              {copy.text_CSF}
+            </span>
+            <span className="block text-white lg:ml-6 lg:inline">
+              {copy.text_Global}
+            </span>
           </h1>
 
           <p className="mt-8 border-y border-white/25 py-3 font-afacad text-2xl font-bold leading-tight text-white sm:mt-9 sm:py-4 sm:text-3xl lg:max-w-4xl lg:text-4xl">
-            Enabling Children.{" "}
-            <span className="text-primary">Empowering People.</span>
+            {copy.text_Enabling_Children_}{" "}
+            <span className="text-primary">{copy.text_Empowering_People_}</span>
           </p>
           <p className="mt-5 max-w-2xl border-l-4 border-primary pl-5 font-lato text-base leading-7 text-white/80 sm:text-lg sm:leading-8">
-            Working with families and communities to create access to care,
-            education, opportunity, and a life without barriers.
+            {copy.text_Working_with_families_and_communities_to}
           </p>
 
           <div className="mt-7 flex flex-col gap-3 min-[420px]:flex-row sm:mt-9">
             <Link
-              href="/what-we-do/our-services"
+              href={copy.href__what_we_do_our_services}
               className="bg-primary px-7 py-4 text-center font-lato text-sm font-regular uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-secondary"
             >
-              Explore our work →
+              {copy.text_Explore_our_work__}
             </Link>
             <Link
-              href="/donate"
+              href={copy.href__donate}
               className="border border-white bg-black/70 px-7 py-4 text-center font-lato text-sm font-regular uppercase tracking-[0.14em] text-white transition-colors hover:border-primary hover:bg-primary"
             >
-              Support a child
+              {copy.text_Support_a_child}
             </Link>
           </div>
         </div>
@@ -82,7 +91,9 @@ export default function SlideShow() {
             key={index}
             type="button"
             onClick={() => setCurrentSlide(index)}
-            aria-label={`Show slide ${index + 1}`}
+            aria-label={formatContent(copy.template_Show_slide__value0_, {
+              value0: index + 1,
+            })}
             aria-current={index === currentSlide ? "true" : undefined}
             className={`h-2.5 transition-[width,background-color] duration-300 ${
               index === currentSlide

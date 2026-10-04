@@ -1,3 +1,6 @@
+"use client";
+import { useSiteContent } from "@/sanity/lib/provider";
+
 import Image from "next/image";
 import Link from "next/link";
 
@@ -12,6 +15,9 @@ export default function NewsCard({
   date: string;
   title: string;
 }) {
+  const site = useSiteContent();
+  const copy = site.components_NewsCard;
+
   return (
     <Link
       href={`/what-we-do/news-stories/${id}`}
@@ -40,7 +46,7 @@ export default function NewsCard({
         </div>
 
         <span className="text-right w-full text-base sm:text-lg font-lato font-medium text-primary transition-colors duration-300">
-          Read More &rarr;
+          {copy.text_Read_More__}
         </span>
       </div>
     </Link>

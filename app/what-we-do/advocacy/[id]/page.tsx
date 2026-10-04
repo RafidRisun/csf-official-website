@@ -1,18 +1,19 @@
-import BlockRenderer from "@/components/BlockRenderer";
+import { getSiteContent } from "@/sanity/lib/content";
+import BlockRenderer, { type BodyBlock } from "@/components/BlockRenderer";
 import AdvocacyResourceLibrary from "@/components/AdvocacyResourceLibrary";
 import SectionWrapper from "@/components/SectionWrapper";
-import { advocacyPrograms } from "@/constants/empowerment-advocacy";
+
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-export function generateStaticParams() {
-  return advocacyPrograms.map((program) => ({ id: String(program.id) }));
-}
-
 export default async function AdvocacyDetailsPage({
   params,
 }: PageProps<"/what-we-do/advocacy/[id]">) {
+  const site = await getSiteContent();
+  const copy = site.app_what_we_do_advocacy_detail_page;
+  const advocacyPrograms = site.advocacyPrograms.items;
+
   const { id } = await params;
   const program = advocacyPrograms.find((item) => String(item.id) === id);
 
@@ -22,10 +23,10 @@ export default async function AdvocacyDetailsPage({
     <div className="flex min-h-screen w-full flex-col items-center overflow-hidden bg-white">
       <div className="flex w-full max-w-7xl px-4 pt-5 sm:px-6 lg:px-4">
         <Link
-          href="/what-we-do/advocacy"
+          href={copy.href__what_we_do_advocacy}
           className="bg-primary px-5 py-3 font-lato text-sm font-bold text-white transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
-          ← Back to Advocacy
+          {copy.text___Back_to_Advocacy}
         </Link>
       </div>
       <SectionWrapper title={program.title} backgroundColor="white">
@@ -46,7 +47,7 @@ export default async function AdvocacyDetailsPage({
           </figcaption> */}
         </figure>
         <div className="w-full font-lato">
-          <BlockRenderer blocks={program.body} />
+          <BlockRenderer blocks={program.body as BodyBlock[]} />
         </div>
         {program.id === 2 && <AdvocacyResourceLibrary />}
       </SectionWrapper>

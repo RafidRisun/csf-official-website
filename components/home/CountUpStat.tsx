@@ -1,4 +1,6 @@
 "use client";
+import { useSiteContent } from "@/sanity/lib/provider";
+import { formatContent } from "@/sanity/lib/format";
 
 import { useEffect, useRef, useState } from "react";
 
@@ -15,6 +17,9 @@ export default function CountUpStat({
   end,
   duration = 2550,
 }: CountUpStatProps) {
+  const site = useSiteContent();
+  const copy = site.components_home_CountUpStat;
+
   const containerRef = useRef<HTMLDivElement>(null);
   const targetValue = end ?? number ?? 0;
   const [count, setCount] = useState(0);
@@ -65,7 +70,10 @@ export default function CountUpStat({
   return (
     <div
       ref={containerRef}
-      aria-label={`${targetValue.toLocaleString("en-US")} plus ${description}`}
+      aria-label={formatContent(copy.template__value0__plus__value1_, {
+        value0: targetValue.toLocaleString("en-US"),
+        value1: description,
+      })}
       className="flex items-center py-6 font-lato sm:px-5 sm:py-7 first:sm:pl-0 last:sm:pr-0"
     >
       <div
@@ -73,7 +81,8 @@ export default function CountUpStat({
         className="flex flex-col text-center gap-2 items-start sm:items-center"
       >
         <p className="text-2xl font-bold leading-none tracking-[-0.025em] text-primary sm:text-4xl">
-          {count.toLocaleString("en-US")}+
+          {count.toLocaleString("en-US")}
+          {copy.text__}
         </p>
         <p className="mt-2 text-xs font-regular text-black/65 sm:text-sm">
           {description}

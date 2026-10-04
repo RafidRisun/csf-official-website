@@ -1,3 +1,7 @@
+"use client";
+import { useSiteContent } from "@/sanity/lib/provider";
+import { formatContent } from "@/sanity/lib/format";
+
 import Image from "next/image";
 import Link from "next/link";
 
@@ -14,6 +18,9 @@ export default function NetworkCard({
   link?: string;
   logo?: string;
 }) {
+  const site = useSiteContent();
+  const copy = site.components_NetworkCard;
+
   return (
     <Link
       href={link || `/who-we-are/our-network/${id}`}
@@ -27,7 +34,9 @@ export default function NetworkCard({
           <div className="relative h-22 w-32 shrink-0 overflow-hidden rounded p-1.5 transition-colors duration-300">
             <Image
               src={logo}
-              alt={`${title} logo`}
+              alt={formatContent(copy.template__value0__logo, {
+                value0: title,
+              })}
               fill
               className="object-contain"
             />
@@ -47,7 +56,7 @@ export default function NetworkCard({
 
       {/* Action CTA */}
       <span className="pt-4 text-right font-lato text-base font-medium text-primary transition-colors duration-300 group-hover:text-white sm:text-lg">
-        Read More &rarr;
+        {copy.text_Read_More__}
       </span>
     </Link>
   );

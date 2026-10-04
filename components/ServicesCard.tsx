@@ -1,3 +1,6 @@
+"use client";
+import { useSiteContent } from "@/sanity/lib/provider";
+
 import Image from "next/image";
 import Link from "next/link";
 
@@ -12,6 +15,9 @@ export default function ServicesCard({
   title: string;
   description: string;
 }) {
+  const site = useSiteContent();
+  const copy = site.components_ServicesCard;
+
   return (
     <Link
       href={`/what-we-do/our-services/${id}`}
@@ -36,7 +42,7 @@ export default function ServicesCard({
         </div>
 
         <span className="w-full pt-3 text-right font-lato text-base font-medium text-primary transition-colors duration-300 group-hover:text-white sm:text-lg">
-          Read More &rarr;
+          {copy.text_Read_More__}
         </span>
       </div>
     </Link>

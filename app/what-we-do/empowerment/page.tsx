@@ -1,32 +1,26 @@
+import { getSiteContent } from "@/sanity/lib/content";
 import SectionWrapper from "@/components/SectionWrapper";
 import WorkAreaCard from "@/components/WorkAreaCard";
-import {
-  empowermentPrograms,
-  empowermentStats,
-} from "@/constants/empowerment-advocacy";
 
-export default function EmpowermentPage() {
+export default async function EmpowermentPage() {
+  const site = await getSiteContent();
+  const copy = site.app_what_we_do_empowerment_page;
+  const empowermentPrograms = site.empowermentPrograms.items;
+  const empowermentStats = site.empowermentStats.items;
+
   return (
     <div className="flex min-h-screen w-full flex-col items-center overflow-hidden bg-white">
-      <SectionWrapper title="Empowerment" backgroundColor="white">
+      <SectionWrapper title={copy.title_Empowerment} backgroundColor="white">
         <div className="grid w-full gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
           <div>
             <h2 className="mt-1 font-afacad text-3xl font-bold leading-tight text-black sm:text-4xl md:text-5xl">
-              Building Ability, Choice & Independence
+              {copy.text_Building_Ability__Choice___Independence}
             </h2>
           </div>
           <div className="space-y-4 border-l border-black/15 pl-6 font-lato text-base leading-8 text-black/70 sm:text-lg">
-            <p>
-              Empowerment is not simply about providing services. It means
-              enabling children and young people with disabilities, their
-              families and communities to develop their abilities, make
-              informed choices, become more independent and participate equally
-              in society.
-            </p>
+            <p>{copy.text_Empowerment_is_not_simply_about_providin}</p>
             <p className="text-sm text-black/60 sm:text-base">
-              CSF Global builds capacity at every level of service provision,
-              connecting practical skills, youth leadership and caregiver
-              knowledge with meaningful participation in everyday life.
+              {copy.text_CSF_Global_builds_capacity_at_every_leve}
             </p>
           </div>
         </div>
@@ -45,7 +39,7 @@ export default function EmpowermentPage() {
       </SectionWrapper>
 
       <section
-        aria-label="Empowerment impact in numbers"
+        aria-label={copy.aria_label_Empowerment_impact_in_numbers}
         className="w-full border-y border-black/10 bg-secondary text-white"
       >
         <div className="mx-auto grid w-full max-w-7xl grid-cols-1 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3 lg:px-4">

@@ -1,37 +1,22 @@
+import { getSiteContent } from "@/sanity/lib/content";
 import PageHeader from "@/components/PageHeader";
 import SectionWrapper from "@/components/SectionWrapper";
-import { milestones } from "@/constants/milestones";
+
 import Image from "next/image";
 import Link from "next/link";
 
-const historyThemes = [
-  {
-    number: "01",
-    title: "Evidence opened the door",
-    description:
-      "Population-based research made overlooked children visible and gave communities a practical way to respond.",
-  },
-  {
-    number: "02",
-    title: "Services grew around families",
-    description:
-      "Clinical care expanded into rehabilitation, early intervention, education, and assistive-device support.",
-  },
-  {
-    number: "03",
-    title: "Local learning travelled",
-    description:
-      "Methods developed in Bangladesh became the foundation for international training, research, and collaboration.",
-  },
-];
+export default async function OurHistory() {
+  const site = await getSiteContent();
+  const copy = site.app_who_we_are_our_history_page;
+  const milestones = site.milestones.items;
+  const historyThemes = copy.historyThemes;
 
-export default function OurHistory() {
   return (
     <main className="flex w-full flex-col overflow-hidden bg-white text-black">
       <PageHeader
-        imageUrl="/images/SlideShow/3.jpg"
+        imageUrl={copy.imageUrl__images_SlideShow_3_jpg}
         imagePosition="center 45%"
-        title="Our History"
+        title={copy.title_Our_History}
       />
 
       <section
@@ -41,21 +26,23 @@ export default function OurHistory() {
         <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-start lg:gap-16 lg:px-4">
           <div className="border-t-8 border-primary p-6 text-white sm:p-8">
             <p className="font-lato text-xs font-bold uppercase tracking-[0.2em] text-black/65">
-              Our journey
+              {copy.text_Our_journey}
             </p>
             <p className="mt-5 font-afacad text-6xl font-bold leading-[0.8] tracking-[-0.05em] text-primary sm:text-7xl">
-              2000
-              <span className="block text-black">→ Today</span>
+              {copy.text_2000}
+              <span className="block text-black">{copy.text___Today}</span>
             </p>
             <div className="mt-8 grid grid-cols-2 border-t border-white/20 pt-5 font-lato">
               <div>
-                <p className="text-3xl font-bold text-primary">9</p>
-                <p className="mt-1 text-xs text-black/80">Milestone periods</p>
+                <p className="text-3xl font-bold text-primary">{copy.text_9}</p>
+                <p className="mt-1 text-xs text-black/80">
+                  {copy.text_Milestone_periods}
+                </p>
               </div>
               <div className="border-l border-white/20 pl-5">
-                <p className="text-3xl font-bold text-primary">4</p>
+                <p className="text-3xl font-bold text-primary">{copy.text_4}</p>
                 <p className="mt-1 text-xs text-black/80">
-                  Countries connected
+                  {copy.text_Countries_connected}
                 </p>
               </div>
             </div>
@@ -63,28 +50,17 @@ export default function OurHistory() {
 
           <div>
             <p className="font-lato text-xs font-bold uppercase tracking-[0.2em] text-primary">
-              From research to lasting systems
+              {copy.text_From_research_to_lasting_systems}
             </p>
             <h2
               id="history-introduction"
               className="mt-3 max-w-3xl font-afacad text-4xl font-bold leading-tight text-secondary sm:text-5xl lg:text-6xl"
             >
-              A quarter century of evidence, care, and inclusion.
+              {copy.text_A_quarter_century_of_evidence__care__and}
             </h2>
             <div className="mt-7 max-w-3xl space-y-5 font-lato text-base leading-8 text-black/70 sm:text-lg">
-              <p>
-                CSF Global began by mapping childhood blindness across all 64
-                districts of Bangladesh. That research revealed not only the
-                scale of unmet need, but also the importance of finding children
-                early and building support close to their communities.
-              </p>
-              <p>
-                What started as a focused pediatric eye-care initiative grew
-                into an integrated approach to disability. Research informed
-                services; services exposed new questions; and families helped
-                shape programs in rehabilitation, inclusive education, assistive
-                technology, and social participation.
-              </p>
+              <p>{copy.text_CSF_Global_began_by_mapping_childhood_bl}</p>
+              <p>{copy.text_What_started_as_a_focused_pediatric_eye_}</p>
             </div>
           </div>
         </div>
@@ -142,36 +118,33 @@ export default function OurHistory() {
           <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-stretch">
             <div className="relative min-h-[24rem] overflow-hidden bg-black">
               <Image
-                src="/images/what-we-do/research.jpg"
-                alt="CSF Global team members carrying out research in the community"
+                src={copy.src__images_what_we_do_research_jpg}
+                alt={copy.alt_CSF_Global_team_members_carrying_ou}
                 fill
                 sizes="(max-width: 1024px) 100vw, 45vw"
                 className="object-cover opacity-75"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent" />
               <p className="absolute bottom-0 left-0 max-w-lg border-l-8 border-primary p-6 font-afacad text-3xl font-bold leading-tight text-white sm:p-8 sm:text-4xl">
-                Evidence first.
+                {copy.text_Evidence_first_}
                 <br />
-                People always.
+                {copy.text_People_always_}
               </p>
             </div>
 
             <div className="flex flex-col justify-between">
               <div>
                 <p className="font-lato text-xs font-bold uppercase tracking-[0.2em] text-primary">
-                  What the timeline reveals
+                  {copy.text_What_the_timeline_reveals}
                 </p>
                 <h2
                   id="history-meaning"
                   className="mt-3 font-afacad text-4xl font-bold leading-tight text-secondary sm:text-5xl"
                 >
-                  Growth with a consistent purpose
+                  {copy.text_Growth_with_a_consistent_purpose}
                 </h2>
                 <p className="mt-5 max-w-2xl font-lato text-base leading-8 text-black/65 sm:text-lg">
-                  The scale and geography of the work have changed, but the
-                  principle has remained steady: listen to communities, build
-                  evidence, and turn that evidence into support children and
-                  families can use.
+                  {copy.text_The_scale_and_geography_of_the_work_have}
                 </p>
               </div>
 
@@ -193,16 +166,16 @@ export default function OurHistory() {
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Link
-                  href="/what-we-do"
+                  href={copy.href__what_we_do}
                   className="bg-primary px-7 py-4 text-center font-lato text-sm font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-secondary"
                 >
-                  Explore what we do →
+                  {copy.text_Explore_what_we_do__}
                 </Link>
                 <Link
-                  href="/who-we-are/our-people"
+                  href={copy.href__who_we_are_our_people}
                   className="border border-secondary px-7 py-4 text-center font-lato text-sm font-bold uppercase tracking-[0.12em] text-secondary transition-colors hover:bg-secondary hover:text-white"
                 >
-                  Meet our people
+                  {copy.text_Meet_our_people}
                 </Link>
               </div>
             </div>

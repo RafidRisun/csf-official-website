@@ -1,3 +1,6 @@
+"use client";
+import { useSiteContent } from "@/sanity/lib/provider";
+
 import Image from "next/image";
 import Link from "next/link";
 
@@ -14,6 +17,9 @@ export default function WorkAreaCard({
   title,
   description,
 }: WorkAreaCardProps) {
+  const site = useSiteContent();
+  const copy = site.components_WorkAreaCard;
+
   return (
     <Link
       href={href}
@@ -36,7 +42,7 @@ export default function WorkAreaCard({
         </div>
 
         <span className="border-t border-black/10 pt-4 text-right font-lato text-sm font-bold uppercase tracking-[0.12em] text-primary transition-colors duration-300 group-hover:border-white/20 group-hover:text-white group-focus-visible:border-white/20 group-focus-visible:text-white">
-          Read more &rarr;
+          {copy.text_Read_more__}
         </span>
       </div>
     </Link>

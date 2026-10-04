@@ -1,4 +1,5 @@
 "use client";
+import { useSiteContent } from "@/sanity/lib/provider";
 
 import React, { useEffect, useRef, useState } from "react";
 
@@ -9,9 +10,11 @@ type TooltipState = {
   country?: string | null;
 };
 
-const COUNTRY_NAMES = ["Bangladesh", "Nepal", "Indonesia", "Australia"];
-
 export default function InteractiveMap(): React.ReactElement {
+  const site = useSiteContent();
+  const copy = site.components_InteractiveMap;
+  const countries = copy.countries;
+
   const containerRef = useRef<HTMLDivElement | null>(null);
   const [svgContent, setSvgContent] = useState<string | null>(null);
   const [activeCountry, setActiveCountry] = useState<string | null>(null);
@@ -57,11 +60,13 @@ export default function InteractiveMap(): React.ReactElement {
 
     els.forEach((el, i) => {
       if (!el.getAttribute("data-country")) {
-        const name = COUNTRY_NAMES[i] ?? `Country ${i + 1}`;
+        const name = countries[i]?.code ?? "";
         el.setAttribute("data-country", name);
       }
 
-      const countryName = el.getAttribute("data-country");
+      const code = el.getAttribute("data-country");
+      const countryName =
+        countries.find((country) => country.code === code)?.label || "";
 
       const updateTooltipPosition = (me: MouseEvent | TouchEvent) => {
         let clientX = 0;
@@ -134,24 +139,16 @@ export default function InteractiveMap(): React.ReactElement {
         el.removeEventListener("touchstart", click);
       });
     };
-  }, [svgContent]);
+  }, [svgContent, countries]);
 
   return (
     <div className="relative flex w-full flex-col items-center justify-center bg-white p-2 sm:p-4 md:p-6 ">
       {/* Styles for map highlights and transitions */}
-      <style>{`
-        .highlight-country {
-          fill: #ec1b23;
-          transition: transform 180ms ease, fill 180ms ease, opacity 180ms ease;
-          transform-box: fill-box;
-          transform-origin: center;
-          cursor: pointer;
+      <style>
+        {
+          "\n        .highlight-country {\n          fill: #ec1b23;\n          transition: transform 180ms ease, fill 180ms ease, opacity 180ms ease;\n          transform-box: fill-box;\n          transform-origin: center;\n          cursor: pointer;\n        }\n        .highlight-country:hover, .highlight-country.active {\n          transform: scale(1.12);\n          fill: #c10007;\n        }\n      "
         }
-        .highlight-country:hover, .highlight-country.active {
-          transform: scale(1.12);
-          fill: #c10007;
-        }
-      `}</style>
+      </style>
 
       {/* Map SVG Container */}
       <div
@@ -165,7 +162,7 @@ export default function InteractiveMap(): React.ReactElement {
           />
         ) : (
           <div className="flex h-48 w-full items-center justify-center rounded-md bg-gray-50 text-sm font-medium text-gray-400">
-            Loading Map...
+            {copy.text_Loading_Map___}
           </div>
         )}
       </div>
@@ -185,9 +182,9 @@ export default function InteractiveMap(): React.ReactElement {
       {/* Mobile/Tablet Country Pills Legend */}
       <div className="mt-4 flex w-full flex-wrap items-center justify-center gap-2 pt-2 sm:hidden">
         <span className="w-full text-center text-xs font-medium text-gray-500 mb-1">
-          Active Global Focus:
+          {copy.text_Active_Global_Focus_}
         </span>
-        {COUNTRY_NAMES.map((name) => {
+        {countries.map(({ label: name }) => {
           const isActive = activeCountry === name;
           return (
             <button

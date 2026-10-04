@@ -1,0 +1,2955 @@
+{
+  "app_not_found": {
+    "title": "Page not found",
+    "description": "The page you are looking for may have moved or is no longer available.",
+    "homeLabel": "Return to home",
+    "homeHref": "/"
+  },
+  "seo": {
+    "title": "CSF Global | Enabling Children, Empowering People",
+    "titleTemplate": "%s | CSF Global",
+    "description": "CSF Global advances disability inclusion through early intervention, rehabilitation, inclusive education, research, and community empowerment."
+  },
+  "services": {
+    "items": [
+      {
+        "id": 1,
+        "slug": "medical-services",
+        "title": "Medical Services",
+        "tagline": "Delivering early clinical diagnosis, specialized medical care, surgical referrals, and free sight-saving operations for children and individuals with disabilities across Bangladesh.",
+        "category": "Clinical & Surgical Interventions",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Comprehensive Medical & Surgical Interventions"
+          },
+          {
+            "type": "paragraph",
+            "content": "Our Medical Services unit focuses on early clinical evaluation, direct treatment, and surgical correction for infants, children, and adolescents suffering from congenital conditions, physical impairments, and underlying co-morbidities. By bringing specialist medical teams directly to regional communities, we bridge the gap between rural populations and critical healthcare."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Core Clinical & Treatment Services"
+          },
+          {
+            "type": "paragraph",
+            "content": "We manage a broad spectrum of medical needs ranging from primary health camps to specialized surgical procedures arranged in collaboration with partner healthcare institutions."
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Free eye care screenings, vision tests, and advanced cataract surgeries",
+              "Physiotherapy assessments and physical rehabilitation planning",
+              "Specialized health services for spasticity, malnutrition, and congenital conditions",
+              "Mobile health camps for rapid diagnosis and medical consultation",
+              "Targeted nutritional counseling for children with developmental delays",
+              "Direct medical interventions and ongoing management for children with epilepsy"
+            ]
+          },
+          {
+            "type": "image",
+            "src": "/images/services/1.jpg",
+            "alt": "Mobile health camp medical checkup for children",
+            "caption": "CSF Global specialized medical camp providing preliminary health assessments and surgical referrals in Sirajganj."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Surgical & Ophthalmological Care",
+            "content": "Through our partner hospital networks, we provide fully subsidized surgical referrals for conditions including congenital cataracts, strabismus, clubfoot, cleft lip, cleft palate, and hydrocephalus."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Medical Impact & Achievements"
+          },
+          {
+            "type": "paragraph",
+            "content": "Our clinical interventions have reached thousands of families across hard-to-reach districts, drastically reducing preventable blindness and untreated chronic conditions."
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "25,570+ individuals received free spectacles to restore clear vision",
+              "9,250+ children received free cataract surgery, restoring their functional sight",
+              "1,274+ persons with disabilities received comprehensive ophthalmological assessments",
+              "1,250+ children received specialized medical consultations at regional health centers",
+              "420+ children diagnosed with epilepsy received specialized ongoing treatment"
+            ]
+          },
+          {
+            "type": "quote",
+            "quoteText": "By providing early diagnosis, free optical appliances, and corrective surgeries, we give children with disabilities a clear path toward education, mobility, and community participation."
+          }
+        ],
+        "icon": "/svg/services/health.svg",
+        "description": "Diagnosis, medical care (infection, epilepsy, malnutrition, spasticity, congenital conditions), and surgical referral"
+      },
+      {
+        "id": 2,
+        "slug": "allied-health-and-rehabilitation",
+        "title": "Allied health and Rehabilitation",
+        "tagline": "Providing early interventions, goal-directed physical therapy, speech therapy, tele-rehabilitation, and assistive devices to empower children and youth with disabilities.",
+        "category": "Rehabilitation & Developmental Therapy",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Empowering Growth Through Allied Health Services"
+          },
+          {
+            "type": "paragraph",
+            "content": "Our Allied Health and Rehabilitation services are designed to maximize functional independence and social inclusion for children and adolescents with developmental delays and physical impairments. By combining specialized therapeutic disciplines with community-level delivery, we ensure continuous care from early infancy through adolescence."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Key Service Components"
+          },
+          {
+            "type": "paragraph",
+            "content": "We offer age-tailored therapeutic interventions and modern digital health solutions to reach families both in specialized clinics and within their homes."
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Early Intervention (0–2 years): Timely screening and early therapeutic support to foster optimal early childhood development.",
+              "Active Goal-Directed Therapy (2–10 years): Structured rehabilitation programs focusing on motor skills, mobility, and functional independence.",
+              "Speech and Language Therapy (2–10 years): Interventions targeting communication barriers, speech articulation, and swallowing difficulties.",
+              "Assistive Devices & Mobility Aids: Custom fitting, distribution, and maintenance of mobility and sensory adaptive equipment.",
+              "Tele-Rehabilitation (<18 years): Remote consultation, monitoring, and guidance for families unable to visit physical centers regularly.",
+              "Community Screening & Home Therapy: Extending therapy frameworks directly into local communities and family homes."
+            ]
+          },
+          {
+            "type": "image",
+            "src": "/images/services/2.jpg",
+            "alt": "Child receiving physical therapy and assistive device fitting",
+            "caption": "A physical therapist conducting a goal-directed rehabilitation session with a young child."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Holistic Rehabilitation Approach",
+            "content": "Therapy plans are personalized to match each child's developmental goals, integrating adaptive equipment, parental guidance, and ongoing progress tracking."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Rehabilitation Impact & Accomplishments"
+          },
+          {
+            "type": "paragraph",
+            "content": "Through integrated early screening, mobility distribution, and tele-health outreach, our programs have created measurable improvements in quality of life across rural communities."
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "1,255+ infants and children benefited from Early Detection & Early Intervention programs",
+              "2,141+ wheelchairs and other assistive mobility devices distributed",
+              "3,882+ children received specialized rehabilitation and therapy services",
+              "2,078+ white canes provided to visually impaired children and youth",
+              "600+ children received continuous care through Telerehabilitation Services",
+              "358+ hearing aids provided to children with hearing impairments",
+              "238+ children received speech and language therapy"
+            ]
+          },
+          {
+            "type": "quote",
+            "quoteText": "Providing early therapeutic support and appropriate adaptive technology allows children with disabilities to gain independence, attend school, and participate fully in daily life."
+          }
+        ],
+        "icon": "/svg/services/rehab.svg",
+        "description": "Early intervention (0–2 y); active, goal-directed therapy (2–10 y); speech and language therapy (2–10 y); assistive devices and nutrition support (all ages); and tele-rehabilitation (<18 years)"
+      },
+      {
+        "id": 3,
+        "slug": "shishu-shorgo-special-school",
+        "title": "“Shishu Shorgo” Special School",
+        "tagline": "A dedicated center delivering individualized learning, therapeutic education, life skills training, and inclusive school transition programs for children with cerebral palsy and severe disabilities.",
+        "category": "Inclusive Education & Special Needs",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Nurturing Growth at Shishu Shorgo Special School"
+          },
+          {
+            "type": "paragraph",
+            "content": "The “Shishu Shorgo” (Children's Haven) Special School provides an intensive, holistic educational and therapeutic environment tailored specifically for children with cerebral palsy, intellectual disabilities, and complex developmental needs. By combining specialized teaching methodologies with active physical and speech therapy, the school prepares children for everyday independence and mainstream academic integration."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Core Educational & Therapeutic Features"
+          },
+          {
+            "type": "paragraph",
+            "content": "Shishu Shorgo operates on child-centered learning models designed to address both cognitive development and daily living skills."
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Individualized Education Plans (IEPs): Tailored academic and developmental roadmaps created for every student based on individual assessments.",
+              "Therapeutic Learning Integration: Seamless combining of classroom instruction with daily physical, occupational, and speech therapy routines.",
+              "Functional & Life Skills Training: Practical training in self-care, mobility, communication, and social interaction.",
+              "Creative Arts & Physical Wellness: Engaging activities involving music, art therapy, recreational sports, and creative expression.",
+              "Mainstream Education Transition: Preparing and placing students into mainstream primary schools with ongoing support."
+            ]
+          },
+          {
+            "type": "image",
+            "src": "/images/services/3.jpg",
+            "alt": "Children participating in classroom activities at Shishu Shorgo Special School",
+            "caption": "Students engaged in interactive learning and therapeutic exercises at the Shishu Shorgo center."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Intensive 6-Month Rehabilitation Program",
+            "content": "The Shishu Shorgo center offers a specialized 6-month intensive therapy and learning program designed to accelerate physical mobility and cognitive milestones for children with cerebral palsy."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Educational Impact & Achievements"
+          },
+          {
+            "type": "paragraph",
+            "content": "Our specialized educational framework has opened doors for hundreds of children who were previously excluded from formal education."
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "499+ children with disabilities received pre-school and early childhood education through Shishu Shorgo centers",
+              "200+ students with disabilities provided with scholarships to support higher and ongoing education",
+              "Dozens of students successfully transitioned into mainstream schools following primary intervention"
+            ]
+          },
+          {
+            "type": "quote",
+            "quoteText": "Shishu Shorgo is more than a school—it is a sanctuary where children with severe impairments discover their potential, gain crucial life skills, and build a foundation for lifelong learning."
+          }
+        ],
+        "icon": "/svg/services/study.svg",
+        "description": "Individualized learning (IEPs), therapeutic interventions, functional and life skills training, creative arts, physical and wellness activities, creative expression, and transition planning"
+      },
+      {
+        "id": 4,
+        "slug": "ability-club-vocational",
+        "title": "Ability Club (Vocational)",
+        "tagline": "Empowering youth and adolescents with disabilities through life skills development, vocational training, caregiver capacity building, and sustainable livelihood support.",
+        "category": "Vocational Training & Empowerment",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Building Pathways to Economic & Personal Independence"
+          },
+          {
+            "type": "paragraph",
+            "content": "The Ability Club initiative focuses on bridging the transition from adolescence to adulthood for persons with disabilities. By offering tailored vocational training, life skills education, and caregiver empowerment, we foster self-reliance, community integration, and sustainable livelihood opportunities."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Key Focus Areas & Programs"
+          },
+          {
+            "type": "paragraph",
+            "content": "Our structured youth development modules equip participants with practical capabilities needed to navigate daily life and secure economic independence."
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Life Skills Development: Essential training in personal independence, decision-making, and social communication.",
+              "Vocational & Livelihood Training: Hands-on skills development in handicrafts, trade tools, and local income-generating activities.",
+              "Caregiver Training & Guidance: Capacity-building workshops for parents, focusing on home-based care, emotional support, and nutritional counseling.",
+              "Educational Support & Mentorship: Guiding adolescents through skill-building tracks and linking them with further educational opportunities.",
+              "Recreational & Cultural Engagement: Organizing inclusive sports, cultural events, and peer networking activities.",
+              "Social Protection Linkages: Connecting families and youth with government disability allowances, legal rights, and social safety nets."
+            ]
+          },
+          {
+            "type": "image",
+            "src": "/images/services/4.jpg",
+            "alt": "Youth with disabilities participating in a vocational training workshop",
+            "caption": "Participants engaging in practical skill-building and livelihood training at an Ability Club workshop."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Family & Community-Centered Growth",
+            "content": "Ability Club works hand-in-hand with parents and caregivers, ensuring that skills learned at the center are reinforced at home while fostering strong community support groups."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Empowerment Impact & Milestones"
+          },
+          {
+            "type": "paragraph",
+            "content": "Through skill-building and caregiver support, Ability Club has empowered hundreds of young people with disabilities to contribute meaningfully to their households and local economies."
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "220+ persons with disabilities completed formal vocational training programs",
+              "430+ caregivers received expert nutritional guidance and home-care training",
+              "Dozens of youth successfully connected to local micro-enterprises and income-generating self-help groups"
+            ]
+          },
+          {
+            "type": "quote",
+            "quoteText": "By equipping youth with disabilities with practical trade skills and building strong caregiver support systems, Ability Club turns dependency into self-reliance and community leadership."
+          }
+        ],
+        "icon": "/svg/services/vocational.svg",
+        "description": "Life skills development, Vocational skills and livelihood, educational support, cultural and recreational engagement, advocacy and social protection linkage"
+      },
+      {
+        "id": 5,
+        "slug": "community-services",
+        "title": "Community Services",
+        "tagline": "Building an inclusive and informed society through grassroots health education, stakeholder networks, referral networks, and disability rights advocacy across Bangladesh.",
+        "category": "Community Mobilization & Advocacy",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Mobilizing Communities for Disability Rights & Health Equity"
+          },
+          {
+            "type": "paragraph",
+            "content": "Our Community Services framework forms the backbone of CSF Global's field operations. By engaging local leaders, health workers, and family networks, we break down social stigma, raise public awareness, and establish sustainable healthcare and rehabilitation networks in rural and underserved regions."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Core Community Initiatives"
+          },
+          {
+            "type": "paragraph",
+            "content": "We combine grassroots health education with structural advocacy to create lasting social integration for persons with disabilities."
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Community Health Education: Delivering targeted awareness programs on disability prevention, early health screening, and nutrition.",
+              "Stakeholder & Referral Networks: Building strong linkages between local communities, regional hospitals, and specialized rehabilitation facilities.",
+              "Social Inclusion & Rights Advocacy: Conducting workshops and policy outreach to ensure equal access, legal rights, and social protection.",
+              "Infrastructure Accessibility: Constructing physical ramps and adaptive structures across public institutions and community spaces.",
+              "National Disability Registries: Registering children with disabilities (such as BCPR) to track health outcomes and secure government support."
+            ]
+          },
+          {
+            "type": "image",
+            "src": "/images/services/5.jpg",
+            "alt": "Community health workshop and key informant training session",
+            "caption": "Community rehabilitation therapists and key informants gathering for a local referral network training session."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Grassroots Network Strength",
+            "content": "Our model relies on training key informants—including teachers, religious leaders, and local health workers—who serve as vital bridges between rural families and essential clinical services."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Community Impact & Outreach Milestones"
+          },
+          {
+            "type": "paragraph",
+            "content": "Through extensive field mobilization and volunteer training, our community initiatives have established a self-sustaining ecosystem of care."
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "31,560+ Key Informants trained to detect disabilities and mobilize local families",
+              "4,870+ children registered with the Bangladesh Cerebral Palsy Register (BCPR)",
+              "457+ community members trained within our primary referral network",
+              "150+ physical access ramps constructed in public spaces and educational centers",
+              "136+ Community Rehabilitation Therapists trained for grassroots interventions"
+            ]
+          },
+          {
+            "type": "quote",
+            "quoteText": "True inclusion begins at the community level. By educating local networks and building referral pathways, we ensure no child with a disability remains invisible or isolated."
+          }
+        ],
+        "icon": "/svg/services/community.svg",
+        "description": "Community health education, nutrition and rehabilitation services, stakeholder networks, referral and social integration"
+      }
+    ]
+  },
+  "research": {
+    "items": [
+      {
+        "id": 1,
+        "slug": "bangladesh-cerebral-palsy-register",
+        "title": "Bangladesh Cerebral Palsy Register (BCPR)",
+        "tagline": "A population-based surveillance system tracking the epidemiology and rehabilitation status of children with cerebral palsy.",
+        "category": "Registry & Surveillance",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Bangladesh Cerebral Palsy Register (BCPR)"
+          },
+          {
+            "type": "paragraph",
+            "content": "The Bangladesh Cerebral Palsy Register (BCPR) is a population-based surveillance system established to track the epidemiology, prevalence, and long-term rehabilitation outcomes of children with cerebral palsy across Bangladesh."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Key Publications & Findings"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Epidemiology of cerebral palsy in Bangladesh: a population-based surveillance study",
+              "Rehabilitation status of children with cerebral palsy in Bangladesh: Findings from the Bangladesh Cerebral Palsy Register"
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Find the research paper at",
+            "content": "[Insert Paper Link Here]"
+          }
+        ],
+        "iconName": "ClipboardList",
+        "description": "Population-based registry tracking epidemiology, rehabilitation status, and long-term outcomes of children with cerebral palsy across Bangladesh."
+      },
+      {
+        "id": 2,
+        "slug": "child-health-and-disability-research",
+        "title": "Child Health and Disability Research",
+        "tagline": "Investigating visual impairment causes, epilepsy control, and pediatric disability screening methodologies.",
+        "category": "Clinical & Epidemiological Studies",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Child Health and Disability Research"
+          },
+          {
+            "type": "paragraph",
+            "content": "Clinical and field research dedicated to identifying the causes of severe childhood visual impairment, establishing population screening mechanisms, and evaluating prospective interventions for epilepsy management."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Key Publications & Findings"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "The key informant method: a novel means of ascertaining blind children in Bangladesh",
+              "Causes of severe visual impairment and blindness in Bangladesh: a study of 1935 children",
+              "Improving epilepsy control among children with cerebral palsy in rural Bangladesh: a prospective cohort-based study"
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Find the research paper at",
+            "content": "[Insert Paper Link Here]"
+          }
+        ],
+        "iconName": "Stethoscope",
+        "description": "Studies on pediatric visual impairment, causes of severe blindness, and prospective cohort trials for improving epilepsy control."
+      },
+      {
+        "id": 3,
+        "slug": "nutrition-research",
+        "title": "Nutrition Research",
+        "tagline": "Examining malnutrition rates and growth challenges among children with cerebral palsy in LMICs.",
+        "category": "Nutritional Epidemiology",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Nutrition Research"
+          },
+          {
+            "type": "paragraph",
+            "content": "Targeted research evaluating the prevalence of malnutrition and associated health impacts among children with cerebral palsy across low- and middle-income country settings."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Key Publications & Findings"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Epidemiology of Malnutrition among Children with Cerebral Palsy in Low- and Middle-Income Countries: Findings from the Global LMIC CP Register"
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Find the research paper at",
+            "content": "[Insert Paper Link Here]"
+          }
+        ],
+        "iconName": "Apple",
+        "description": "Epidemiological research on malnutrition prevalence, dietary interventions, and caregiver health among children with disabilities in LMICs."
+      },
+      {
+        "id": 4,
+        "slug": "national-and-international-data-collaboration",
+        "title": "National & International Data Collaboration",
+        "tagline": "Collaborative multi-country studies extending CP registers and assessing rehabilitation service utilization.",
+        "category": "Global Health Networks",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "National & International Data Collaboration"
+          },
+          {
+            "type": "paragraph",
+            "content": "International partnerships aggregating global registry data to compare disability statistics and analyze healthcare utilization patterns across different regions."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Key Publications & Findings"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Epidemiology of cerebral palsy among children in the remote Gorkha district of Nepal: findings from the Nepal cerebral palsy register",
+              "Predictors of Rehabilitation Service Utilisation among Children with Cerebral Palsy (CP) in Low- and Middle-Income Countries (LMIC): Findings from the Global LMIC CP Register"
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Find the research paper at",
+            "content": "[Insert Paper Link Here]"
+          }
+        ],
+        "iconName": "Earth",
+        "description": "Global research networks expanding CP registers across South Asia (Nepal) and evaluating service utilization in low- and middle-income countries."
+      },
+      {
+        "id": 5,
+        "slug": "evidence-based-policy-support",
+        "title": "Evidence-Based Policy Support",
+        "tagline": "Generating empirical data to address caregiver mental health and guide disability advocacy strategies.",
+        "category": "Policy & Social Advocacy",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Evidence-Based Policy Support"
+          },
+          {
+            "type": "paragraph",
+            "content": "Translating research into policy insights, with a focus on caregiver mental health, social support frameworks, and systemic disability advocacy."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Key Publications & Findings"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Depression, anxiety and stress among caregivers of adolescents with cerebral palsy in rural Bangladesh"
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Find the research paper at",
+            "content": "[Insert Paper Link Here]"
+          }
+        ],
+        "iconName": "Scroll",
+        "description": "Peer-reviewed research and the Key Informant Method (KIM) driving health system planning, caregiver mental health support, and disability advocacy."
+      },
+      {
+        "id": 6,
+        "slug": "grassroots-assistive-device-innovation",
+        "title": "Grassroots Assistive Device Innovation",
+        "tagline": "Evaluating community-based early intervention outcomes and local rehabilitation delivery models.",
+        "category": "Community Innovation & Intervention",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Grassroots Assistive Device Innovation"
+          },
+          {
+            "type": "paragraph",
+            "content": "Field studies testing and measuring the impact of community-based early interventions, functional therapy, and practical assistive equipment in rural communities."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Key Publications & Findings"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Outcome of Community-Based Early Intervention and Rehabilitation for Children with Cerebral Palsy in Rural Bangladesh: A Quasi-Experimental Study"
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Find the research paper at",
+            "content": "[Insert Paper Link Here]"
+          }
+        ],
+        "iconName": "Accessibility",
+        "description": "Field-testing and evaluating community-based early intervention outcomes, adaptive equipment utilization, and local rehabilitation models."
+      }
+    ]
+  },
+  "news": {
+    "items": [
+      {
+        "id": 1,
+        "slug": "csf-global-celebrated-int-day-of-person-with-disabilities",
+        "title": "CSF Global Celebrated Int. Day of Person with Disabilities",
+        "author": "admin",
+        "publishedAt": "April 9, 2026",
+        "category": "News & Stories",
+        "body": [
+          {
+            "type": "paragraph",
+            "content": "The International Day of Persons with Disabilities 2025 was celebrated with great enthusiasm and inclusivity at the Shahjadpur Government Model Pilot School premises, Shahjadpur, Sirajganj. With the global theme 'Fostering disability-inclusive societies for advancing social progress,' the event highlighted community engagement, empowerment, accessibility, and equality for children with disabilities and their families."
+          },
+          {
+            "type": "paragraph",
+            "content": "The day-long program was organized by CSF Global, in collaboration with the University of South Asia as the academic partner and Professor Matin Eye Care System as a supporting partner. The event brought together government officials, educators, community leaders, parents, caregivers, and children with disabilities to promote awareness, participation, and social inclusion."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Fair & Inclusive Activities"
+          },
+          {
+            "type": "image",
+            "src": "/images/news/1.jpg",
+            "alt": "Stage",
+            "caption": ""
+          },
+          {
+            "type": "paragraph",
+            "content": "The vibrant fair began at 11:00 AM, showcasing handcrafted items made by children with disabilities, therapy demonstrations, assistive devices, and awareness stalls. The activities reflected the children’s creativity, resilience, and potential. A friendly cricket match for children with disabilities created a cheerful and empowering environment for inclusive sports participation."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Distinguished Guests & Community Leaders"
+          },
+          {
+            "type": "paragraph",
+            "content": "The arrival of the Chief Guest, Professor Dr. M A Muhit, President of CSF Global, marked one of the key moments of the event. He visited the stalls, interacted with the children and their caregivers, symbolizing unity, dignity, and the commitment to building a more inclusive nation."
+          },
+          {
+            "type": "quote",
+            "quoteText": "The abilities of children with disabilities are the true strength of our society.",
+            "author": "Professor Dr. M A Muhit, President of CSF Global"
+          },
+          {
+            "type": "paragraph",
+            "content": "Government officials including the Upazila Health & Family Planning Officer, Upazila Secondary Education Officer, Social Services Officer, and Youth Development Officer also joined the program and delivered inspiring speeches emphasizing accessibility, health services, social welfare, education, and skill development."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Cultural Celebration & Closing"
+          },
+          {
+            "type": "paragraph",
+            "content": "A colorful cultural program in the evening showcased performances in music, dance, poetry, and drama, celebrating inclusiveness and community spirit. The day concluded with a spectacular fireworks display, symbolizing hope, resilience, and the vision of an inclusive society."
+          }
+        ],
+        "image": "/images/news/1.png",
+        "date": "29th April 2026"
+      },
+      {
+        "id": 2,
+        "slug": "youth-volunteers-lead-cerebral-palsy-awareness-dhaka-university",
+        "title": "Youth Volunteers Lead Cerebral Palsy Awareness and Accessibility Petition at Dhaka University",
+        "author": "admin",
+        "publishedAt": "November 4, 2025",
+        "category": "News & Stories",
+        "body": [
+          {
+            "type": "paragraph",
+            "content": "CSF Global youth volunteers recently organized a successful awareness and petition campaign at Dhaka University and its surrounding areas, calling for greater accessibility and inclusion of persons with disabilities in educational institutions across Bangladesh."
+          },
+          {
+            "type": "paragraph",
+            "content": "The campaign aimed to raise understanding of Cerebral Palsy (CP) — a neurological condition affecting movement and posture — while also amplifying the voices of young advocates working toward an inclusive education system for all learners."
+          },
+          {
+            "type": "image",
+            "src": "/images/services/6.jpeg",
+            "alt": "CSF Global youth volunteers engaging with students at Dhaka University for CP awareness",
+            "caption": "Youth volunteers conducting the accessibility petition drive at Dhaka University."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Community Engagement & Public Response"
+          },
+          {
+            "type": "paragraph",
+            "content": "A team of seven passionate volunteers, comprising college and university students, spent the day engaging with the public, distributing informational brochures, and collecting petition signatures in support of disability-inclusive educational environments. Through conversations and face-to-face interaction, the volunteers shared information about CP, challenged common misconceptions, and emphasized the importance of creating accessible facilities in schools and universities."
+          },
+          {
+            "type": "callout",
+            "variant": "success",
+            "title": "Campaign Impact",
+            "content": "The response from students and community members was overwhelmingly positive. More than 100 individuals signed the petition in support of CSF Global’s call for accessibility improvements, expressing genuine enthusiasm and solidarity with the cause."
+          },
+          {
+            "type": "quote",
+            "quoteText": "Talking to so many students and seeing how eager they were to learn and take action really motivated us. It showed that awareness can start small — with conversations — and grow into real change.",
+            "author": "CSF Youth Volunteer"
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Empowering Next-Generation Advocates"
+          },
+          {
+            "type": "paragraph",
+            "content": "Despite the challenges of a long day outdoors, volunteers described the experience as inspiring, enjoyable, and deeply rewarding."
+          },
+          {
+            "type": "paragraph",
+            "content": "This initiative reflects CSF Global’s ongoing commitment to fostering awareness, advocacy, and community engagement around disability rights and inclusion. By empowering youth volunteers to take the lead, CSF continues to strengthen the next generation of advocates for equality and accessibility in Bangladesh."
+          }
+        ],
+        "image": "/images/news/2.jpeg",
+        "date": "04th November 2025"
+      },
+      {
+        "id": 3,
+        "slug": "celebrated-world-sight-day-2025-shahjadpur-sirajganj",
+        "title": "Celebrated World Sight Day 2025 at Shahjadpur, Sirajganj",
+        "author": "admin",
+        "publishedAt": "October 10, 2025",
+        "category": "News & Stories",
+        "body": [
+          {
+            "type": "image",
+            "src": "/images/news/4.jpg",
+            "alt": "Celebrating World Sight Day 2025",
+            "caption": "Celebrating World Sight Day 2025."
+          }
+        ],
+        "image": "/images/news/3.jpg",
+        "date": "13th October 2025"
+      },
+      {
+        "id": 4,
+        "slug": "glm-cpr-regional-investigators-meeting-2025-south-east-asia-bangladesh",
+        "title": "GLM CPR Regional Investigators’ Meeting 2025 | South & East Asia | Hosted in Bangladesh",
+        "author": "admin",
+        "publishedAt": "May 15, 2025",
+        "category": "News & Stories",
+        "body": [
+          {
+            "type": "paragraph",
+            "content": "CSF Global hosted the GLM CPR Regional Investigators’ Meeting 2025 for South & East Asia in Bangladesh. The meeting brought together researchers, clinicians, and partners from across the region to discuss findings, methodologies, and advancements in cerebral palsy research and regional surveillance systems."
+          },
+          {
+            "type": "video",
+            "url": "https://www.youtube.com/embed/LAgniZaK7LQ?si=Wzwc9YbMXFVoYQiS",
+            "title": "GLM CPR Regional Investigators’ Meeting 2025 | South & East Asia",
+            "caption": "Highlights from the GLM CPR Regional Investigators’ Meeting 2025 hosted in Bangladesh."
+          }
+        ],
+        "image": "/images/news/4.png",
+        "date": "18th August 2025"
+      },
+      {
+        "id": 5,
+        "slug": "how-to-combat-visual-impairment",
+        "title": "How to combat visual impairment",
+        "author": "admin",
+        "publishedAt": "June 16, 2014",
+        "category": "News & Stories",
+        "body": [
+          {
+            "type": "paragraph",
+            "content": "Blindness and visual impairment is considered to be a critical social and health problem in Bangladesh. Many children were deprived of necessary treatment due to lack of awareness and financial incapability of their parents and stigma surrounding visual impairment. Families of blind children often do not have access to the specialized resources they need to improve the quality of life of their children."
+          },
+          {
+            "type": "paragraph",
+            "content": "The majority of the eye care facilities and rehabilitation services are located in the urban areas of Dhaka and Chittagong despite the fact that 80 percent of country’s population live in rural areas. This presents a significant problem for children who are financially or physically unable to travel from their areas to urban centres to receive the services they need."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "title": "Key Barriers in Rural Areas",
+            "content": "Several cross-cutting factors—lack of information, proximity, economic constraints, illiteracy, wrong beliefs, and unscientific interventions—contribute to childhood blindness. Additionally, a shortage of skilled eye doctors and necessary equipment at district levels hampers timely treatment."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Preventable & Treatable Childhood Blindness"
+          },
+          {
+            "type": "paragraph",
+            "content": "Child Sight Foundation (CSF) highlights that many causes of childhood blindness are either preventable or treatable. Cataract is completely treatable with cost-effective and safe surgery if caught early. With basic, affordable medication, many common eye diseases can be easily managed."
+          },
+          {
+            "type": "paragraph",
+            "content": "According to research conducted by CSF and the London-based International Centre for Eye Health (ICEH), 40,000 children in Bangladesh are visually impaired, with 12,000 of those cases caused by cataracts. These children can be socially rehabilitated through timely treatment."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Blindness Statistics at a Glance",
+            "content": "Globally, 285 million people are visually impaired (39 million blind, 246 million low vision). In Bangladesh, 750,000 people are blind, 650,000 of whom suffer from cataracts. CSF research shows about 10,000 children per million population have visual impairments that can often be corrected with glasses alone."
+          },
+          {
+            "type": "quote",
+            "quoteText": "About 80 percent of blindness in our country is preventable and avoidable if surgery is carried out on cataract patients and glasses are provided to people with low vision.",
+            "author": "Dr. M A Muhit, Eminent Eye Specialist & Honorary Executive Director of CSF"
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Understanding Childhood Cataracts"
+          },
+          {
+            "type": "paragraph",
+            "content": "Contrary to popular belief that cataracts only affect the elderly, they can also develop in infants and children. Without early surgical intervention, delayed treatment risks amblyopia (partial blindness), leading to permanent vision loss."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "Risk Factors Accelerating Cataract Formation"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Diabetes and eye inflammation or injury",
+              "Family history of cataracts and malnutrition",
+              "Long-term use of corticosteroids or certain medications",
+              "Radiation exposure and excessive ultraviolet (sunlight) exposure",
+              "Complications following other eye surgeries"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Role of Mass Media and the Journalist Fellowship Award"
+          },
+          {
+            "type": "paragraph",
+            "content": "Mass media—television, radio, print, and digital platforms—plays a crucial role in dispelling misconceptions and stigma surrounding visual impairment. To harness this power, CSF, with support from The Fred Hollows Foundation, launched an initiative engaging journalists to publish and broadcast reports on eye health."
+          },
+          {
+            "type": "paragraph",
+            "content": "The initiative culminated in the 'CSF-The Fred Hollows Journalist Fellowship Award-2013' ceremony at the MA Matin Auditorium, University of South Asia. Six journalists were recognized for outstanding reporting on visual impairment."
+          },
+          {
+            "type": "paragraph",
+            "content": "Speakers at the event—including Prof. AH Saidur Rahman (President of CSF), Prof. Dr. M A Muhit, Dr. Zerin Khair (Country Manager, Fred Hollows Foundation), and Golam Kibria (Country Director, Sightsavers)—called for nationwide access to eye care and urged media professionals to continue advocating for the rights and dignity of visually impaired people across Bangladesh."
+          }
+        ],
+        "image": "/images/news/5.jpg",
+        "date": "16th June 2014"
+      },
+      {
+        "id": 6,
+        "slug": "dr-muhit-interviewed-by-atn-bangla-tv",
+        "title": "CSF in Bangladeshi Private TV Channel",
+        "author": "admin",
+        "publishedAt": "March 28, 2014",
+        "category": "News & Stories",
+        "body": [
+          {
+            "type": "paragraph",
+            "content": "Child Sight Foundation’s Founder President Dr. M A Muhit giving an interview on private national television channel ATN Bangla during World Sight Day 2009."
+          },
+          {
+            "type": "video",
+            "url": "https://www.youtube.com/embed/a6R9uNUC_W4?si=xSP5Ds5p_DJJJEsQ",
+            "title": "Dr. Muhit Interviewed by ATN Bangla TV Channel",
+            "caption": "Founder President Dr. M A Muhit speaking on ATN Bangla for World Sight Day 2009."
+          }
+        ],
+        "image": "/images/news/6.png",
+        "date": "10th February 2010"
+      },
+      {
+        "id": 7,
+        "slug": "klaas-van-kruistum-in-bangladesh",
+        "title": "Dr. M A Muhit has been awarded (Bangla)",
+        "author": "admin",
+        "publishedAt": "March 28, 2014",
+        "category": "News & Stories",
+        "body": [
+          {
+            "type": "paragraph",
+            "content": "Youth Day 2009: Klaas van Kruistum in Bangladesh. The event was a big success! 32,000 people saw the movie and it was broadcast on Netherlands national television!"
+          },
+          {
+            "type": "video",
+            "url": "https://www.youtube.com/embed/pkxeKs5mv1I?si=7gX4x-bz0byw-1yN",
+            "title": "Youth Day 2009: Klaas van Kruistum in Bangladesh",
+            "caption": "Broadcast on Netherlands national television during Youth Day 2009."
+          }
+        ],
+        "image": "/images/news/7.jpg",
+        "date": "29th March 2009"
+      }
+    ]
+  },
+  "networks": {
+    "items": [
+      {
+        "id": 1,
+        "slug": "child-disability-network-cdn",
+        "title": "Asian Institute of Disability & Development (AIDD)",
+        "tagline": "A cooperative network bringing together organizations committed to preventing childhood blindness and establishing a rights-based society.",
+        "category": "Networks & Collaborations",
+        "body": [
+          {
+            "type": "image",
+            "src": "/images/network/1.jpg",
+            "alt": "Members gathered at the Child Disability Network (CDN) Conference",
+            "caption": "Members gathered at the Child Disability Network (CDN) Conference."
+          },
+          {
+            "type": "paragraph",
+            "content": "The Child Disability Network (CDN) brings together a variety of organizations into a cooperative network, all sharing a deep concern for childhood blindness and intending to alleviate the situation across Bangladesh."
+          },
+          {
+            "type": "paragraph",
+            "content": "Members first met in the CDN Conference on August 18, 2005, and agreed to work together. Throughout 2005, Child Sight Foundation (CSF) acted on those recommendations to establish a defined, actionable network program."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Goal of CDN",
+            "content": "To provide medical care and referral services, and to establish a rights-based society and an enabling environment in Bangladesh through expertise and information sharing to prevent childhood blindness."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Network Objectives"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Build awareness on childhood eye care and blindness prevention.",
+              "Share expertise, resources, and knowledge at both domestic and international levels.",
+              "Develop organizational and program capabilities across partner institutions.",
+              "Advocate at the national policy level and act as a collective pressure group for disability rights.",
+              "Avoid overlapping programs and streamline service delivery.",
+              "Approach donors together for joint program activities.",
+              "Provide essential services in public health and nutrition."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Areas of Activity"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Primary Eye Care & Early Intervention",
+              "Inclusive Education & Community Based Rehabilitation",
+              "Advocacy, Social Mobilization & Policy Planning",
+              "Training, Health Communication & Joint Facilitations",
+              "Research, Innovation, Study & Resource Mobilization"
+            ]
+          }
+        ],
+        "logo": "/images/partners/3.png",
+        "link": "https://www.disabilityasia.org/",
+        "description": "Our vision is to serve as a hub for regional and global disability experts, researchers, trainers to increase expertise and competence on disability in order to help improve the lives of people with disabilities."
+      },
+      {
+        "id": 2,
+        "slug": "asian-childhood-cataracts-special-interest-group-acc-sig",
+        "title": "Global LMIC Cerebral Palsy Register (GLM CPR)",
+        "tagline": "A regional platform for eye care professionals across Asia to unify standards for childhood cataract detection and management.",
+        "category": "Networks & Collaborations",
+        "body": [
+          {
+            "type": "image",
+            "src": "/images/network/1.jpg",
+            "alt": "Asian Childhood Cataracts Special Interest Group members at an eye care forum",
+            "caption": "Asian Childhood Cataracts Special Interest Group (ACC-SIG) platform members."
+          },
+          {
+            "type": "paragraph",
+            "content": "The Asian Childhood Cataract Special Interest Group (ACC-SIG) is a platform for eye care professionals in Asia—including pediatric ophthalmologists, eye care managers, policymakers, and researchers—where members share experiences and exchange views for better management of childhood cataracts."
+          },
+          {
+            "type": "paragraph",
+            "content": "ACC-SIG is an initiative taken by Child Sight Foundation (CSF) with the support of Dark and Light Blind Care, Netherlands. Membership is free for all eye care professionals dedicated to offering Asian children a world free from preventable blindness."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Our Vision",
+            "content": "To develop, publish, and disseminate a standardized handbook for childhood cataract detection and management across all Asian countries, incorporating direct input from regional experts and forum members."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Why Join ACC-SIG?"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Be an active contributor to the movement aimed at eliminating cataract-induced childhood blindness in Asia.",
+              "Co-author and shape the first-ever comprehensive Asian manual for childhood cataract management.",
+              "Gain access to regional expert workshops and practical hands-on clinical training sessions.",
+              "Receive complimentary copies of all published diagnostic handbooks and practice guidelines."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "The Challenge of Cataracts in Asia"
+          },
+          {
+            "type": "paragraph",
+            "content": "Asia carries two-thirds of the world's burden of treatable cataract-blind children. A vast majority remain undetected until ages 8 to 10, by which point they develop irreversible visual impairment or amblyopia (lazy eye). There is a critical need to standardize clinical practices and implement effective rural screening networks across high-population nations like Bangladesh, India, China, Pakistan, and Indonesia."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "title": "Key Facts & Figures",
+            "content": "• 500,000 new cases of childhood blindness occur each year worldwide (roughly 1 per minute).\n• 50% of children who become blind die within two years if underlying conditions remain unaddressed.\n• 90% of blind children in developing regions are deprived of formal education."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Suggested Scientific Reading & Research Publications"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "The key informant method – a novel means of ascertaining blind children in Bangladesh. (Muhit, M.A. et al., Br J Ophthalmol, 2007)",
+              "Causes of severe visual impairment and blindness Bangladesh - A study of 1,935 children. (Muhit, M.A. et al., Br J Ophthalmol, 2007)",
+              "Childhood cataract: home to hospital. (Muhit, M.A., Community Eye Health, 2004)",
+              "Productivity of key informants for identifying blind children: evidence from Malawi. (Kalua, K., Muhit, M., et al., Eye, 2009)",
+              "A review of the epidemiology and control of childhood blindness. (Muhit, M., Gilbert, C., Tropical Doctor, 2003)",
+              "Childhood blindness in the context of VISION 2020 – the right to sight. (Gilbert C., Foster A., Bull WHO, 2001)"
+            ]
+          }
+        ],
+        "logo": "/images/partners/Picture9.png",
+        "link": "https://www.glmcpr.org/",
+        "description": "The Gobal Low and Middle Income Cerebral Palsy Register (GLM CPR) is a collaborative network involving a group of organisations and individuals with no documented obligations. Our purpose is to collect and share information, resources, tools, and lessons and enhance communication and support."
+      },
+      {
+        "id": 3,
+        "slug": "national-forum-of-organisations-working-for-the-disabled-nfowd",
+        "title": "Child Disability Network (CDN)",
+        "tagline": "Uniting civil society organizations across Bangladesh to advocate for disability rights, influence national policy, and advance inclusive development.",
+        "category": "Networks & Collaborations",
+        "body": [
+          {
+            "type": "paragraph",
+            "content": "CSF Global is an active member of the National Forum of Organizations Working with the Disabled (NFOWD), a leading network of NGOs and civil society organizations in Bangladesh dedicated to promoting the rights and inclusion of persons with disabilities."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Partnership & Collaboration"
+          },
+          {
+            "type": "paragraph",
+            "content": "Through this partnership, CSF collaborates with other member organizations to advocate for disability rights, share knowledge and best practices, and implement initiatives that enhance the well-being and opportunities of children and adults with disabilities across the country."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Strategic Impact",
+            "content": "Membership in NFOWD enables CSF to strengthen its overall impact, contribute directly to national-level disability policy discussions, and drive sustainable, inclusive development throughout Bangladesh."
+          }
+        ],
+        "description": "Enforcing a barrier-free environment promoting social equity and full participation."
+      },
+      {
+        "id": 4,
+        "slug": "health-alliance-bangladesh-hab",
+        "title": "Asian Childhood Cataracts Special Interest Group (ACC-SIG)",
+        "tagline": "A strategic alliance of health and disability organizations collaborating to mainstream disability inclusion and improve health services across Bangladesh.",
+        "category": "Networks & Collaborations",
+        "body": [
+          {
+            "type": "paragraph",
+            "content": "Health Alliance Bangladesh (HAB) is a collaborative coalition of leading national and international healthcare and disability organizations working together to build capacity, promote health rights, and integrate disability inclusion into the primary healthcare ecosystem of Bangladesh."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Partnership & Joint Objectives"
+          },
+          {
+            "type": "paragraph",
+            "content": "Supported by international partners—including Dark and Light Blind Care, The Leprosy Mission International (TLMI), and Woord en Daad—Health Alliance Bangladesh unites key national organizations, including Child Sight Foundation (CSF), Centre for Disability and Development (CDD), and Christian Society Services (CSS)."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Core Purpose",
+            "content": "HAB strengthens the collective capacity of healthcare providers to ensure that mainstream health, rehabilitation, and preventive services remain fully accessible to children and adults with disabilities across both urban and rural regions."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Key Focus Areas"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Mainstreaming disability inclusion within national healthcare and rehabilitation programs.",
+              "Developing joint thematic action plans for early detection, treatment, and referral systems.",
+              "Conducting regional baseline surveys and operational research to guide policy decision-making.",
+              "Building local NGO and community-based health worker capabilities in disability-inclusive healthcare.",
+              "Advocating for equitable health coverage and barrier-free access in district and rural health facilities."
+            ]
+          }
+        ],
+        "description": "ACC-SIG is a free network of Asian eye care professionals dedicated to standardizing childhood cataract management to eliminate preventable blindness in the region."
+      }
+    ]
+  },
+  "slideImages": {
+    "items": [
+      "/images/SlideShow/1.jpg",
+      "/images/SlideShow/2.jpg",
+      "/images/SlideShow/4.jpg",
+      "/images/SlideShow/5.jpg",
+      "/images/SlideShow/6.jpg",
+      "/images/SlideShow/7.jpg",
+      "/images/SlideShow/8.JPG"
+    ]
+  },
+  "gallery": {
+    "items": [
+      "/images/gallery/1.jpg",
+      "/images/gallery/2.jpg",
+      "/images/gallery/3.jpg",
+      "/images/gallery/4.jpg",
+      "/images/gallery/8.jpg",
+      "/images/gallery/9.jpg",
+      "/images/gallery/10.jpg",
+      "/images/gallery/11.jpg",
+      "/images/gallery/14.jpg",
+      "/images/gallery/15.JPG",
+      "/images/gallery/16.jpg",
+      "/images/gallery/5.jpg",
+      "/images/gallery/6.jpg",
+      "/images/gallery/7.jpg",
+      "/images/gallery/12.jpg",
+      "/images/gallery/13.jpg"
+    ]
+  },
+  "donateItems": {
+    "items": [
+      {
+        "url": "/svg/icons/Eyeglasses.svg",
+        "title": "Restore the Gift of Sight — $75",
+        "description": "Fund a life-changing cataract surgery that rescues a child from avoidable blindness and opens up a world of visual possibilities."
+      },
+      {
+        "url": "/svg/icons/Wheelchair.svg",
+        "title": "Give the Gift of Mobility — $165",
+        "description": "Provide a custom, special-needs wheelchair to help a child move safely, escape isolation, and engage with the world around them."
+      },
+      {
+        "url": "/svg/icons/Ear.svg",
+        "title": "Empower a Child to Hear — $100",
+        "description": "Donate a high-quality hearing aid, bridging the gap to communication, language, and deeper connection with family and teachers."
+      },
+      {
+        "url": "/svg/icons/Book.svg",
+        "title": "Open the Door to Literacy — $35",
+        "description": "Provide a specialized Braille book, giving a visually impaired student the vital tools they need to read, learn, and excel in the classroom."
+      },
+      {
+        "url": "/svg/icons/PersonSimpleWalk.svg",
+        "title": "Provide Essential Tools for Independence — $5",
+        "description": "Gift a white cane or a pair of corrective eyeglasses to instantly improve a child's daily navigation, safety, and confidence."
+      }
+    ]
+  },
+  "partners": {
+    "items": [
+      "/images/partners/1.png",
+      "/images/partners/2.png",
+      "/images/partners/3.png",
+      "/images/partners/4.png",
+      "/images/partners/Picture5.png",
+      "/images/partners/Picture6.png",
+      "/images/partners/Picture7.png",
+      "/images/partners/Picture8.png",
+      "/images/partners/Picture9.png",
+      "/images/partners/Picture10.jpg",
+      "/images/partners/Picture11.png",
+      "/images/partners/Picture12.png",
+      "/images/partners/Picture13.png",
+      "/images/partners/Picture14.jpg",
+      "/images/partners/Picture15.png",
+      "/images/partners/Picture16.png",
+      "/images/partners/Picture17.png",
+      "/images/partners/Picture18.jpg",
+      "/images/partners/Picture19.jpg",
+      "/images/partners/Picture20.png",
+      "/images/partners/Picture21.png",
+      "/images/partners/Picture22.jpg"
+    ]
+  },
+  "assistiveDevicesData": {
+    "items": [
+      {
+        "id": 1,
+        "image": "/images/assistive-devices/crutch.jpg",
+        "title": "Pediatric Standing Frame",
+        "description": "Provides crucial upright support for children unable to stand independently. It promotes bone and muscle development and features a built-in tray for play and learning."
+      },
+      {
+        "id": 2,
+        "image": "/images/assistive-devices/walker.jpg",
+        "title": "Pediatric Mobility Walker",
+        "description": "A lightweight aluminum frame that provides stable support for independent walking. It helps correct gait, prevents falls, and builds a child's confidence to explore."
+      },
+      {
+        "id": 3,
+        "image": "/images/assistive-devices/wheelchair.JPG",
+        "title": "Specialized Pediatric Wheelchair",
+        "description": "A wheelchair equipped with specialized postural support, safety straps, and a built-in activity tray. It provides crucial mobility and independence, enabling children with disabilities to comfortably navigate and participate in daily activities."
+      }
+    ]
+  },
+  "openingData": {
+    "items": []
+  },
+  "peopleData": {
+    "items": [
+      {
+        "id": 1,
+        "image": "/images/people/executive-board/1.jpg",
+        "name": "Dr. M A Muhit",
+        "position": "Founder President",
+        "place": "Executive Board",
+        "description": "Prof Muhit is a highly motivated and visionary leader in the field of public health ophthalmology and disability. His leadership was instrumental in developing and guiding the largest childhood cataract campaign anywhere in the world (Bangladesh Childhood Cataract campaign 2004-2009).\n\nProf. Muhit holds a PhD from the London School of Hygiene & Tropical Medicine and received his professional training in Bangladesh and England. He has extensive experience in public health ophthalmology, with active involvement in major community eye health and childhood blindness research programs across multiple countries. Throughout his career, he has trained over 300 eye care professionals and researchers from more than 80 countries, contributing significantly to global capacity building in eye health. Prof. Muhit is also deeply engaged in childhood disability research and is a long-standing advocate for the rights and inclusion of children with disabilities."
+      },
+      {
+        "id": 2,
+        "image": "/images/people/executive-board/2.jpg",
+        "name": "Prof. Dr. Shamima Haque Chowdhury Annie",
+        "position": "Vice-President",
+        "place": "Executive Board",
+        "description": "Prof. Dr. Shamima Haque Chowdhury Annie is a respected gynecology and obstetrics specialist and laparoscopic surgeon with a strong academic and clinical background. A graduate of Dhaka Medical College, she holds advanced qualifications including MCPS, DGO, and MS (OBGYN). She is currently a Professor and Head of the Department of Gynecology at Uttara Adhunik Medical College & Hospital. In her role as Vice President, she supports the organization through her leadership, professional experience, and dedication to improving women’s health and medical education."
+      },
+      {
+        "id": 3,
+        "image": "/images/people/executive-board/3.jpg",
+        "name": "Abu Issa Mohammad Mainuddin",
+        "position": "General Secretary",
+        "place": "Executive Board",
+        "description": "Abu Issa Mohammad Mainuddin is a senior technology and telecom professional with over 24 years of industry experience. He has held leadership roles at leading organisations including Grameenphone, Siemens, ADN Telecom, and the Korea Trade-Investment Promotion Agency (KOTRA). He completed his MSc in Applied Physics and Electronics from the University of Dhaka and later earned an MBA from the Institute of Business Administration (IBA), University of Dhaka. Alongside his professional career, he has served in various leadership and representative roles across professional and social organisations. As General Secretary, he contributes strong organisational oversight, strategic coordination, and governance experience."
+      },
+      {
+        "id": 4,
+        "image": "/images/people/executive-board/5.jpg",
+        "name": "Prof. Dr. Md. Aynul Islam Khan",
+        "place": "Executive Board",
+        "position": "Treasurer",
+        "description": "Engr. Shehab Chowdhury holds a Bachelor’s degree in Mechanical Engineering from BUET. He is currently working in the banking sector, where he applies his technical and analytical background to financial operations. In addition to his professional role, he is involved in social welfare initiatives. As Joint Secretary, he supports the organization through his multidisciplinary experience and commitment to social development."
+      },
+      {
+        "id": 5,
+        "name": "Engr. Shehab Chowdhury",
+        "position": "Joint Secretary",
+        "place": "Executive Board",
+        "description": "Prof. Dr. Md. Aynul Islam Khan is a paediatrician with extensive academic and clinical experience. He holds MBBS and MD (Paediatrics) qualifications and is currently the Head of the Department of Paediatrics at Shaheed Suhrawardy Medical College, Dhaka. He has served as Treasurer of the organization since its inception, supporting financial governance and sustainability. Alongside his medical practice, he is engaged in research and social welfare work, reflecting his broader commitment to public health."
+      },
+      {
+        "id": 6,
+        "image": "/images/people/executive-board/6.jpg",
+        "name": "Mr. Emdadul Hoque",
+        "position": "Executive Member",
+        "place": "Executive Board",
+        "description": "Mr. Emdadul Hoque is an entrepreneur and social welfare worker with a strong interest in community development. He brings practical business experience and a service-oriented mindset to the organization. As an Executive Member, he contributes to strategic discussions and supports initiatives aimed at social impact."
+      },
+      {
+        "id": 7,
+        "name": "Mr. Md. Al Mamun",
+        "position": "Executive Member",
+        "place": "Executive Board",
+        "description": "Mr. Md. Al Mamun is a businessman and welfare worker with a strong interest in community development. He brings hands-on business experience and a service-oriented approach to the organization. As an Executive Member, he contributes to organizational initiatives and supports social impact programs."
+      },
+      {
+        "id": 8,
+        "image": "/images/people/staff/1.avif",
+        "name": "Johurul Islam Jewel",
+        "position": "Senior Project Manager",
+        "place": "Staff",
+        "description": "Johurul Islam is the Deputy Registrar at the University of South Asia and is also working for CSF Global as a Senior Program Manager.  He is coordinating courses and instructing students of public health in the areas of community ophthalmology and disability.\n\nHe has extensive experience on program planning, designing, and implementation on health and disability issues in Bangladesh and other low and middle-income countries (LMICs). Johurul has a strong interest in international public health and generating evidence on health and disability.\n\n"
+      },
+      {
+        "id": 9,
+        "image": "/images/people/staff/2.jpg",
+        "name": "Md. Ansar Ali",
+        "position": "Senior Manager, Finance and Administration",
+        "place": "Staff",
+        "description": "Md. Ansar Ali, is the Manager of Finance and Administration. He has been serving with this position from 24th January, 2006. He hails from the district of Natore and obtained MBA (Major in Accounting) from the Rajshahi University. Before joining this organization he served in a renowned group of companies as an Executive of Accounts. He is responsible in CSF for overall financial activities i.e daily financial management, budget preparation, budget management, fund clearance dealing with the NGO Bureau and different banks. He is also responsible for all the administrative activities related to the organization with the G.O(s) and other organizations. He is a father of a sweet daughter Esha. He is never without a smile on his face."
+      },
+      {
+        "id": 10,
+        "image": "/images/people/staff/3.avif",
+        "name": "Dr. Tasneem Karim",
+        "position": "Senior Research Program Manager",
+        "place": "Staff",
+        "description": "Tasneem Karim completed her PhD from the Discipline of Child and Adolescent Health, Sydney Medical School, The University of Sydney. She is a clinical epidemiologist with a specific interest in international public health and childhood disability. Her PhD described the burden of CP in Bangladesh through a population-based register, assessed the use of a novel method for early diagnosis and assess the outcome of a parents led early intervention and rehabilitation program for children with CP.\n\nShe also coordinates research activities and service delivery with a multidisciplinary team consisting of local volunteers, community therapists, physiotherapists, dentists, psychologists, nutritionists, counsellors, physicians, and other key members. Her long-term vision is to improve the lives of children with CP and their families through translational research in low resource settings."
+      },
+      {
+        "id": 11,
+        "image": "/images/people/staff/4.avif",
+        "name": "Israt Jahan",
+        "position": "Senior Program Manager",
+        "place": "Staff",
+        "description": "Ishrat Jahan is the Senior Project Manager at CSF, bringing strong leadership and extensive experience to the organization. In her role, she provides strategic oversight across projects, mentors project teams, and ensures that programmes are implemented effectively and in line with CSF’s goals. Ishrat plays a key role in strengthening coordination, maintaining quality standards, and driving impactful outcomes, making her an essential pillar of CSF’s project management team."
+      },
+      {
+        "id": 12,
+        "name": "Dr. Razeen Ashraf",
+        "position": "Research and Program Manager",
+        "place": "Staff",
+        "description": "Razeen Ashraf is the current Project Manager at CSF, where he has been making valuable contributions over the past eight months. In his role, Razeen leads key initiatives, oversees project planning and execution, and ensures that the team meets its objectives efficiently and effectively. His leadership and organizational skills have helped CSF drive progress on important workstreams, strengthen collaboration among stakeholders, and maintain high standards of project delivery. Razeen’s commitment to his role and ability to navigate challenges have made him a respected member of the CSF team since he joined."
+      },
+      {
+        "id": 13,
+        "name": "Mahatabur Rahman",
+        "position": "Admin and Finance",
+        "place": "Staff",
+        "description": "Mahatabur Rahman serves as the Admin and Finance Manager at CSF, where he oversees administrative operations and manages the organization’s financial processes with diligence and integrity. He plays a crucial role in budgeting, financial reporting, and ensuring compliance with organizational policies and procedures. Through his careful management and strong organizational skills, Mahatabur supports the smooth functioning of CSF and contributes significantly to its overall efficiency and sustainability."
+      },
+      {
+        "id": 14,
+        "image": "/images/people/volunteer/1.jpg",
+        "name": "Cate Biesot",
+        "position": "Volunteer",
+        "place": "Volunteer",
+        "description": "Cate Biesot, is an Australian volunteer assisting in the development of CSF’s Disability Support Centre in Shahjadpur, Sirajganj. She is a qualified occupational therapist whose previous professional experience lies within acute and sub-acute adult physical settings. She has numerous experiences advocating and working with disadvantaged people in Australia and abroad though her work as an occupational therapist, a disability support worker and volunteer at a children’s home and college in India. Cate will be in Bangladesh for twelve months volunteering her knowledge and skills with CSF. She is cordial and friendly. Cate loves to learn Bangla and hopes to explore every corner of the beautiful Bangladesh."
+      }
+    ]
+  },
+  "homeCoreAreas": {
+    "items": [
+      {
+        "title": "Research",
+        "description": "Epidemiological, cohort, case-control, randomized controlled trials and implementation science research to generate evidence for policy and practice, and to inform the design of programs and services.",
+        "image": "/images/research/1.jpg",
+        "alt": "CSF Global researchers working with community data",
+        "href": "/what-we-do/our-research"
+      },
+      {
+        "title": "Service",
+        "description": "We connect children and families with early detection, rehabilitation, therapy, education, vocational and community services promoting social inclusion and essential assistive devices.",
+        "image": "/images/services/1.jpg",
+        "alt": "A child receiving support through a CSF Global service",
+        "href": "/what-we-do/our-services"
+      },
+      {
+        "title": "Empowerment",
+        "description": "We equip families and local communities with Allied health, community rehabilitation, research capacity and caregiver support to ensure children with disabilities can participate fully in their communities.",
+        "image": "/images/parents.jpg",
+        "alt": "Parents participating in a CSF Global community program",
+        "href": "/what-we-do/empowerment"
+      },
+      {
+        "title": "Advocacy",
+        "description": "Advocacy and awareness for stigma reduction, social inclusion, risk prevention, and timely access and adherence to essential services for children with disabilities and their families.",
+        "image": "/images/news/2.jpeg",
+        "alt": "CSF Global advocates engaging with their community",
+        "href": "/what-we-do/advocacy"
+      }
+    ]
+  },
+  "milestones": {
+    "items": [
+      {
+        "period": "2000–02",
+        "points": [
+          "Registered with the Ministry of Social Welfare",
+          "Launched the Bangladesh Childhood Blindness Study"
+        ]
+      },
+      {
+        "period": "2003–05",
+        "points": [
+          "Registered with the NGO Affairs Bureau",
+          "Innovated the Key Informant Methodology (KIM)",
+          "Established the Child Disability Network in Bangladesh"
+        ]
+      },
+      {
+        "period": "2006–08",
+        "points": [
+          "Established the Wahida & Matin Memorial CSF Eye Hospital",
+          "Expanded services and research to address all-cause disability"
+        ]
+      },
+      {
+        "period": "2009–11",
+        "points": [
+          "Conducted groundbreaking research into childhood disability",
+          "Provided international training on the Key Informant Methodology"
+        ]
+      },
+      {
+        "period": "2012–14",
+        "points": [
+          "Opened the \"Shishu Shorgo\" Therapy Centre",
+          "Initiated the Inclusive Children Club",
+          "Established CSF Australia",
+          "Expanded research activities in Indonesia"
+        ]
+      },
+      {
+        "period": "2015–17",
+        "points": [
+          "Established the Bangladesh Cerebral Palsy Register (BCPR)",
+          "Established the Assistive Device Centre (ADC)",
+          "Opened six Early Intervention Centres",
+          "Established CSF Nepal"
+        ]
+      },
+      {
+        "period": "2018–20",
+        "points": [
+          "Advanced research on early detection",
+          "Initiated the Support CP program",
+          "Established five Vision Centres (Dristi Kendro) in northern Bangladesh"
+        ]
+      },
+      {
+        "period": "2021–23",
+        "points": [
+          "Conducted the SMART-CP Trial",
+          "Established the \"Shishu Shorgo\" special school",
+          "Started the Ability Club and vocational training for adolescents and young adults with disabilities"
+        ]
+      },
+      {
+        "period": "2024–26",
+        "points": [
+          "Established a multipurpose centre for integrated services",
+          "Started the CP Nutrition Trial",
+          "Initiated the GLM CPR Regional Hub",
+          "Began orthosis production at the Assistive Device Centre"
+        ]
+      }
+    ]
+  },
+  "empowermentPrograms": {
+    "items": [
+      {
+        "id": 1,
+        "icon": "/svg/services/vocational.svg",
+        "image": "/images/what-we-do/social-inclusion.JPG",
+        "imageAlt": "Women and families participating in a CSF Global sewing and livelihood activity",
+        "title": "Vocational & Livelihood Skills",
+        "description": "Skills development helps adolescents and young adults with disabilities pursue independence, employment, entrepreneurship and meaningful economic participation.",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Skills for Independence and Economic Participation"
+          },
+          {
+            "type": "paragraph",
+            "content": "CSF Global supports adolescents and young adults with disabilities to develop vocational, practical and livelihood skills that promote greater independence and economic participation. Young people are encouraged to identify their strengths, build competencies and explore opportunities for employment, entrepreneurship and income generation."
+          },
+          {
+            "type": "paragraph",
+            "content": "CSF's livelihood experience also includes support for families of children with disabilities. In 2019, the SUPPORT CP project provided livelihood assistance to ultra-poor families alongside community-based early intervention and rehabilitation."
+          },
+          {
+            "type": "paragraph",
+            "content": "Vocational training has since been integrated into CSF's Ability Club initiative. To date, more than 220 persons with disabilities have received vocational training through CSF."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Our Focus"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Vocational and technical skills development",
+              "Livelihood and income-generating opportunities",
+              "Entrepreneurship and self-employment",
+              "Practical and independent-living skills",
+              "Career exploration and transition planning",
+              "Connecting skills with meaningful economic participation"
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "220+ people trained",
+            "content": "More than 220 persons with disabilities have received vocational training through CSF Global."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "icon": "/svg/services/study.svg",
+        "image": "/images/gallery/7.jpg",
+        "imageAlt": "Young people gathering together at a CSF Global programme",
+        "title": "Ability Club Youth Modules",
+        "description": "A youth-focused platform where adolescents and young adults with disabilities build confidence, leadership, life skills and pathways toward future livelihoods.",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "A Platform Built Around Ability"
+          },
+          {
+            "type": "paragraph",
+            "content": "Ability Club helps adolescents and young adults with disabilities discover and develop their abilities. Rather than defining young people by disability, the initiative emphasizes ability, potential, confidence, participation and opportunity."
+          },
+          {
+            "type": "paragraph",
+            "content": "Through structured youth modules, members develop skills for personal growth, social participation and future livelihoods. The club creates space for young people to explore their abilities, express themselves, make decisions and actively participate in their communities."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Youth Module Areas"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Self-confidence and self-awareness",
+              "Communication and interpersonal skills",
+              "Leadership and teamwork",
+              "Life and independent-living skills",
+              "Career and vocational exploration",
+              "Entrepreneurship and financial awareness",
+              "Disability rights and self-advocacy",
+              "Peer support and social inclusion",
+              "Recreation, creativity and community participation"
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "80+ active members",
+            "content": "More than 80 members are currently engaged in and actively contributing to Ability Club."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "icon": "/svg/services/community.svg",
+        "image": "/images/group-therapy.jpg",
+        "imageAlt": "Caregivers and children participating in a group capacity-building session",
+        "title": "Capacity Building",
+        "description": "Training and practical guidance equip professionals, families and caregivers to support children's development, rehabilitation, wellbeing and inclusion.",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Knowledge Shared Across the Support Network"
+          },
+          {
+            "type": "paragraph",
+            "content": "Professionals, families and caregivers play a central role in the development, rehabilitation and wellbeing of children with disabilities. CSF Global strengthens their knowledge, skills and confidence so they can better support children at home and access appropriate services."
+          },
+          {
+            "type": "paragraph",
+            "content": "CSF's experience includes parent training, caregiver guidance, parent self-help groups, training materials and support to access social protection and other entitlements. Caregiver-focused services also include nutritional guidance and practical support."
+          },
+          {
+            "type": "paragraph",
+            "content": "The goal is to ensure caregivers are not only recipients of services, but knowledgeable and confident partners in their child's development and inclusion."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Caregiver Capacity Building Includes"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Understanding childhood disability and developmental needs",
+              "Home-based care and rehabilitation support",
+              "Nutrition and child wellbeing",
+              "Early identification and appropriate referral",
+              "Communication and positive caregiving",
+              "Assistive-device use and care",
+              "Understanding disability rights and available services",
+              "Accessing social protection and community resources",
+              "Peer support and caregiver self-help"
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Capacity built at every level",
+            "content": "CSF has trained 136+ Community Rehabilitation Therapists, 31,560+ Key Informants and 457+ Community Referral Network members, while 430+ caregivers have received nutritional guidance."
+          }
+        ]
+      }
+    ]
+  },
+  "empowermentStats": {
+    "items": [
+      {
+        "value": "220+",
+        "label": "Persons received vocational training"
+      },
+      {
+        "value": "80+",
+        "label": "Ability Club members"
+      },
+      {
+        "value": "136+",
+        "label": "Community Rehabilitation Therapists trained"
+      },
+      {
+        "value": "31,560+",
+        "label": "Key Informants trained"
+      },
+      {
+        "value": "457+",
+        "label": "Community Referral Network members trained"
+      },
+      {
+        "value": "430+",
+        "label": "Caregivers received nutritional guidance"
+      }
+    ]
+  },
+  "advocacyPrograms": {
+    "items": [
+      {
+        "id": 1,
+        "icon": "/svg/services/community.svg",
+        "image": "/images/services/5.jpg",
+        "imageAlt": "A CSF Global community awareness and training session",
+        "title": "Awareness Campaigns",
+        "description": "Community-friendly communication improves understanding of disability, supports early identification and referral, and challenges stigma and exclusion.",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Awareness That Reaches the Community"
+          },
+          {
+            "type": "paragraph",
+            "content": "CSF Global conducts awareness and communication activities to improve community understanding of disability, promote early identification and referral, reduce misconceptions and encourage inclusive participation."
+          },
+          {
+            "type": "paragraph",
+            "content": "CSF has a long history of community awareness campaigns using posters, television, radio, magazines, documentaries, community volunteers, awareness programmes and public information materials. Previous programmes have raised awareness about visual impairment, trained community volunteers and distributed posters and handbills at scale."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Messages We Can Take Forward"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Early identification of developmental difficulties",
+              "Cerebral palsy and childhood disabilities",
+              "Early intervention and rehabilitation",
+              "Disability rights and social inclusion",
+              "Inclusive education",
+              "Assistive technology and accessibility",
+              "Prevention of avoidable disability",
+              "Reducing stigma and discrimination",
+              "Caregiver awareness",
+              "Access to health, rehabilitation and social services"
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Accessible communication",
+            "content": "Messages are designed to reach families, young people, caregivers, community leaders, service providers and the wider public."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "icon": "/svg/services/study.svg",
+        "image": "/images/resources/posters/Early detection.jpg",
+        "imageAlt": "CSF Global early detection and early intervention poster",
+        "title": "Posters & Advocacy Materials",
+        "description": "Clear visual materials turn complex health, disability and rights information into accessible messages for communities, schools and service providers.",
+        "body": [
+          {
+            "type": "heading",
+            "level": 1,
+            "content": "Making Important Messages Easy to Understand"
+          },
+          {
+            "type": "paragraph",
+            "content": "Posters and other visual communication materials are an important part of CSF's community advocacy and awareness work. They allow complex health and disability messages to be communicated in a simple, accessible and memorable format."
+          },
+          {
+            "type": "paragraph",
+            "content": "CSF has previously produced and distributed posters and handbills as part of large-scale awareness programmes. Childhood cataract and cerebral palsy communication used posters, television, radio, magazines and documentaries, while later eye-care programmes produced tens of thousands of posters and handbills for community awareness."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "content": "Current Advocacy Themes"
+          },
+          {
+            "type": "list",
+            "format": "bullet",
+            "items": [
+              "Early detection",
+              "Early intervention",
+              "Disability rights",
+              "Inclusion and inclusive education",
+              "Rehabilitation",
+              "Caregiver support",
+              "Anti-stigma communication"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": "Materials can be displayed and distributed through communities, schools, health facilities, rehabilitation centres, community events, CSF programme locations and social media including Facebook and YouTube."
+          }
+        ]
+      }
+    ]
+  },
+  "advocacyThemes": {
+    "items": [
+      "Early identification",
+      "Childhood disability",
+      "Early intervention",
+      "Disability rights",
+      "Social inclusion",
+      "Inclusive education",
+      "Assistive technology",
+      "Accessibility",
+      "Caregiver awareness",
+      "Anti-stigma action"
+    ]
+  },
+  "advocacyMediaLinks": {
+    "items": [
+      {
+        "label": "CSF Global YouTube",
+        "href": "https://youtube.com/@csfglobal9073?si=lb0oAjAhRG5uEab1"
+      }
+    ]
+  },
+  "socialIcons": {
+    "facebook": "/images/socials/Facebook_logo_(square).png",
+    "youtube": "/images/socials/youtube.png"
+  },
+  "facebookUrl": {
+    "items": "https://www.facebook.com/profile.php?id=61571724431877"
+  },
+  "youtubeChannels": {
+    "items": [
+      {
+        "label": "YouTube",
+        "href": "https://youtube.com/@csfglobal9073?si=lb0oAjAhRG5uEab1"
+      }
+    ]
+  },
+  "contactDetails": {
+    "items": {
+      "address": "Apartment -A1 & B3, House– 09, Road– 2/1, Banani R/A, Dhaka -1213, Bangladesh.",
+      "telephone": "+880-2-9855731",
+      "telephoneHref": "tel:+88029855731",
+      "cell": "+880-1620408676",
+      "cellHref": "tel:+8801620408676",
+      "fax": "+88-02-9841513",
+      "email": "csfglobalinfo@gmail.com",
+      "emailHref": "mailto:csfglobalinfo@gmail.com"
+    }
+  },
+  "resourceLibrary": {
+    "categories": [
+      {
+        "name": "Brochures",
+        "slug": "brochures",
+        "resources": [
+          {
+            "title": "CSF at a Glance",
+            "description": "Open this CSF Global resource as a PDF document.",
+            "href": "/images/resources/brochures/CSF%20at%20a%20glance%20v2.pdf",
+            "thumbnail": "/images/resources/thumbnails/csf-at-a-glance.png",
+            "format": "PDF",
+            "year": "2026"
+          }
+        ]
+      },
+      {
+        "name": "Media",
+        "slug": "media",
+        "resources": [
+          {
+            "title": "Gallery 1",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/1.jpg",
+            "thumbnail": "/images/gallery/1.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 2",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/2.jpg",
+            "thumbnail": "/images/gallery/2.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 3",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/3.jpg",
+            "thumbnail": "/images/gallery/3.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 4",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/4.jpg",
+            "thumbnail": "/images/gallery/4.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 5",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/5.jpg",
+            "thumbnail": "/images/gallery/5.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 6",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/6.jpg",
+            "thumbnail": "/images/gallery/6.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 7",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/7.jpg",
+            "thumbnail": "/images/gallery/7.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 8",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/8.jpg",
+            "thumbnail": "/images/gallery/8.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 9",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/9.jpg",
+            "thumbnail": "/images/gallery/9.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 10",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/10.jpg",
+            "thumbnail": "/images/gallery/10.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 11",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/11.jpg",
+            "thumbnail": "/images/gallery/11.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 12",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/12.jpg",
+            "thumbnail": "/images/gallery/12.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 13",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/13.jpg",
+            "thumbnail": "/images/gallery/13.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 14",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/14.jpg",
+            "thumbnail": "/images/gallery/14.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 15",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/15.JPG",
+            "thumbnail": "/images/gallery/15.JPG",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Gallery 16",
+            "description": "From Images / Gallery. Open this image at its full resolution.",
+            "href": "/images/gallery/16.jpg",
+            "thumbnail": "/images/gallery/16.jpg",
+            "format": "Image",
+            "year": "2026"
+          }
+        ]
+      },
+      {
+        "name": "Posters",
+        "slug": "posters",
+        "resources": [
+          {
+            "title": "Early Detection",
+            "description": "Open this CSF Global resource at its full resolution.",
+            "href": "/images/resources/posters/Early%20detection.jpg",
+            "thumbnail": "/images/resources/posters/Early%20detection.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "Poster1",
+            "description": "Open this CSF Global resource as a PDF document.",
+            "href": "/images/resources/posters/Poster1.pdf",
+            "thumbnail": "/images/resources/thumbnails/poster1.png",
+            "format": "PDF",
+            "year": "2026"
+          },
+          {
+            "title": "Poster2",
+            "description": "Open this CSF Global resource as a PDF document.",
+            "href": "/images/resources/posters/Poster2.pdf",
+            "thumbnail": "/images/resources/thumbnails/poster2.png",
+            "format": "PDF",
+            "year": "2026"
+          },
+          {
+            "title": "Poster3",
+            "description": "Open this CSF Global resource as a PDF document.",
+            "href": "/images/resources/posters/Poster3.pdf",
+            "thumbnail": "/images/resources/thumbnails/poster3.png",
+            "format": "PDF",
+            "year": "2026"
+          },
+          {
+            "title": "Types of Disabilities",
+            "description": "Open this CSF Global resource at its full resolution.",
+            "href": "/images/resources/posters/Type%20of%20disabilities.png",
+            "thumbnail": "/images/resources/posters/Type%20of%20disabilities.png",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "What is BCPR?",
+            "description": "Open this CSF Global resource at its full resolution.",
+            "href": "/images/resources/posters/What%20is%20BCPR.jpg",
+            "thumbnail": "/images/resources/posters/What%20is%20BCPR.jpg",
+            "format": "Image",
+            "year": "2026"
+          },
+          {
+            "title": "সেরিব্রাল পালসি কি",
+            "description": "Open this CSF Global resource as a PDF document.",
+            "href": "/images/resources/posters/%E0%A6%B8%E0%A7%87%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B2%20%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%B8%E0%A6%BF%20%E0%A6%95%E0%A6%BF.pdf",
+            "thumbnail": "/images/resources/thumbnails/cerebral-palsy-bangla.png",
+            "format": "PDF",
+            "year": "2026"
+          }
+        ]
+      }
+    ]
+  },
+  "app_donate_page": {
+    "donateItems": [
+      {
+        "id": "eyeglasses",
+        "title": "Donate Eyeglasses",
+        "url": "/svg/icons/red/Eyeglasses.svg",
+        "amount": "$75"
+      },
+      {
+        "id": "wheelchair",
+        "title": "Special Wheel-chair",
+        "url": "/svg/icons/red/Wheelchair.svg",
+        "amount": "$165"
+      },
+      {
+        "id": "hearing-aid",
+        "title": "Hearing Aid",
+        "url": "/svg/icons/red/Ear.svg",
+        "amount": "$100"
+      },
+      {
+        "id": "braille-book",
+        "title": "Braille Book",
+        "url": "/svg/icons/red/Book.svg",
+        "amount": "$35"
+      },
+      {
+        "id": "white-cane",
+        "title": "White Cane",
+        "url": "/svg/icons/red/PersonSimpleWalk.svg",
+        "amount": "$5"
+      }
+    ],
+    "imageUrl__images_Girl_peeking_from_window_jp": "/images/Girl peeking from window.jpg",
+    "title_Donate": "Donate",
+    "title_Donate_for_children_in_need": "Donate for children in need",
+    "text_CSF_Global_is_an_NGO_that_depends_on_gen": "CSF Global is an NGO that depends on generous support from:",
+    "text_Individuals": "Individuals",
+    "text_Foundations": "Foundations",
+    "text_Corporations": "Corporations",
+    "text_Public_Resources": "Public Resources",
+    "text_to_fund_our_programs_and_initiatives__Yo": "to fund our programs and initiatives. Your donation can make a real difference in the lives of children with disabilities in Bangladesh. Every contribution helps us provide essential services, assistive devices, and support to those who need it most.",
+    "text_If_you_would_like_to_support_us_in_gener": "If you would like to support us in general or support any particular project, please donate to:",
+    "text_Bank_Account_Details": "Bank Account Details",
+    "text_Account_Name": "Account Name",
+    "text_Child_Sight_Foundation": "Child Sight Foundation",
+    "text_Account_Number___Bank_Branch": "Account Number & Bank Branch",
+    "text_34021071": "34021071",
+    "text_Sonali_Bank_Ltd__Pan_Pacific_Sonargaon_H": "Sonali Bank Ltd, Pan Pacific Sonargaon Hotel branch, Dhaka, Bangladesh",
+    "text_SWIFT_Code": "SWIFT Code",
+    "text_BSONBDDH": "BSONBDDH"
+  },
+  "app_page": {
+    "impactStats": [
+      {
+        "number": 36094,
+        "description": "Eye Care Support Beneficiaries"
+      },
+      {
+        "number": 4870,
+        "description": "Children Registered under BCPR"
+      },
+      {
+        "number": 5412,
+        "description": "Received Rehabilitation Support"
+      },
+      {
+        "number": 4577,
+        "description": "Assistive Devices Enhancing Independence"
+      },
+      {
+        "number": 32373,
+        "description": "Communities Strengthened Through Training"
+      }
+    ],
+    "aria_label_Our_approach": "Our approach",
+    "text_About_Us": "About Us",
+    "text_CSF_Global_is_an_evidence_driven_non_pro": "CSF Global is an evidence driven non-profit organization dedicated to building an inclusive society for children with disabilities. Since 2000, CSF Global has combined research, early detection, eye care, rehabilitation, assistive technology, inclusive education, and advocacy to prevent avoidable disability, strengthen communities, and ensure children and families have access to essential services and opportunities.",
+    "text_What_We_Do": "What We Do ",
+    "text_to_Create_Inclusive_Communities": "to Create Inclusive Communities",
+    "text_We_connect_early_intervention__inclusive": "We connect early intervention, inclusive education, research, and family support so children with disabilities can participate fully in their communities.",
+    "template_Learn_more_about__value0_": "Learn more about {value0}",
+    "text_Learn_More__": "Learn More →",
+    "template_CSF_Global_community_work__value0_": "CSF Global community work {value0}",
+    "title_Help_transform_a_child_s_life": "Help transform a child's life",
+    "text_Your_donation_funds_medical_intervention": "Your donation funds medical interventions and essential assistive devices—from sight-restoring surgery and specialized wheelchairs to hearing aids, Braille books, and eyeglasses.",
+    "text_It_also_helps_families_access_rehabilita": "It also helps families access rehabilitation, inclusive education, and community-based support close to home. Together, these services give children the opportunity to learn, participate, and live with greater independence.",
+    "href__donate": "/donate",
+    "text_Donate_now__": "Donate now →",
+    "title_Thank_you_for_standing_beside_us_": "Thank you for standing beside us!",
+    "template_Partner_organization__value0_": "Partner organization {value0}"
+  },
+  "app_stay_connected_page": {
+    "label_Head_Office": "Head Office",
+    "action_View_on_map": "View on map",
+    "label_Email_Us": "Email Us",
+    "action_Write_an_email": "Write an email",
+    "label_Call_Us": "Call Us",
+    "action_Call_the_office": "Call the office",
+    "label_Facebook": "Facebook",
+    "value_CSF_Global_on_Facebook": "CSF Global on Facebook",
+    "action_Follow_our_work": "Follow our work",
+    "action_Watch_our_stories": "Watch our stories",
+    "imageUrl__images_SlideShow_5_jpg": "/images/SlideShow/5.jpg",
+    "title_Stay_Connected": "Stay Connected",
+    "text_Get_in_touch": "Get in touch",
+    "text_Start_a_Conversation_With_Our_Team": "Start a Conversation With Our Team",
+    "text_Ask_about_our_medical_services__research": "Ask about our medical services, research collaborations, volunteering, or ways to support children and families.",
+    "text_Send_Us_a_Message": "Send Us a Message",
+    "text_We_will_route_your_request_to_the_approp": "We will route your request to the appropriate department.",
+    "text___Required_fields": "* Required fields",
+    "text_Full_Name": "Full Name ",
+    "text__": "*",
+    "placeholder_e_g__Dr__Rahat_Chowdhury": "e.g. Dr. Rahat Chowdhury",
+    "text_Email_Address": "Email Address ",
+    "placeholder_you_example_com": "you@example.com",
+    "text_Phone_Number": "Phone Number",
+    "text__Optional_": "(Optional)",
+    "placeholder__880_1700_000000": "+880 1700 000000",
+    "text_Subject": "Subject ",
+    "placeholder_Brief_subject_of_your_message": "Brief subject of your message",
+    "text_Message": "Message ",
+    "placeholder_How_can_we_assist_you_or_collaborat": "How can we assist you or collaborate?",
+    "text_Medical_referrals_": "Medical referrals:",
+    "text_For_urgent_inquiries_or_rural_camp_regis": "For urgent inquiries or rural-camp registration, include your district in the subject.",
+    "text_Send_Message": "Send Message",
+    "text_Stay_connected": "Stay connected",
+    "text_Reach_Us_Directly": "Reach Us Directly",
+    "text___2": " →",
+    "text_Visit_us": "Visit us",
+    "text_Find_Our_Head_Office": "Find Our Head Office",
+    "src_https___www_google_com_maps_embed_p": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.9473340822124!2d90.39845077605193!3d23.78488968745008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7625d931293%3A0xcb77cbb58281c81c!2sCSF%20Global-Child%20Sight%20Foundation!5e0!3m2!1sen!2sbd!4v1788353320290!5m2!1sen!2sbd",
+    "title_CSF_Global_head_office_location_on_": "CSF Global head office location on Google Maps"
+  },
+  "app_what_we_do_advocacy_page": {
+    "title_Advocacy": "Advocacy",
+    "text_Advancing_Rights__Dignity___Participatio": "Advancing Rights, Dignity & Participation",
+    "text_Advocacy_is_essential_to_creating_a_righ": "Advocacy is essential to creating a rights-based and inclusive society. Beyond delivering services, CSF Global works to increase awareness, challenge barriers and promote the equal participation of children and persons with disabilities.",
+    "text_This_work_brings_accessible_information_": "This work brings accessible information to families, young people, community leaders, service providers and the wider public through campaigns, visual materials and community media.",
+    "text_What_we_speak_up_for": "What we speak up for",
+    "text_Practical_messages_that_help_communities": "Practical messages that help communities act.",
+    "title_CSF_Global_Media": "CSF Global Media",
+    "text_Follow_CSF_Global_s_video_channels_for_a": "Follow CSF Global's video channels for awareness programmes, community activities and public information on disability and inclusion.",
+    "text__": "↗"
+  },
+  "app_what_we_do_advocacy_detail_page": {
+    "href__what_we_do_advocacy": "/what-we-do/advocacy",
+    "text___Back_to_Advocacy": "← Back to Advocacy"
+  },
+  "app_what_we_do_assistive_devices_page": {
+    "title_Our_Assistive_Devices": "Our Assistive Devices"
+  },
+  "app_what_we_do_empowerment_page": {
+    "title_Empowerment": "Empowerment",
+    "text_Building_Ability__Choice___Independence": "Building Ability, Choice & Independence",
+    "text_Empowerment_is_not_simply_about_providin": "Empowerment is not simply about providing services. It means enabling children and young people with disabilities, their families and communities to develop their abilities, make informed choices, become more independent and participate equally in society.",
+    "text_CSF_Global_builds_capacity_at_every_leve": "CSF Global builds capacity at every level of service provision, connecting practical skills, youth leadership and caregiver knowledge with meaningful participation in everyday life.",
+    "aria_label_Empowerment_impact_in_numbers": "Empowerment impact in numbers"
+  },
+  "app_what_we_do_empowerment_detail_page": {
+    "href__what_we_do_empowerment": "/what-we-do/empowerment",
+    "text___Back_to_Empowerment": "← Back to Empowerment"
+  },
+  "app_what_we_do_news_stories_page": {
+    "title_News___Stories": "News & Stories",
+    "text_Amplifying_Voices___Sharing_Our_Journey": "Amplifying Voices & Sharing Our Journey",
+    "text_Stay_connected_with_the_latest_updates__": "Stay connected with the latest updates, community events, and international advocacy efforts from CSF Global. From celebrating international awareness days to leading accessibility petitions and hosting global research conventions, our stories reflect our ongoing commitment to inclusion and healthcare equity.",
+    "text_Explore_media_coverage__milestones__and_": "Explore media coverage, milestones, and stories from the field that highlight our work alongside local communities, youth volunteers, and international partners across Bangladesh and beyond."
+  },
+  "app_what_we_do_news_stories_detail_page": {
+    "text___Return": "← Return",
+    "text_News_Details": "News Details",
+    "text_No_news_details_available_": "No news details available.",
+    "text_The_requested_news_story_or_article_coul": "The requested news story or article could not be found."
+  },
+  "app_what_we_do_our_research_page": {
+    "title_Our_Research": "Our Research",
+    "text_Pioneering_Disability___Vision_Research": "Pioneering Disability & Vision Research",
+    "text_At_CSF_Global__scientific_research_is_at": "At CSF Global, scientific research is at the core of everything we do. By bridging the gap between rigorous academic studies and grassroots community action, we develop practical, cost-effective methodologies to identify and support children with disabilities.",
+    "text_From_nationwide_epidemiology_studies_and": "From nationwide epidemiology studies and registry networks like the BCPR to rapid assessment frameworks like KIM, RAAB, and RARE, our research empowers policymakers, clinical workers, and international partners to build data-driven intervention programs."
+  },
+  "app_what_we_do_our_research_detail_page": {
+    "text___Return": "← Return",
+    "text_Research_Details": "Research Details",
+    "text_No_research_details_available_": "No research details available.",
+    "text_The_requested_research_project_or_public": "The requested research project or publication could not be found."
+  },
+  "app_what_we_do_our_services_page": {
+    "impactStats": [
+      {
+        "count": 25570,
+        "description": "Received Free Spectacles",
+        "icon": "Glasses"
+      },
+      {
+        "count": 1274,
+        "description": "PWD Received Ophthalmological Assessment",
+        "icon": "Eye"
+      },
+      {
+        "count": 4870,
+        "description": "Children Registered with BCPR",
+        "icon": "ClipboardList"
+      },
+      {
+        "count": 9250,
+        "description": "Children Received Free Cataract Surgery",
+        "icon": "Sparkles"
+      },
+      {
+        "count": 1255,
+        "description": "Early Detection & Early Intervention",
+        "icon": "Stethoscope"
+      },
+      {
+        "count": 2141,
+        "description": "Wheelchair & Assistive Devices Distributed",
+        "icon": "Accessibility"
+      },
+      {
+        "count": 358,
+        "description": "Hearing Aid Provided",
+        "icon": "Ear"
+      },
+      {
+        "count": 2078,
+        "description": "White Canes Provided",
+        "icon": "Scan"
+      },
+      {
+        "count": 1250,
+        "description": "Children Received Medical Consultation",
+        "icon": "UserCheck"
+      },
+      {
+        "count": 420,
+        "description": "Epilepsy Children Received Treatment",
+        "icon": "Activity"
+      },
+      {
+        "count": 499,
+        "description": "Pre-School Education from ShishuShorgo",
+        "icon": "GraduationCap"
+      },
+      {
+        "count": 136,
+        "description": "Trained Community Rehabilitation Therapist",
+        "icon": "UserCog"
+      },
+      {
+        "count": 238,
+        "description": "Children Received Speech Therapy",
+        "icon": "MessageSquare"
+      },
+      {
+        "count": 200,
+        "description": "PWD Received Scholarship for Education",
+        "icon": "Award"
+      },
+      {
+        "count": 31560,
+        "description": "Trained Key Informants",
+        "icon": "Users"
+      },
+      {
+        "count": 3882,
+        "description": "Children Received Rehab Services",
+        "icon": "HeartPulse"
+      },
+      {
+        "count": 150,
+        "description": "Ramps Constructed",
+        "icon": "Building2"
+      },
+      {
+        "count": 600,
+        "description": "Children Received Telerehab Services",
+        "icon": "PhoneCall"
+      },
+      {
+        "count": 430,
+        "description": "Caregivers Received Nutritional Guidance",
+        "icon": "Apple"
+      },
+      {
+        "count": 220,
+        "description": "PWD Received Vocational Training",
+        "icon": "Briefcase"
+      },
+      {
+        "count": 457,
+        "description": "Trained Community Referral Network",
+        "icon": "Network"
+      }
+    ],
+    "title_Our_Services": "Our Services",
+    "text_Delivering_Sustainable_Care___Inclusive_": "Delivering Sustainable Care & Inclusive Support",
+    "text_Through_a_comprehensive__community_roote": "Through a comprehensive, community-rooted model, CSF Global has delivered transformative medical interventions, inclusive educational opportunities, and adaptive resources to thousands of children and persons with disabilities across Bangladesh. From restoring sight via free cataract surgeries and specialized eye care to distributing vital mobility aids and medical consultations, the organization bridges critical healthcare gaps at the grassroots level.",
+    "text_Beyond_direct_clinical_relief__CSF_Globa": "Beyond direct clinical relief, CSF Global drives systemic change by empowering communities—training over 31,000 Key Informants, building accessible infrastructure, and equipping families with rehabilitation, nutritional guidance, and vocational training to build a fully inclusive society.",
+    "aria_label_Our_impact_in_numbers": "Our impact in numbers",
+    "text__": "+"
+  },
+  "app_what_we_do_our_services_detail_page": {
+    "text___Return": "← Return",
+    "text_Service_Details": "Service Details",
+    "text_No_service_details_available_": "No service details available.",
+    "text_The_requested_service_program_details_co": "The requested service program details could not be found."
+  },
+  "app_what_we_do_page": {
+    "workCycle": [
+      { "label": "Research", "action": "Understand" },
+      { "label": "Service", "action": "Respond" },
+      { "label": "Inclusion", "action": "Sustain" }
+    ],
+    "operatingPrinciples": [
+      [
+        "01",
+        "Find the need",
+        "Community-led screening reveals children who formal systems often miss."
+      ],
+      [
+        "02",
+        "Respond directly",
+        "Mobile teams connect diagnosis with treatment, therapy, and assistive devices."
+      ],
+      [
+        "03",
+        "Build lasting access",
+        "Families, schools, and local leaders carry inclusion into everyday life."
+      ]
+    ],
+    "approachPillars": [
+      {
+        "number": "01",
+        "title": "Research",
+        "image": "/images/what-we-do/research.jpg",
+        "alt": "Research work in a community",
+        "description": "Population-based data shows where systems fail children. We use that evidence to develop practical methods, international guidance, and national surveillance tools.",
+        "outcome": "Evidence identifies the gap"
+      },
+      {
+        "number": "02",
+        "title": "Service",
+        "image": "/images/what-we-do/therapy.jpg",
+        "alt": "A child taking part in therapy",
+        "description": "Mobile diagnostics, specialist treatment, surgery, therapy, nutrition support, and assistive devices bring immediate care closer to hard-to-reach families.",
+        "outcome": "Care responds to the need"
+      },
+      {
+        "number": "03",
+        "title": "Community Inclusion",
+        "image": "/images/what-we-do/social-inclusion.JPG",
+        "alt": "Children participating in a social inclusion activity",
+        "description": "Inclusive education, parent groups, home-based therapy, and trained local volunteers help children participate in school, family, and community life.",
+        "outcome": "Participation makes change last"
+      }
+    ],
+    "imageUrl__images_group_therapy_jpg": "/images/group-therapy.jpg",
+    "title_What_We_Do": "What We Do",
+    "text_CSF_Global_uses_an_integrated__community": "CSF Global uses an integrated, community-based approach to disability and child health. The Key Informant Method helps local volunteers find children who may otherwise remain unseen; mobile medical teams then connect diagnosis to treatment, rehabilitation, assistive technology, and continued support.",
+    "text_Clinical_care_is_only_one_part_of_the_wo": "Clinical care is only one part of the work. We also strengthen family groups, inclusive education, nutrition services, national registration systems, and advocacy that removes the barriers surrounding a child.",
+    "aria_label_Our_impact_in_numbers": "Our impact in numbers",
+    "text__": "+",
+    "text_Show_Less": "Show Less",
+    "text_Show_All_Stats": "Show All Stats",
+    "src__images_momandson_jpg": "/images/momandson.jpg",
+    "alt_A_mother_and_child_supported_by_CSF": "A mother and child supported by CSF Global",
+    "text_A_continuous_cycle_of": "A continuous cycle of",
+    "text_learning_and_action_": "learning and action.",
+    "text_Research_identifies_the_gap__Services_re": "Research identifies the gap. Services respond. Community inclusion makes the result durable. New field evidence then improves the next round of work, allowing the cycle to grow stronger and reach further.",
+    "text_0": "0",
+    "text___2": " / ",
+    "text___3": "→",
+    "text___4": "↻",
+    "title_Our_Services": "Our Services",
+    "text_Our_services_form_a_continuum_from_early": "Our services form a continuum—from early detection and specialist treatment to rehabilitation, family support, inclusive education, and rights-based advocacy.",
+    "text_Care_works_best_when_no_step_stands_alon": "Care works best when no step stands alone.",
+    "src__images_gallery_3_jpg": "/images/gallery/3.jpg",
+    "text_Making_an_Impact_Together": "Making an Impact Together",
+    "text_Building_a_Inclusive_Future_for_Every_Ch": "Building a Inclusive Future for Every Child",
+    "text_From_early_diagnosis_and_physical_therap": "From early diagnosis and physical therapy to specialized education and vocational training, our integrated care model ensures children with disabilities receive the life-changing support they deserve.",
+    "href__stay_connected": "/stay-connected",
+    "text_Partner_With_Us": "Partner With Us",
+    "href__donate": "/donate",
+    "text_Donate": "Donate",
+    "title_Our_Research": "Our Research",
+    "text_Field_evidence_shapes_every_practical_de": "Field evidence shapes every practical decision.",
+    "text_Population_based_studies_and_clinical_in": "Population-based studies and clinical insights reveal the visual, mobility, and participation barriers children face in low-resource environments. That evidence guides assistive-device selection, improves early-detection methods, supports national surveillance, and helps program planners invest where the need is greatest. Research is not a separate output at CSF Global—it is the feedback system that keeps services relevant.",
+    "title_News___Stories": "News & Stories",
+    "href__what_we_do_news_stories": "/what-we-do/news-stories",
+    "text_See_all_news___stories__": "See all news & stories →",
+    "title_Our_Assistive_Devices": "Our Assistive Devices",
+    "text_The_right_device_can_open_an_everyday_wo": "The right device can open an everyday world.",
+    "text_Devices_are_selected_around_the_child__t": "Devices are selected around the child, their environment, and their participation goals—then paired with fitting, training, and family guidance so support continues at home and school.",
+    "href__what_we_do_assistive_devices": "/what-we-do/assistive-devices",
+    "text_Explore_assistive_devices__": "Explore assistive devices →"
+  },
+  "app_who_we_are_our_history_page": {
+    "historyThemes": [
+      {
+        "number": "01",
+        "title": "Evidence opened the door",
+        "description": "Population-based research made overlooked children visible and gave communities a practical way to respond."
+      },
+      {
+        "number": "02",
+        "title": "Services grew around families",
+        "description": "Clinical care expanded into rehabilitation, early intervention, education, and assistive-device support."
+      },
+      {
+        "number": "03",
+        "title": "Local learning travelled",
+        "description": "Methods developed in Bangladesh became the foundation for international training, research, and collaboration."
+      }
+    ],
+    "imageUrl__images_SlideShow_3_jpg": "/images/SlideShow/3.jpg",
+    "title_Our_History": "Our History",
+    "text_Our_journey": "Our journey",
+    "text_2000": "2000",
+    "text___Today": "→ Today",
+    "text_9": "9",
+    "text_Milestone_periods": "Milestone periods",
+    "text_4": "4",
+    "text_Countries_connected": "Countries connected",
+    "text_From_research_to_lasting_systems": "From research to lasting systems",
+    "text_A_quarter_century_of_evidence__care__and": "A quarter century of evidence, care, and inclusion.",
+    "text_CSF_Global_began_by_mapping_childhood_bl": "CSF Global began by mapping childhood blindness across all 64 districts of Bangladesh. That research revealed not only the scale of unmet need, but also the importance of finding children early and building support close to their communities.",
+    "text_What_started_as_a_focused_pediatric_eye_": "What started as a focused pediatric eye-care initiative grew into an integrated approach to disability. Research informed services; services exposed new questions; and families helped shape programs in rehabilitation, inclusive education, assistive technology, and social participation.",
+    "src__images_what_we_do_research_jpg": "/images/what-we-do/research.jpg",
+    "alt_CSF_Global_team_members_carrying_ou": "CSF Global team members carrying out research in the community",
+    "text_Evidence_first_": "Evidence first.",
+    "text_People_always_": "People always.",
+    "text_What_the_timeline_reveals": "What the timeline reveals",
+    "text_Growth_with_a_consistent_purpose": "Growth with a consistent purpose",
+    "text_The_scale_and_geography_of_the_work_have": "The scale and geography of the work have changed, but the principle has remained steady: listen to communities, build evidence, and turn that evidence into support children and families can use.",
+    "href__what_we_do": "/what-we-do",
+    "text_Explore_what_we_do__": "Explore what we do →",
+    "href__who_we_are_our_people": "/who-we-are/our-people",
+    "text_Meet_our_people": "Meet our people"
+  },
+  "app_who_we_are_our_network_page": {
+    "title_Our_Network": "Our Network"
+  },
+  "app_who_we_are_our_network_detail_page": {
+    "text___Return": "← Return",
+    "text_Network_Details": "Network Details",
+    "text_No_network_details_available_": "No network details available.",
+    "text_The_requested_network_program_details_co": "The requested network program details could not be found."
+  },
+  "app_who_we_are_our_people_page": {
+    "text_Our_People": "Our People",
+    "groups": [
+      {
+        "value": "Executive Board",
+        "label": "Executive Board"
+      },
+      {
+        "value": "Staff",
+        "label": "Staff"
+      },
+      {
+        "value": "Volunteer",
+        "label": "Volunteer"
+      }
+    ]
+  },
+  "app_who_we_are_our_people_detail_page": {
+    "title_Our_People": "Our People",
+    "text__placeholder_jpg": "/logo.png",
+    "text_Profile_Image": "Profile Image",
+    "text_Bio_not_available_": "Bio not available.",
+    "text_Profile_not_found": "Profile not found",
+    "text_The_requested_person_profile_could_not_b": "The requested person profile could not be located.",
+    "text___Back": "← Back"
+  },
+  "app_who_we_are_page": {
+    "impactStats": [
+      {
+        "number": 36094,
+        "description": "Eye Care Support Beneficiaries"
+      },
+      {
+        "number": 4870,
+        "description": "Children Registered under BCPR"
+      },
+      {
+        "number": 5412,
+        "description": "Received Rehabilitation Support"
+      },
+      {
+        "number": 4577,
+        "description": "Assistive Devices Enhancing Independence"
+      },
+      {
+        "number": 32373,
+        "description": "Communities Strengthened Through Training"
+      }
+    ],
+    "imageUrl__images_school_jpg": "/images/school.jpg",
+    "title_Who_We_Are": "Who We Are",
+    "aria_label_Our_approach": "Our approach",
+    "text_Established_in_2000__formerly_as_the_Chi": "Established in 2000, formerly as the Child Sight Foundation, CSF Global is an independent not-for-profit organization working toward a rights-based society for children with disabilities.",
+    "text_We_connect_field_level_healthcare_with_s": "We connect field-level healthcare with scientific research, family knowledge, and community participation. That combination helps us reach rural communities, respond to structural barriers, and turn local evidence into programs that can travel further.",
+    "src__images_gallery_15_JPG": "/images/gallery/15.JPG",
+    "alt_A_child_receiving_care_with_family_": "A child receiving care with family support",
+    "text_Health___Rehabilitation": "Health • Rehabilitation",
+    "text_01___Our_Vision": "01 / Our Vision",
+    "text_A_society_designed_for_every_child_to_pa": "A society designed for every child to participate.",
+    "text_We_envision_a_rights_based__inclusive_Ba": "We envision a rights-based, inclusive Bangladesh where evidence guides local and global planners and disability never limits a child's place in school, family life, or community.",
+    "text_02___Our_Mission": "02 / Our Mission",
+    "text_Remove_preventable_barriers_before_they_": "Remove preventable barriers before they define a childhood.",
+    "text_We_work_to_eliminate_preventable_causes_": "We work to eliminate preventable causes of childhood impairment and expand access to quality health, rehabilitation, education, and social inclusion programs throughout Bangladesh.",
+    "src__images_parents_jpg": "/images/parents.jpg",
+    "alt_Parents_and_children_participating_": "Parents and children participating together",
+    "text_Education___Participation": "Education • Participation",
+    "title_Our_People": "Our People",
+    "src__images_gallery_6_jpg": "/images/gallery/6.jpg",
+    "alt_CSF_Global_team_members_in_the_fiel": "CSF Global team members in the field",
+    "text_Behind_every_statistic__research_paper__": "Behind every statistic, research paper, and successful surgery is a team of public health professionals, researchers, mobile medical specialists, and community volunteers. Our people pair technical rigor with the patient work of earning trust.",
+    "href__who_we_are_our_people": "/who-we-are/our-people",
+    "text_Meet_our_people__": "Meet our people →",
+    "title_Where_We_Work": "Where We Work",
+    "text_CSF_Global_operates_an_internationally_r": "CSF Global operates an internationally recognized, evidence-based network dedicated to eliminating preventable childhood disabilities and fostering rights-based inclusion. Bridging the gap between cutting-edge scientific research and grassroots community mobilization, the organization develops globally endorsed manuals, pioneers cost-effective early detection methods like the Key Informant Method (KIM), and delivers integrated health, rehabilitation, and livelihood services designed to empower marginalized children and their families.",
+    "text_CSF_Global_is_currently_operating_in_": "CSF Global is currently operating in:",
+    "href__who_we_are_where_we_work": "/who-we-are/where-we-work",
+    "text_Explore_where_we_work__": "Explore where we work →",
+    "title_Our_Key_Milestones": "Our Key Milestones",
+    "text_2000": "2000",
+    "text___Today": "→ Today",
+    "text_CSF_Global_began_by_mapping_childhood_bl": "CSF Global began by mapping childhood blindness across all 64 districts of Bangladesh. Since then, we have grown from a pediatric eye-care initiative into an international leader in disability-inclusive development, research, rehabilitation, and community participation.",
+    "href__who_we_are_our_history": "/who-we-are/our-history",
+    "text_Learn_more_about_our_history__": "Learn more about our history →",
+    "title_Our_Network": "Our Network",
+    "text_Our_network_connects_clinical_expertise_": "Our network connects clinical expertise, research institutions, disability organizations, and community programs so evidence and practical knowledge move in both directions.",
+    "href__who_we_are_our_network": "/who-we-are/our-network",
+    "text_See_all_networks__": "See all networks →",
+    "title_Our_Partners": "Our Partners",
+    "text_We_work_with_academic__humanitarian__cli": "We work with academic, humanitarian, clinical, and disability-led organizations that share our commitment to rigorous evidence and lasting inclusion.",
+    "template_Partner_organization__value0_": "Partner organization {value0}"
+  },
+  "app_who_we_are_where_we_work_page": {
+    "title_Where_We_Work": "Where We Work",
+    "text_CSF_Global_operates_an_internationally_r": "CSF Global operates an internationally recognized, evidence-based network dedicated to eliminating preventable childhood disabilities and fostering rights-based inclusion. Bridging the gap between cutting-edge scientific research and grassroots community mobilization, the organization develops globally endorsed manuals, pioneers cost-effective early detection methods like the Key Informant Method (KIM), and delivers integrated health, rehabilitation, and livelihood services designed to empower marginalized children and their families.",
+    "text_CSF_Global_is_currently_operating_in_": "CSF Global is currently operating in:",
+    "text_Bangladesh": "Bangladesh",
+    "text_Nepal": "Nepal",
+    "text_Indonesia": "Indonesia",
+    "text_Australia": "Australia",
+    "title_Ongoing_Projects_in_Bangladesh": "Ongoing Projects in Bangladesh",
+    "text_Eye_Care_Program": "Eye Care Program",
+    "text_Shirajganj_": "Shirajganj:",
+    "text_All_sub_districts": " All sub-districts",
+    "text_Bogra_": "Bogra:",
+    "text_Pabna_": "Pabna:",
+    "text_Rajshahi_": "Rajshahi:",
+    "text_Rajshahi_City_Corporation_and_Bagmara": " Rajshahi City Corporation and Bagmara",
+    "text_Naogaon_": "Naogaon:",
+    "text_Naogaon_Sadar_and_Mohadebpur": " Naogaon Sadar and Mohadebpur",
+    "text_Tangail_": "Tangail:",
+    "text_Bhuapur": " Bhuapur",
+    "text_Patuakhali_": "Patuakhali:",
+    "text_Barguna_": "Barguna:",
+    "text_Cerebral_Palsy_Program": "Cerebral Palsy Program"
+  },
+  "app_work_with_us_internship_page": {
+    "title_Internship": "Internship",
+    "text_Shape_The_Future_of_Grassroots_Healthcar": "Shape The Future of Grassroots Healthcare",
+    "text_We_are_always_looking_for_passionate__dr": "We are always looking for passionate, driven interns to support our technical, research, and field coordination teams. Gain valuable, practical experience while playing a direct role in creating a rights-based, inclusive society.",
+    "text_Submit_your_CV_and_area_of_interest_to_": "Submit your CV and area of interest to:",
+    "text_Email_": "Email:",
+    "href_mailto_internships_csf_org": "mailto:internships@csf.org",
+    "text_internships_csf_org": "internships@csf.org"
+  },
+  "app_work_with_us_page": {
+    "imageUrl__images_work_with_us_banner_jpg": "/images/work-with-us/banner.jpg",
+    "title_Work_With_Us": "Work With Us",
+    "title_Vacancy_Announcement": "Vacancy Announcement",
+    "text_Empowering_children_and_lifting_up_margi": "Empowering children and lifting up marginalized families requires diverse talents and collective dedication. Explore our open volunteer positions below to see how you can contribute your unique skills to our clinical, research, or community teams.",
+    "text_Current_Volunteer_Opportunities": "Current Volunteer Opportunities",
+    "text_No_current_volunteer_opportunities_avail": "No current volunteer opportunities available at this time.",
+    "text_Get_in_touch": "Get in touch",
+    "text_Start_a_Conversation_With_Our_Team": "Start a Conversation With Our Team",
+    "text_Ask_about_our_medical_services__research": "Ask about our medical services, research collaborations, volunteering, or ways to support children and families.",
+    "text_Send_Us_a_Message": "Send Us a Message",
+    "text_We_will_route_your_request_to_the_approp": "We will route your request to the appropriate department.",
+    "text___Required_fields": "* Required fields",
+    "text_Full_Name": "Full Name ",
+    "text__": "*",
+    "placeholder_e_g__Dr__Rahat_Chowdhury": "e.g. Dr. Rahat Chowdhury",
+    "text_Email_Address": "Email Address ",
+    "placeholder_you_example_com": "you@example.com",
+    "text_Phone_Number": "Phone Number",
+    "text__Optional_": "(Optional)",
+    "placeholder__880_1700_000000": "+880 1700 000000",
+    "text_Subject": "Subject ",
+    "placeholder_Brief_subject_of_your_message": "Brief subject of your message",
+    "text_Message": "Message ",
+    "placeholder_How_can_we_assist_you_or_collaborat": "How can we assist you or collaborate?",
+    "text_Medical_referrals_": "Medical referrals:",
+    "text_For_urgent_inquiries_or_rural_camp_regis": "For urgent inquiries or rural-camp registration, include your district in the subject.",
+    "text_Send_Message": "Send Message",
+    "title_Help_transform_a_child_s_life": "Help transform a child's life",
+    "text_Your_donation_funds_medical_intervention": "Your donation funds medical interventions and essential assistive devices—from sight-restoring surgery and specialized wheelchairs to hearing aids, Braille books, and eyeglasses.",
+    "text_It_also_helps_families_access_rehabilita": "It also helps families access rehabilitation, inclusive education, and community-based support close to home. Together, these services give children the opportunity to learn, participate, and live with greater independence.",
+    "href__donate": "/donate",
+    "text_Donate_now__": "Donate now →"
+  },
+  "app_work_with_us_vacancy_page": {
+    "title_Vacancy_Announcement": "Vacancy Announcement",
+    "text_Empowering_children_and_lifting_up_margi": "Empowering children and lifting up marginalized families requires diverse talents and collective dedication. Explore our open volunteer positions below to see how you can contribute your unique skills to our clinical, research, or community teams.",
+    "text_Current_Volunteer_Opportunities": "Current Volunteer Opportunities",
+    "text_No_current_volunteer_opportunities_avail": "No current volunteer opportunities available at this time."
+  },
+  "app_work_with_us_vacancy_detail_page": {
+    "title_Position_Not_Found": "Position Not Found",
+    "text_The_opening_you_are_looking_for_does_not": "The opening you are looking for does not exist or has been removed.",
+    "text_Location_": "Location:",
+    "text_Type_": "Type:",
+    "text_Department_": "Department:",
+    "text_Commitment_": "Commitment:",
+    "text_Duration_": "Duration:",
+    "text_Overview_": "Overview:",
+    "text_Responsibilities_": "Responsibilities:",
+    "text_To_apply__submit_your_CV_and_cover_lette": "To apply, submit your CV and cover letter:",
+    "text_Email_": "Email:",
+    "template_mailto_internships_csf_org_subject_": "mailto:internships@csf.org?subject={value0}",
+    "text_internships_csf_org": "internships@csf.org",
+    "text_Subject_": "Subject:",
+    "text_Application": "Application"
+  },
+  "components_AdvocacyResourceLibrary": {
+    "text_Advocacy_materials": "Advocacy materials",
+    "text_Browse_Our_Resources": "Browse Our Resources",
+    "text_Browse_each_category_and_open_the_full_r": "Browse each category and open the full-resolution image, PDF, or media file in a new browser tab."
+  },
+  "components_AssistiveDeviceCard": {
+    "text_Assistive_device_image": "Assistive device image"
+  },
+  "components_BlockRenderer": {
+    "text__": "“",
+    "text___2": "”",
+    "text___3": "— ",
+    "text_YouTube_video_player": "YouTube video player"
+  },
+  "components_DonateListItem": {
+    "text_Donate_item_icon": "Donate item icon"
+  },
+  "components_Footer": {
+    "footerLinks": [
+      {
+        "href": "/who-we-are",
+        "label": "Who We Are"
+      },
+      {
+        "href": "/what-we-do",
+        "label": "What We Do"
+      },
+      {
+        "href": "/resources",
+        "label": "Resources"
+      },
+      {
+        "href": "/work-with-us",
+        "label": "Work With Us"
+      },
+      {
+        "href": "/donate",
+        "label": "Donate"
+      },
+      {
+        "href": "/stay-connected",
+        "label": "Contact Us"
+      }
+    ],
+    "href__": "/",
+    "aria_label_CSF_Global_home": "CSF Global home",
+    "src__logo_png": "/logo.png",
+    "alt_CSF_Global_logo": "CSF Global logo",
+    "text_CSF_Global": "CSF Global",
+    "text_Enabling_Children__Empowering_People": "Enabling Children, Empowering People",
+    "aria_label_Footer_navigation": "Footer navigation",
+    "text_Explore": "Explore",
+    "text_Contact": "Contact",
+    "text_Tel_": "Tel:",
+    "text_Cell_": "Cell:",
+    "text_Fax_": "Fax:",
+    "text_Email_": "Email:",
+    "text_Follow_Us": "Follow Us",
+    "text_Facebook": "Facebook",
+    "text_YouTube": "YouTube",
+    "text__": "© ",
+    "text_CSF_Global__All_rights_reserved_": " CSF Global. All rights reserved."
+  },
+  "components_home_CountUpStat": {
+    "template__value0__plus__value1_": "{value0} plus {value1}",
+    "text__": "+"
+  },
+  "components_InteractiveBangladeshMap": {
+    "text_Map_unavailable": "Map unavailable",
+    "districts": [
+      {
+        "code": "pabna",
+        "label": "Pabna"
+      },
+      {
+        "code": "tangail",
+        "label": "Tangail"
+      },
+      {
+        "code": "mymensingh",
+        "label": "Mymensingh"
+      },
+      {
+        "code": "bogura",
+        "label": "Bogura"
+      },
+      {
+        "code": "patuakhali",
+        "label": "Patuakhali"
+      },
+      {
+        "code": "rajshahi",
+        "label": "Rajshahi"
+      },
+      {
+        "code": "naogaon",
+        "label": "Naogaon"
+      },
+      {
+        "code": "bogra",
+        "label": "Bogra"
+      },
+      {
+        "code": "shirajganj",
+        "label": "Shirajganj"
+      }
+    ]
+  },
+  "components_InteractiveMap": {
+    "text_Loading_Map___": "Loading Map...",
+    "text_Active_Global_Focus_": "Active Global Focus:",
+    "countries": [
+      {
+        "code": "Bangladesh",
+        "label": "Bangladesh"
+      },
+      {
+        "code": "Nepal",
+        "label": "Nepal"
+      },
+      {
+        "code": "Indonesia",
+        "label": "Indonesia"
+      },
+      {
+        "code": "Australia",
+        "label": "Australia"
+      }
+    ]
+  },
+  "components_Navbar": {
+    "navLinks": [
+      {
+        "href": "/who-we-are",
+        "label": "Who We Are",
+        "parentActionLabel": "About us →",
+        "children": [
+          {
+            "href": "/who-we-are/our-history",
+            "label": "Our History"
+          },
+          {
+            "href": "/who-we-are/our-people",
+            "label": "Our People"
+          },
+          {
+            "href": "/who-we-are/where-we-work",
+            "label": "Our Geographical Reach"
+          },
+          {
+            "href": "/who-we-are/our-network",
+            "label": "Our Network"
+          }
+        ]
+      },
+      {
+        "href": "/what-we-do",
+        "label": "What We Do",
+        "parentActionLabel": "Our Work →",
+        "children": [
+          {
+            "href": "/what-we-do/our-services",
+            "label": "Our Services"
+          },
+          {
+            "href": "/what-we-do/assistive-devices",
+            "label": "Assistive Devices"
+          },
+          {
+            "href": "/what-we-do/our-research",
+            "label": "Our Research"
+          },
+          {
+            "href": "/what-we-do/empowerment",
+            "label": "Empowerment"
+          },
+          {
+            "href": "/what-we-do/advocacy",
+            "label": "Advocacy"
+          },
+          {
+            "href": "/what-we-do/news-stories",
+            "label": "News & Stories"
+          }
+        ]
+      },
+      {
+        "href": "/work-with-us",
+        "label": "Work With Us",
+        "parentActionLabel": "Contribute to our cause →",
+        "children": [
+          {
+            "href": "/work-with-us/vacancy",
+            "label": "Vacancy"
+          },
+          {
+            "href": "/work-with-us/internship",
+            "label": "Internship"
+          },
+          {
+            "href": "/donate",
+            "label": "Donate"
+          }
+        ]
+      },
+      {
+        "href": "/resources",
+        "label": "Resources"
+      },
+      {
+        "href": "/stay-connected",
+        "label": "Stay Connected"
+      }
+    ],
+    "label_Facebook": "Facebook",
+    "href__": "/",
+    "aria_label_CSF_Global_home": "CSF Global home",
+    "src__logo_png": "/logo.png",
+    "alt_CSF_Logo": "CSF Logo",
+    "template_CSF_Global_on__value0_": "CSF Global on {value0}",
+    "text_YouTube": "YouTube",
+    "href__what_we_do_news_stories": "/what-we-do/news-stories",
+    "text_News___Events__": "News & Events →",
+    "template__value0__submenu": "{value0} submenu",
+    "aria_label_Toggle_Navigation_Menu": "Toggle Navigation Menu",
+    "template__value0___value1__submenu": "{value0} {value1} submenu",
+    "text_Overview__": " Overview →",
+    "openLabel": "Open",
+    "closeLabel": "Close"
+  },
+  "components_NetworkCard": {
+    "template__value0__logo": "{value0} logo",
+    "text_Read_More__": "Read More →"
+  },
+  "components_NewsCard": {
+    "text_Read_More__": "Read More →"
+  },
+  "components_OpeningCard": {
+    "text_Location_": "Location:",
+    "text_Type_": "Type:",
+    "text_Read_More__": "Read More →"
+  },
+  "components_PageHeader": {
+    "text__images_school_jpg": "/images/school.jpg",
+    "text_Header_image": "Header image",
+    "text_Title": "Title"
+  },
+  "components_people_PeopleCard": {
+    "text_No_Image_Available": "No Image Available",
+    "text_See_Profile": "See Profile",
+    "text__": "→"
+  },
+  "components_ResearchCard": {
+    "text_Read_More__": "Read More →"
+  },
+  "components_ResourceCard": {
+    "template_Open__value0_": "Open {value0}"
+  },
+  "components_resources_ResourceLibraryBrowser": {
+    "text_No_resource_categories_are_available_yet": "No resource categories are available yet.",
+    "aria_label_Resource_categories": "Resource categories",
+    "text_Browse_by_category": "Browse by category",
+    "text_Resource_library": "Resource library",
+    "text_No_resources_added_yet": "No resources added yet",
+    "text_Files_placed_in_the": "New items published in the ",
+    "text_folder_will_appear_here_after_the_next_b": " category will appear here."
+  },
+  "components_resources_ResourcesBrowser": {
+    "imageUrl__images_wheelchair_JPG": "/images/wheelchair.JPG",
+    "title_Resources": "Resources"
+  },
+  "components_ServicesCard": {
+    "text_Read_More__": "Read More →"
+  },
+  "components_SlideShow": {
+    "aria_label_CSF_Global_introduction": "CSF Global introduction",
+    "text_CSF": "CSF",
+    "text_Global": "Global",
+    "text_Enabling_Children_": "Enabling Children.",
+    "text_Empowering_People_": "Empowering People.",
+    "text_Working_with_families_and_communities_to": "Working with families and communities to create access to care, education, opportunity, and a life without barriers.",
+    "href__what_we_do_our_services": "/what-we-do/our-services",
+    "text_Explore_our_work__": "Explore our work →",
+    "href__donate": "/donate",
+    "text_Support_a_child": "Support a child",
+    "template_Show_slide__value0_": "Show slide {value0}"
+  },
+  "components_WorkAreaCard": {
+    "text_Read_more__": "Read more →"
+  }
+}

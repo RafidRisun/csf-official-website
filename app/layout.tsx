@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Lato, Nunito_Sans, Roboto } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+import SiteShell from "@/components/SiteShell";
+import { ContentProvider } from "@/sanity/lib/provider";
+import { getSiteContent } from "@/sanity/lib/content";
+import { sharedContent } from "@/sanity/lib/pick";
 
 const lato = Lato({
   weight: ["100", "300", "400", "700", "900"],
@@ -19,25 +21,25 @@ const roboto = Roboto({
   variable: "--font-roboto",
 });
 
-export const metadata: Metadata = {
-  title: {
-    default: "CSF Global | Enabling Children, Empowering People",
-    template: "%s | CSF Global",
-  },
-  description:
-    "CSF Global advances disability inclusion through early intervention, rehabilitation, inclusive education, research, and community empowerment.",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const { seo } = await getSiteContent();
+  return {
+    title: { default: seo.title, template: seo.titleTemplate },
+    description: seo.description,
+  };
+}
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default async function RootLayout({ children }: LayoutProps<"/">) {
+  const content = await getSiteContent();
   return (
     <html
       lang="en"
       className={`${lato.variable} ${afacad.variable} ${roboto.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col font-lato">
-        <Navbar />
-        {children}
-        <Footer />
+        <ContentProvider content={sharedContent(content)}>
+          <SiteShell>{children}</SiteShell>
+        </ContentProvider>
       </body>
     </html>
   );

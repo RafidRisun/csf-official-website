@@ -3,11 +3,7 @@ export const facebookUrl =
 
 export const youtubeChannels = [
   {
-    label: "Channel 1",
-    href: "https://youtube.com/@csfglobal9926?si=gUIaMSqP53bzSFeS",
-  },
-  {
-    label: "Channel 2",
+    label: "YouTube",
     href: "https://youtube.com/@csfglobal9073?si=lb0oAjAhRG5uEab1",
   },
 ] as const;

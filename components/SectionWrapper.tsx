@@ -32,8 +32,6 @@ export default function SectionWrapper({
   const currentBgClass = bgMap[backgroundColor] || "bg-white";
   const currentTitleColorClass =
     titleColorMap[backgroundColor] || "text-primary";
-  const accentClass =
-    backgroundColor === "primary" ? "bg-secondary" : "bg-primary";
   const spacingClass = compact
     ? "gap-4 px-4 py-7 sm:gap-5 sm:px-6 sm:py-8 lg:gap-6 lg:px-4 lg:py-10"
     : "gap-5 px-4 py-14 sm:gap-7 sm:px-6 sm:py-20 lg:gap-9 lg:px-4 lg:py-24";

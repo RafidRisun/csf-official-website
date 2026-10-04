@@ -1,4 +1,5 @@
 "use client";
+import { useSiteContent } from "@/sanity/lib/provider";
 
 import React, { useEffect, useRef, useState } from "react";
 
@@ -18,6 +19,9 @@ function formatDistrictName(id: string): string {
 }
 
 export default function InteractiveBangladeshMap(): React.ReactElement {
+  const site = useSiteContent();
+  const copy = site.components_InteractiveBangladeshMap;
+
   const containerRef = useRef<HTMLDivElement | null>(null);
   const [svgContent, setSvgContent] = useState<string | null>(null);
   const [tooltip, setTooltip] = useState<TooltipState>({
@@ -69,7 +73,9 @@ export default function InteractiveBangladeshMap(): React.ReactElement {
       if (!districtId) return;
 
       el.classList.add("highlight-district");
-      const districtName = formatDistrictName(districtId);
+      const districtName =
+        copy.districts.find((district) => district.code === districtId)
+          ?.label || formatDistrictName(districtId);
 
       const updateTooltipPosition = (e: MouseEvent | TouchEvent) => {
         let clientX = 0;
@@ -148,24 +154,16 @@ export default function InteractiveBangladeshMap(): React.ReactElement {
         el.removeEventListener("touchstart", click);
       });
     };
-  }, [svgContent]);
+  }, [svgContent, copy.districts]);
 
   return (
     <div className="relative flex w-full flex-col items-center justify-center">
       {/* Dynamic CSS Styles for Hover States */}
-      <style>{`
-        .highlight-district {
-          fill: #ec1b23;
-          transition: transform 180ms ease, fill 180ms ease;
-          transform-box: fill-box;
-          transform-origin: center;
-          cursor: pointer;
+      <style>
+        {
+          "\n        .highlight-district {\n          fill: #ec1b23;\n          transition: transform 180ms ease, fill 180ms ease;\n          transform-box: fill-box;\n          transform-origin: center;\n          cursor: pointer;\n        }\n        .highlight-district:hover {\n          transform: scale(1.08);\n          fill: #c10007;\n        }\n      "
         }
-        .highlight-district:hover {
-          transform: scale(1.08);
-          fill: #c10007;
-        }
-      `}</style>
+      </style>
 
       {/* SVG Container with Fluid Responsive Scaling */}
       <div
@@ -179,7 +177,7 @@ export default function InteractiveBangladeshMap(): React.ReactElement {
           />
         ) : (
           <div className="flex h-48 w-full items-center justify-center text-sm font-medium text-gray-400">
-            Map unavailable
+            {copy.text_Map_unavailable}
           </div>
         )}
       </div>

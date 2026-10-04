@@ -311,11 +311,7 @@ export const advocacyThemes = [
 
 export const advocacyMediaLinks = [
   {
-    label: "CSF Global YouTube Channel 1",
-    href: "https://youtube.com/@csfglobal9926?si=gUIaMSqP53bzSFeS",
-  },
-  {
-    label: "CSF Global YouTube Channel 2",
+    label: "CSF Global YouTube",
     href: "https://youtube.com/@csfglobal9073?si=lb0oAjAhRG5uEab1",
   },
 ];

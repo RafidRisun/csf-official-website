@@ -1,3 +1,6 @@
+"use client";
+import { useSiteContent } from "@/sanity/lib/provider";
+
 import Image from "next/image";
 
 type PageHeaderProps = {
@@ -11,12 +14,15 @@ export default function PageHeader({
   title,
   imagePosition = "center",
 }: PageHeaderProps) {
+  const site = useSiteContent();
+  const copy = site.components_PageHeader;
+
   return (
     <header className="relative isolate flex min-h-[16rem] sm:min-h-[20rem] md:min-h-[24rem] w-full items-center justify-center overflow-hidden bg-black">
       {/* Background Image */}
       <Image
-        src={imageUrl || "/images/school.jpg"}
-        alt={title || "Header image"}
+        src={imageUrl || copy.text__images_school_jpg}
+        alt={title || copy.text_Header_image}
         fill
         priority
         sizes="100vw"
@@ -30,7 +36,7 @@ export default function PageHeader({
       {/* Title Only Container */}
       <div className="mx-auto w-full max-w-7xl px-5 py-12 text-start sm:px-8 lg:px-4">
         <h1 className="font-afacad text-4xl font-bold tracking-tight text-white sm:text-6xl md:text-7xl lg:text-8xl">
-          {title || "Title"}
+          {title || copy.text_Title}
         </h1>
       </div>
     </header>
