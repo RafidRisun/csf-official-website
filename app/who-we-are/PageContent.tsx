@@ -1,6 +1,6 @@
 "use client";
+import PartnerLogos from "@/components/PartnerLogos";
 import { useSiteContent } from "@/sanity/lib/provider";
-import { formatContent } from "@/sanity/lib/format";
 
 import CountUpStat from "@/components/home/CountUpStat";
 import InteractiveMap from "@/components/InteractiveMap";
@@ -268,25 +268,10 @@ export default function WhoWeAre() {
           {copy.text_We_work_with_academic__humanitarian__cli}
         </p>
 
-        <div className="flex w-full flex-wrap gap-px border border-black/15 bg-black/15">
-          {partners.map((partner, index) => (
-            <div
-              key={partner}
-              className="flex min-h-36 min-w-[140px] flex-1 basis-1/2 items-center justify-center bg-white p-6 sm:basis-1/3 md:basis-1/4 lg:basis-1/6"
-            >
-              <Image
-                src={partner}
-                alt={formatContent(
-                  copy.template_Partner_organization__value0_,
-                  { value0: index + 1 },
-                )}
-                width={220}
-                height={130}
-                className="max-h-24 w-auto object-contain transition-transform duration-300 hover:scale-105"
-              />
-            </div>
-          ))}
-        </div>
+        <PartnerLogos
+          partners={partners}
+          fallbackLabel={copy.template_Partner_organization__value0_}
+        />
       </SectionWrapper>
     </div>
   );

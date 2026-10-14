@@ -3,6 +3,7 @@ import { useSiteContent } from "@/sanity/lib/provider";
 
 import NetworkCard from "@/components/NetworkCard";
 import SectionWrapper from "@/components/SectionWrapper";
+import PartnerLogos from "@/components/PartnerLogos";
 
 export default function OurNetwork() {
   const site = useSiteContent();
@@ -24,6 +25,15 @@ export default function OurNetwork() {
             />
           ))}
         </div>
+      </SectionWrapper>
+      <SectionWrapper title={copy.title_Our_Partners} backgroundColor="grey">
+        <p className="max-w-3xl font-lato text-base leading-8 text-black/65 sm:text-lg">
+          {copy.text_Our_Partners_description}
+        </p>
+        <PartnerLogos
+          partners={site.partners.items}
+          fallbackLabel={copy.template_Partner_organization__value0_}
+        />
       </SectionWrapper>
     </div>
   );

@@ -3,6 +3,8 @@ import { dataset, projectId } from "./config";
 import { createImageUrlBuilder } from "@sanity/image-url";
 import type { CmsDocument, SiteContent } from "./types";
 import { contentShapes, normalizeContent } from "../content/model";
+import { upgradePartner } from "../content/partners";
+import { partnerWebsite } from "./partner-website";
 
 const builder = createImageUrlBuilder({ projectId, dataset });
 // A period in a Sanity ID creates a private path even in a public dataset.
@@ -21,6 +23,13 @@ export function resolveValue(value: unknown): unknown {
   if (!value || typeof value !== "object") return value;
   const object = value as Record<string, unknown>;
   if (object._type === "cmsImage") {
+    if (object.partnerVersion === 1) {
+      return {
+        name: typeof object.name === "string" ? object.name : "",
+        href: partnerWebsite(object.href),
+        logo: resolveValue({ ...object, partnerVersion: undefined }),
+      };
+    }
     const image = object.upload as { asset?: { _ref?: string } } | undefined;
     if (image?.asset?._ref) {
       try {
@@ -57,10 +66,14 @@ export function resolveDocuments(documents: CmsDocument[]): SiteContent {
     if (!(key in result)) continue;
     // A published document is authoritative. Studio unsets fields when cleared;
     // filling them from old copy would silently resurrect deleted content.
-    result[key] = normalizeContent(
-      resolveValue(document.content),
-      contentShapes[key],
-    );
+    const content =
+      key === "partners" && Array.isArray(document.content.items)
+        ? {
+            ...document.content,
+            items: document.content.items.map(upgradePartner),
+          }
+        : document.content;
+    result[key] = normalizeContent(resolveValue(content), contentShapes[key]);
   }
   return result as SiteContent;
 }

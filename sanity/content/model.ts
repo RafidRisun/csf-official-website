@@ -128,6 +128,16 @@ export function encodeContent(
   shape: Shape,
   key = "root",
 ): unknown {
+  if (shape === contentShapes.partners.fields!.items.item) {
+    const partner = value as { name: string; logo: string; href: string };
+    return {
+      _type: "cmsImage",
+      partnerVersion: 1,
+      name: partner.name,
+      href: partner.href,
+      url: partner.logo,
+    };
+  }
   if (shape.kind === "image" || shape.kind === "file")
     return {
       _type: shape.kind === "image" ? "cmsImage" : "cmsFile",

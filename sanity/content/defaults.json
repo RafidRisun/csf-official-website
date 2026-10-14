@@ -1217,28 +1217,116 @@
   },
   "partners": {
     "items": [
-      "/images/partners/1.png",
-      "/images/partners/2.png",
-      "/images/partners/3.png",
-      "/images/partners/4.png",
-      "/images/partners/Picture5.png",
-      "/images/partners/Picture6.png",
-      "/images/partners/Picture7.png",
-      "/images/partners/Picture8.png",
-      "/images/partners/Picture9.png",
-      "/images/partners/Picture10.jpg",
-      "/images/partners/Picture11.png",
-      "/images/partners/Picture12.png",
-      "/images/partners/Picture13.png",
-      "/images/partners/Picture14.jpg",
-      "/images/partners/Picture15.png",
-      "/images/partners/Picture16.png",
-      "/images/partners/Picture17.png",
-      "/images/partners/Picture18.jpg",
-      "/images/partners/Picture19.jpg",
-      "/images/partners/Picture20.png",
-      "/images/partners/Picture21.png",
-      "/images/partners/Picture22.jpg"
+      {
+        "name": "Cerebral Palsy Alliance",
+        "logo": "/images/partners/1.png",
+        "href": "https://cerebralpalsy.org.au/"
+      },
+      {
+        "name": "The University of Sydney",
+        "logo": "/images/partners/2.png",
+        "href": "https://www.sydney.edu.au/"
+      },
+      {
+        "name": "Asian Institute of Disability & Development",
+        "logo": "/images/partners/3.png",
+        "href": "https://www.disabilityasia.org/"
+      },
+      {
+        "name": "National Health and Medical Research Council",
+        "logo": "/images/partners/4.png",
+        "href": "https://www.nhmrc.gov.au/"
+      },
+      {
+        "name": "Queensland Government",
+        "logo": "/images/partners/Picture5.png",
+        "href": "https://www.qld.gov.au/"
+      },
+      {
+        "name": "CQUniversity Australia",
+        "logo": "/images/partners/Picture6.png",
+        "href": "https://www.cqu.edu.au/"
+      },
+      {
+        "name": "USAID",
+        "logo": "/images/partners/Picture7.png",
+        "href": "https://www.usaid.gov/"
+      },
+      {
+        "name": "Symbiosis International",
+        "logo": "/images/partners/Picture8.png",
+        "href": "https://symbiosis.org.au/"
+      },
+      {
+        "name": "Global LMIC Cerebral Palsy Register",
+        "logo": "/images/partners/Picture9.png",
+        "href": "https://www.glmcpr.org/"
+      },
+      {
+        "name": "Wheelchairs For Kids Australia",
+        "logo": "/images/partners/Picture10.jpg",
+        "href": "https://wheelchairsforkids.org/"
+      },
+      {
+        "name": "TNA Solutions",
+        "logo": "/images/partners/Picture11.png",
+        "href": "https://www.tnasolutions.com/"
+      },
+      {
+        "name": "Rotary Club of Turramurra",
+        "logo": "/images/partners/Picture12.png",
+        "href": "https://www.turramurrarotary.org.au/"
+      },
+      {
+        "name": "University of South Asia",
+        "logo": "/images/partners/Picture13.png",
+        "href": "https://southasiauni.ac.bd/"
+      },
+      {
+        "name": "Helen Keller Intl",
+        "logo": "/images/partners/Picture14.jpg",
+        "href": "https://helenkellerintl.org/"
+      },
+      {
+        "name": "London School of Hygiene & Tropical Medicine",
+        "logo": "/images/partners/Picture15.png",
+        "href": "https://www.lshtm.ac.uk/"
+      },
+      {
+        "name": "The University of Queensland",
+        "logo": "/images/partners/Picture16.png",
+        "href": "https://www.uq.edu.au/"
+      },
+      {
+        "name": "North Bengal Medical College",
+        "logo": "/images/partners/Picture17.png",
+        "href": "https://www.nbmc.edu.bd/"
+      },
+      {
+        "name": "Perkins International",
+        "logo": "/images/partners/Picture18.jpg",
+        "href": "https://www.perkins.org/international/"
+      },
+      {
+        "name": "Prof. M. A. Matin Memorial BNSB Eye Hospital",
+        "logo": "/images/partners/Picture19.jpg",
+        "href": "https://pmecs.org/"
+      },
+      {
+        "name": "Sightsavers",
+        "logo": "/images/partners/Picture20.png",
+        "href": "https://www.sightsavers.org/"
+      },
+      {
+        "name": "Orbis",
+        "logo": "/images/partners/Picture21.png",
+        "href": "https://www.orbis.org/en"
+      },
+      {
+        "name": "The Fred Hollows Foundation",
+        "logo": "/images/partners/Picture22.jpg",
+        "href": "https://www.hollows.org/"
+      }
     ]
   },
   "assistiveDevicesData": {
@@ -2473,7 +2561,10 @@
     "text_Meet_our_people": "Meet our people"
   },
   "app_who_we_are_our_network_page": {
-    "title_Our_Network": "Our Network"
+    "title_Our_Network": "Our Network",
+    "title_Our_Partners": "Our Partners",
+    "text_Our_Partners_description": "We work with academic, humanitarian, clinical, and disability-led organizations that share our commitment to rigorous evidence and lasting inclusion.",
+    "template_Partner_organization__value0_": "Partner organization {value0}"
   },
   "app_who_we_are_our_network_detail_page": {
     "text___Return": "← Return",

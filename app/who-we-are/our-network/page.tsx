@@ -10,6 +10,7 @@ export default async function Page() {
       content={pickContent(content, [
         "app_who_we_are_our_network_page",
         "networks",
+        "partners",
       ])}
     >
       <PageContent />

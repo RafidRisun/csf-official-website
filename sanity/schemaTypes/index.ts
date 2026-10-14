@@ -31,6 +31,24 @@ const assetTypes = [
     title: "Image",
     type: "object",
     fields: [
+      // Keep the original image type for deployments that predate partner links.
+      // Partner metadata is editable only within the Partners document.
+      {
+        name: "name",
+        title: "Partner name / logo alt text",
+        type: "string",
+        hidden: ({ document }) => document?._type !== "csf_partners",
+      },
+      {
+        name: "href",
+        title: "Website URL",
+        type: "url",
+        description:
+          "Opens in a new tab. Leave blank to show the logo without a link.",
+        hidden: ({ document }) => document?._type !== "csf_partners",
+        validation: (rule: Rule) => rule.uri({ scheme: ["http", "https"] }),
+      },
+      { name: "partnerVersion", type: "number", hidden: true, readOnly: true },
       {
         name: "upload",
         title: "Upload / select image",
@@ -79,6 +97,29 @@ const assetTypes = [
     },
   }),
 ];
+
+const partnerItems: FieldDefinition = {
+  name: "items",
+  title: "Partners",
+  type: "array",
+  description:
+    "Shared by Home, Who We Are and Our Network. Drag to reorder partners.",
+  of: [
+    {
+      title: "Partner",
+      type: "cmsImage",
+      initialValue: { partnerVersion: 1 },
+      preview: {
+        select: { title: "name", subtitle: "href", media: "upload" },
+        prepare: ({ title, subtitle, media }) => ({
+          title: title || "New partner",
+          subtitle,
+          media,
+        }),
+      },
+    },
+  ],
+};
 
 function objectPreview(fields: Record<string, Shape>) {
   const title = [
@@ -178,7 +219,8 @@ function field(name: string, shape: Shape, parent = ""): FieldDefinition {
                   options: { collapsible: false, collapsed: false },
                 }
               : {}),
-            preview: name === "body" ? bodyPreview : objectPreview(item.fields!),
+            preview:
+              name === "body" ? bodyPreview : objectPreview(item.fields!),
             initialValue:
               name === "body"
                 ? {
@@ -294,13 +336,29 @@ export const schemaTypes = [
           name: "content",
           title: "Content",
           type: "object",
-          fields: Object.entries(shape.fields!).map(([name, value]) =>
-            field(name, value),
-          ),
+          fields:
+            key === "partners"
+              ? [partnerItems]
+              : Object.entries(shape.fields!).map(([name, value]) =>
+                  field(name, value),
+                ),
         },
+        ...(key === "app_who_we_are_our_network_page"
+          ? [
+              {
+                name: "partnerSectionVersion",
+                type: "number",
+                hidden: true,
+                readOnly: true,
+              },
+            ]
+          : []),
       ],
       initialValue: {
         content: encodeContent(defaults[key as keyof typeof defaults], shape),
+        ...(key === "app_who_we_are_our_network_page"
+          ? { partnerSectionVersion: 1 }
+          : {}),
       },
       preview: {
         prepare: () => ({

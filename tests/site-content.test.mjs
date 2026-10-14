@@ -9,6 +9,37 @@ async function getPage(pathname) {
   return response.text();
 }
 
+test("partner logos link to their websites on home, Who We Are and Our Network", async () => {
+  for (const pathname of ["/", "/who-we-are", "/who-we-are/our-network"]) {
+    const html = await getPage(pathname);
+    const links = [
+      ...html.matchAll(/<a\b[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g),
+    ];
+    const cpa = links.filter(
+      (link) =>
+        link[1] === "https://cerebralpalsy.org.au/" && /<img\b/.test(link[2]),
+    );
+    assert.ok(cpa.length > 0, `${pathname} should have a linked partner logo`);
+    assert.match(cpa[0][0], /alt="Cerebral Palsy Alliance"/);
+    assert.match(cpa[0][0], /target="_blank"/);
+    assert.match(cpa[0][0], /rel="noopener noreferrer"/);
+    assert.ok(
+      links.some(
+        (link) => link[1] === "https://pmecs.org/" && /<img\b/.test(link[2]),
+      ),
+      pathname,
+    );
+    if (pathname.endsWith("our-network")) {
+      const network = html.indexOf(">Our Network</h2>");
+      const partners = html.indexOf(">Our Partners</h2>");
+      assert.ok(
+        network >= 0 && partners > network,
+        "partners should follow Our Network",
+      );
+    }
+  }
+});
+
 test("both resource libraries classify the former guideline files as posters", async () => {
   for (const pathname of ["/resources", "/what-we-do/advocacy/2"]) {
     const html = await getPage(pathname);

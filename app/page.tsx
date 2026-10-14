@@ -3,6 +3,7 @@ import { formatContent } from "@/sanity/lib/format";
 import SectionWrapper from "@/components/SectionWrapper";
 import SlideShow from "@/components/SlideShow";
 import CountUpStat from "@/components/home/CountUpStat";
+import PartnerLogos from "@/components/PartnerLogos";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -169,27 +170,11 @@ export default async function Home() {
         title={copy.title_Thank_you_for_standing_beside_us_}
         backgroundColor="white"
       >
-        <div className="mt-4 w-full overflow-hidden py-7 sm:mt-6 sm:py-9">
-          <div className="flex w-max animate-marquee items-center gap-12 sm:gap-16">
-            {[...partners, ...partners].map((src, index) => (
-              <Image
-                key={`${src}-${index}`}
-                src={src}
-                alt={
-                  index < partners.length
-                    ? formatContent(
-                        copy.template_Partner_organization__value0_,
-                        { value0: index + 1 },
-                      )
-                    : ""
-                }
-                width={280}
-                height={128}
-                className="h-20 w-48 shrink-0 object-contain sm:h-24 sm:w-60"
-              />
-            ))}
-          </div>
-        </div>
+        <PartnerLogos
+          partners={partners}
+          fallbackLabel={copy.template_Partner_organization__value0_}
+          variant="marquee"
+        />
       </SectionWrapper>
     </main>
   );
