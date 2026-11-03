@@ -1,4 +1,4 @@
-export type ResourceFormat = "PDF" | "Image" | "Video";
+export type ResourceFormat = "PDF" | "Image" | "Video" | "Link";
 
 export type ResourceItem = {
   title: string;

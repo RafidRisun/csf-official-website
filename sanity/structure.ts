@@ -17,6 +17,16 @@ export const structure: StructureResolver = (S) => {
     .title("CSF Global website")
     .items([
       S.listItem()
+        .id("contact-submissions")
+        .title("Contact submissions")
+        .child(
+          S.documentTypeList("contactSubmission")
+            .title("Contact submissions")
+            .defaultOrdering([{ field: "submittedAt", direction: "desc" }])
+            .initialValueTemplates([]),
+        ),
+      S.divider(),
+      S.listItem()
         .title("Pages")
         .child(
           S.list()

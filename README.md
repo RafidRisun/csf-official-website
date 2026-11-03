@@ -20,6 +20,28 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.s
 
+## Contact form and Sanity
+
+The `/stay-connected` form saves messages to Sanity through a server action.
+Set `SANITY_API_WRITE_TOKEN` in `.env.local` and in the production hosting
+environment to a Sanity API token with write access to the configured dataset.
+Restart the server after changing environment variables. Never use a
+`NEXT_PUBLIC_` prefix for this token.
+
+Sign in at `/studio` and open **Contact submissions** to read messages, newest
+first. Received fields are read-only; staff can delete submissions when needed.
+This integration stores messages; it does not send email notifications.
+
+Submissions use `contactSubmissions.<uuid>` document IDs. Sanity requires
+authentication to read IDs containing a dot, even in a public dataset
+([Sanity access rules](https://www.sanity.io/docs/content-lake/ids)). Keep this
+prefix and the Studio restrictions on creation, duplication, and publishing.
+Do not copy submissions into ordinary public document IDs or public site content.
+
+The form validates input on the server, caps field lengths, and uses a hidden
+honeypot for basic spam filtering. It reports storage errors without clearing
+the visitor's message. To run the submission tests, use `npm run test:contact`.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

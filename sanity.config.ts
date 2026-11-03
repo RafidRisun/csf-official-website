@@ -16,17 +16,23 @@ export default defineConfig({
   schema: {
     types: schemaTypes,
     templates: (templates) =>
-      templates.filter((template) => !template.schemaType.startsWith("csf_")),
+      templates.filter(
+        (template) =>
+          !template.schemaType.startsWith("csf_") &&
+          template.schemaType !== "contactSubmission",
+      ),
   },
   document: {
     actions: (actions, context) =>
-      context.schemaType.startsWith("csf_")
-        ? actions.filter(
-            (action) =>
-              !["delete", "duplicate", "unpublish"].includes(
-                action.action || "",
-              ),
-          )
-        : actions,
+      context.schemaType === "contactSubmission"
+        ? actions.filter((action) => action.action === "delete")
+        : context.schemaType.startsWith("csf_")
+          ? actions.filter(
+              (action) =>
+                !["delete", "duplicate", "unpublish"].includes(
+                  action.action || "",
+                ),
+            )
+          : actions,
   },
 });

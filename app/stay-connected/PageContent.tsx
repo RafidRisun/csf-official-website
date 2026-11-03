@@ -1,11 +1,45 @@
 "use client";
+import { useActionState, useState, type ChangeEvent } from "react";
 import { useSiteContent } from "@/sanity/lib/provider";
+import {
+  contactFieldLimits,
+  emptyContactValues,
+  type ContactField,
+  type ContactFormState,
+} from "@/lib/contact-form";
+import { submitContactMessage } from "./actions";
 
 import PageHeader from "@/components/PageHeader";
 
 import { Mail, Phone, MapPin, Send, Share2, PlayCircle } from "lucide-react";
 
 export default function StayConnected() {
+  const [formValues, setFormValues] = useState(emptyContactValues);
+  const [formState, formAction, pending] = useActionState(
+    async (
+      previousState: ContactFormState,
+      formData: FormData,
+    ): Promise<ContactFormState> => {
+      try {
+        const result = await submitContactMessage(previousState, formData);
+        if (result.status === "success")
+          setFormValues({ ...emptyContactValues });
+        return result;
+      } catch {
+        return {
+          status: "error",
+          message:
+            "Your message could not be sent. Please try again or contact us using the details below.",
+        };
+      }
+    },
+    { status: "idle", message: "" },
+  );
+  const updateField =
+    (field: ContactField) =>
+    (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+      setFormValues((current) => ({ ...current, [field]: event.target.value }));
+    };
   const site = useSiteContent();
   const copy = site.app_stay_connected_page;
   const contactDetails = site.contactDetails.items;
@@ -95,7 +129,27 @@ export default function StayConnected() {
               </p>
             </div>
 
-            <form className="space-y-6">
+            <form action={formAction} aria-busy={pending} className="space-y-6">
+              <div className="hidden" aria-hidden="true">
+                <label htmlFor="contact-website">
+                  {copy.text_Leave_this_field_empty || "Leave this field empty"}
+                </label>
+                <input
+                  id="contact-website"
+                  name="website"
+                  type="text"
+                  tabIndex={-1}
+                  autoComplete="off"
+                />
+              </div>
+              {formState.message && (
+                <p
+                  role={formState.status === "error" ? "alert" : "status"}
+                  className={`border-l-4 p-4 font-lato text-sm leading-6 ${formState.status === "error" ? "border-red-600 bg-red-50 text-red-800" : "border-green-600 bg-green-50 text-green-800"}`}
+                >
+                  {formState.message}
+                </p>
+              )}
               <div className="grid gap-6 sm:grid-cols-2">
                 <div>
                   <label
@@ -107,12 +161,29 @@ export default function StayConnected() {
                   </label>
                   <input
                     type="text"
-                    name="full-name"
+                    name="fullName"
                     id="full-name"
                     required
+                    autoComplete="name"
+                    maxLength={contactFieldLimits.fullName}
+                    value={formValues.fullName}
+                    onChange={updateField("fullName")}
+                    disabled={pending}
+                    aria-invalid={Boolean(formState.errors?.fullName)}
+                    aria-describedby={
+                      formState.errors?.fullName ? "full-name-error" : undefined
+                    }
                     placeholder={copy.placeholder_e_g__Dr__Rahat_Chowdhury}
                     className="mt-2 block w-full border border-black/25 bg-white px-4 py-3 font-lato text-sm text-black placeholder:text-black/35 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                   />
+                  {formState.errors?.fullName && (
+                    <p
+                      id="full-name-error"
+                      className="mt-2 font-lato text-sm text-red-700"
+                    >
+                      {formState.errors.fullName}
+                    </p>
+                  )}
                 </div>
 
                 <div>
@@ -128,9 +199,26 @@ export default function StayConnected() {
                     name="email"
                     id="email"
                     required
+                    autoComplete="email"
+                    maxLength={contactFieldLimits.email}
+                    value={formValues.email}
+                    onChange={updateField("email")}
+                    disabled={pending}
+                    aria-invalid={Boolean(formState.errors?.email)}
+                    aria-describedby={
+                      formState.errors?.email ? "email-error" : undefined
+                    }
                     placeholder={copy.placeholder_you_example_com}
                     className="mt-2 block w-full border border-black/25 bg-white px-4 py-3 font-lato text-sm text-black placeholder:text-black/35 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                   />
+                  {formState.errors?.email && (
+                    <p
+                      id="email-error"
+                      className="mt-2 font-lato text-sm text-red-700"
+                    >
+                      {formState.errors.email}
+                    </p>
+                  )}
                 </div>
               </div>
 
@@ -149,9 +237,26 @@ export default function StayConnected() {
                     type="tel"
                     name="phone"
                     id="phone"
+                    autoComplete="tel"
+                    maxLength={contactFieldLimits.phone}
+                    value={formValues.phone}
+                    onChange={updateField("phone")}
+                    disabled={pending}
+                    aria-invalid={Boolean(formState.errors?.phone)}
+                    aria-describedby={
+                      formState.errors?.phone ? "phone-error" : undefined
+                    }
                     placeholder={copy.placeholder__880_1700_000000}
                     className="mt-2 block w-full border border-black/25 bg-white px-4 py-3 font-lato text-sm text-black placeholder:text-black/35 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                   />
+                  {formState.errors?.phone && (
+                    <p
+                      id="phone-error"
+                      className="mt-2 font-lato text-sm text-red-700"
+                    >
+                      {formState.errors.phone}
+                    </p>
+                  )}
                 </div>
 
                 <div>
@@ -167,9 +272,25 @@ export default function StayConnected() {
                     name="subject"
                     id="subject"
                     required
+                    maxLength={contactFieldLimits.subject}
+                    value={formValues.subject}
+                    onChange={updateField("subject")}
+                    disabled={pending}
+                    aria-invalid={Boolean(formState.errors?.subject)}
+                    aria-describedby={
+                      formState.errors?.subject ? "subject-error" : undefined
+                    }
                     placeholder={copy.placeholder_Brief_subject_of_your_message}
                     className="mt-2 block w-full border border-black/25 bg-white px-4 py-3 font-lato text-sm text-black placeholder:text-black/35 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                   />
+                  {formState.errors?.subject && (
+                    <p
+                      id="subject-error"
+                      className="mt-2 font-lato text-sm text-red-700"
+                    >
+                      {formState.errors.subject}
+                    </p>
+                  )}
                 </div>
               </div>
 
@@ -186,11 +307,27 @@ export default function StayConnected() {
                   name="message"
                   rows={5}
                   required
+                  maxLength={contactFieldLimits.message}
+                  value={formValues.message}
+                  onChange={updateField("message")}
+                  disabled={pending}
+                  aria-invalid={Boolean(formState.errors?.message)}
+                  aria-describedby={
+                    formState.errors?.message ? "message-error" : undefined
+                  }
                   placeholder={
                     copy.placeholder_How_can_we_assist_you_or_collaborat
                   }
                   className="mt-2 block w-full resize-y border border-black/25 bg-white px-4 py-3 font-lato text-sm text-black placeholder:text-black/35 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                 />
+                {formState.errors?.message && (
+                  <p
+                    id="message-error"
+                    className="mt-2 font-lato text-sm text-red-700"
+                  >
+                    {formState.errors.message}
+                  </p>
+                )}
               </div>
 
               <div className="flex flex-col gap-5 border-t border-black/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
@@ -202,9 +339,14 @@ export default function StayConnected() {
                 </p>
                 <button
                   type="submit"
-                  className="inline-flex w-full shrink-0 items-center justify-center gap-2 bg-primary px-7 py-4 font-lato text-sm font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-secondary focus:outline-none sm:w-auto"
+                  disabled={pending}
+                  className="inline-flex w-full shrink-0 items-center justify-center gap-2 bg-primary px-7 py-4 font-lato text-sm font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary disabled:cursor-wait disabled:opacity-60 sm:w-auto"
                 >
-                  <span>{copy.text_Send_Message}</span>
+                  <span>
+                    {pending
+                      ? copy.text_Sending || "Sending…"
+                      : copy.text_Send_Message}
+                  </span>
                   <Send className="h-4 w-4" aria-hidden="true" />
                 </button>
               </div>

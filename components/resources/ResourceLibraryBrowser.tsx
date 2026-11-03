@@ -2,6 +2,7 @@
 import { useSiteContent } from "@/sanity/lib/provider";
 
 import ResourceCard from "@/components/ResourceCard";
+import PublicationLinks from "./PublicationLinks";
 import type { ResourceCollection } from "@/constants/resources";
 import { useState } from "react";
 
@@ -94,7 +95,14 @@ export default function ResourceLibraryBrowser({
           </h2>
         </div>
 
-        {activeCategory.resources.length > 0 ? (
+        {activeCategory.resources.length > 0 &&
+        activeCategory.slug.toLowerCase() === "publications" ? (
+          <PublicationLinks
+            resources={activeCategory.resources}
+            idPrefix={idPrefix}
+            undatedLabel={copy.text_Year_not_listed || "Research Reports"}
+          />
+        ) : activeCategory.resources.length > 0 ? (
           <div className="grid min-w-0 gap-2 sm:grid-cols-2 xl:grid-cols-3">
             {activeCategory.resources.map((resource) => (
               <ResourceCard

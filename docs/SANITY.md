@@ -39,6 +39,12 @@ Image fields have **Upload / select image** (with crop/hotspot) and an existing 
 
 The resource library is shared by `/resources` and `/what-we-do/advocacy/2`. Initial Media entries come **only** from `public/images/gallery`. Initial posters and brochures come from their real folders under `public/images/resources`. After migration, manage categories/files in Sanity; adding a local file alone does not publish it.
 
+Under **Content collections → Resource library → Categories → Publications**, edit each link's **Title**, **Year**, and **Href → File or external URL**. Set **Format** to **Link**; thumbnail and description fields are hidden for links. Keep the category slug `publications` to use the list grouped by year, newest first. Leave Year blank for undated reports. Reorder entries within each year by dragging them in Studio. Publications displays plain links in both resource browsers.
+
+The initial Publications category contains 74 citation/report links imported from [AIDD Publications](https://www.disabilityasia.org/publications) on 2026-11-03. Years follow the source headings, including eight reports without a listed year. The source's repeated bare-URL annotation is not a separate publication. This is an editable import, not an automatic ongoing sync.
+
+For an existing dataset, `npm run sanity:migrate-publications` previews the targeted append. Run `npx tsx scripts/sanity-migrate-publications.ts --write` to apply it. The migration preserves existing resource categories, files, uploads and drafts, checks revisions, backs up affected documents to `.sanity/backups/`, and verifies the saved data. Rerunning it leaves an existing Publications category untouched, including editorial removals. Do not rerun a full import to update an existing library.
+
 People's Group/Place must match a group Value in Pages → Who We Are / Our People. Group labels can be renamed independently. Navigation and card links can be edited, but adding a navigation link does not create a new top-level Next.js route.
 
 Some labels contain placeholders such as `{value0}`. Keep those placeholders when changing the surrounding wording. SVG map geometry, CSS/layout, technical route IDs and decorative empty image alt text are not editorial copy. Country/district display labels are editable separately from the fixed SVG geography.

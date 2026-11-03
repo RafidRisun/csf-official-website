@@ -3,6 +3,7 @@ import defaults from "../content/defaults.json";
 import titles from "../content/titles.json";
 import { contentShapes, encodeContent, type Shape } from "../content/model";
 import { InlineBodyItem } from "../components/InlineBodyItem";
+import { contactSubmission } from "./contactSubmission";
 
 function label(name: string) {
   return (
@@ -85,9 +86,10 @@ const assetTypes = [
       { name: "upload", title: "Upload / select file", type: "file" },
       {
         name: "url",
-        title: "Existing file URL",
+        title: "File or external URL",
         type: "string",
-        description: "Used only when no uploaded file is selected.",
+        description:
+          "Paste the publication or file link here. Used when no uploaded file is selected.",
         validation: urlRule,
       },
     ],
@@ -192,6 +194,12 @@ function field(name: string, shape: Shape, parent = ""): FieldDefinition {
   const base = {
     name,
     title: label(name),
+    ...(parent === "resources" && ["thumbnail", "description"].includes(name)
+      ? {
+          hidden: ({ parent: resource }: { parent?: { format?: string } }) =>
+            resource?.format === "Link",
+        }
+      : {}),
     ...(parent === "body" && bodyFields[name]
       ? {
           hidden: ({ parent: block }: { parent?: { type?: string } }) =>
@@ -282,7 +290,7 @@ function field(name: string, shape: Shape, parent = ""): FieldDefinition {
         : parent === "body" && name === "format"
           ? ["bullet", "numbered"]
           : name === "format"
-            ? ["PDF", "Image", "Video"]
+            ? ["PDF", "Image", "Video", "Link"]
             : undefined;
   const isLink = /href|Url$|url$/.test(name);
   const isShort =
@@ -298,11 +306,13 @@ function field(name: string, shape: Shape, parent = ""): FieldDefinition {
     ...(options ? { options: { list: options } } : {}),
     description: name.startsWith("template_")
       ? "Keep placeholders such as {value0}; these are filled by the website."
-      : name === "id"
-        ? shape.kind === "number"
-          ? "Unique positive number. This is used in the page URL; keep existing IDs unchanged."
-          : "Unique identifier. Keep existing IDs unchanged."
-        : undefined,
+      : parent === "resources" && name === "year"
+        ? "Publication year, e.g. 2023. Leave blank when the source does not list a year."
+        : name === "id"
+          ? shape.kind === "number"
+            ? "Unique positive number. This is used in the page URL; keep existing IDs unchanged."
+            : "Unique identifier. Keep existing IDs unchanged."
+          : undefined,
     validation:
       name === "id"
         ? (rule: Rule) =>
@@ -325,6 +335,7 @@ function field(name: string, shape: Shape, parent = ""): FieldDefinition {
 }
 
 export const schemaTypes = [
+  contactSubmission,
   ...assetTypes,
   ...Object.entries(contentShapes).map(([key, shape]) =>
     defineType({

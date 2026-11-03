@@ -2117,6 +2117,530 @@
             "year": "2026"
           }
         ]
+      },
+      {
+        "name": "Publications",
+        "slug": "publications",
+        "resources": [
+          {
+            "title": "Al Imam MH, Jahan I, Das MC, Bashar SMK, Khan A, Muhit M, Power R, Akbar D, Badawi N, Khandaker G. SUpporting People in extreme POverty with Rehabilitation and Therapy (SUPPORT CP): A trial among families of children with cerebral palsy in Bangladesh. Dev Med Child Neurol. 2023 Jun;65(6):773-782. doi: 10.1111/dmcn.15445. Epub 2022 Nov 6. PMID: 36335570.",
+            "description": "",
+            "href": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/dmcn.15445",
+            "format": "Link",
+            "year": "2023"
+          },
+          {
+            "title": "Narayan A, Muhit M, Whitehall J, Hossain I, Badawi N, Khandaker G, Jahan I. Associated Impairments among Children with Cerebral Palsy in Rural Bangladesh- Findings from the Bangladesh Cerebral Palsy Register. J Clin Med. 2023 Feb 17;12(4):1597. doi: 10.3390/jcm12041597. PMID: 36836130; PMCID: PMC9966186.",
+            "description": "",
+            "href": "https://www.mdpi.com/2077-0383/12/4/1597",
+            "format": "Link",
+            "year": "2023"
+          },
+          {
+            "title": "Jahan I, Ruiz Brunner MLM, Muhit M, Hossain I, Cuestas E, Cieri ME, Condinanzi AL, Escobar Zuluaga LJ, Badawi N, Khandaker G. Novel weight estimation equation for children with cerebral palsy in low-resource settings: Validation in a population-based cohort. Dev Med Child Neurol. 2023 Apr;65(4):517-525. doi: 10.1111/dmcn.15413. Epub 2022 Sep 20. PMID: 36126148.",
+            "description": "",
+            "href": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/dmcn.15413",
+            "format": "Link",
+            "year": "2023"
+          },
+          {
+            "title": "Jahan I, Al Imam MH, Muhit M, Chhetri AB, Badawi N, Khandaker G. Epidemiology of cerebral palsy among children in the remote Gorkha district of Nepal: findings from the Nepal cerebral palsy register. Disabil Rehabil. 2022 Sep 14:1-10. doi: 10.1080/09638288.2022.2118871. Epub ahead of print. PMID: 36102553.",
+            "description": "",
+            "href": "https://www.tandfonline.com/doi/full/10.1080/09638288.2022.2118871",
+            "format": "Link",
+            "year": "2022"
+          },
+          {
+            "title": "McIntyre S, Goldsmith S, Webb A, Ehlinger V, Hollung SJ, McConnell K, Arnaud C, Smithers-Sheedy H, Oskoui M, Khandaker G, Himmelmann K; Global CP Prevalence Group*. Global prevalence of cerebral palsy: A systematic analysis. Dev Med Child Neurol. 2022 Dec;64(12):1494-1506. doi: 10.1111/dmcn.15346. Epub 2022 Aug 11. PMID: 35952356; PMCID: PMC9804547.",
+            "description": "",
+            "href": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/dmcn.15346",
+            "format": "Link",
+            "year": "2022"
+          },
+          {
+            "title": "Mushta SM, King C, Goldsmith S, Smithers-Sheedy H, Badahdah AM, Rashid H, Badawi N, Khandaker G, McIntyre S. Epidemiology of Cerebral Palsy among Children and Adolescents in Arabic-Speaking Countries: A Systematic Review and Meta- Analysis. Brain Sci. 2022 Jun 29;12(7):859. doi: 10.3390/brainsci12070859. PMID: 35884667; PMCID: PMC9313288.",
+            "description": "",
+            "href": "https://www.mdpi.com/2076-3425/12/7/859",
+            "format": "Link",
+            "year": "2022"
+          },
+          {
+            "title": "Cui S, Akhter R, Yao D, Peng XY, Feghali MA, Chen W, Blackburn E, Martin EF, Khandaker G. Risk Factors for Dental Caries Experience in Children and Adolescents with Cerebral Palsy-A Scoping Review. Int J Environ Res Public Health. 2022 Jun 30;19(13):8024. doi: 10.3390/ijerph19138024. PMID: 35805684; PMCID: PMC9265822.",
+            "description": "",
+            "href": "https://www.mdpi.com/1660-4601/19/13/8024",
+            "format": "Link",
+            "year": "2022"
+          },
+          {
+            "title": "King AR, Al Imam MH, McIntyre S, Morgan C, Khandaker G, Badawi N, Malhotra A. Early Diagnosis of Cerebral Palsy in Low- and Middle-Income Countries. Brain Sci. 2022 Apr 23;12(5):539. doi:10.3390/brainsci12050539. PMID: 35624926; PMCID: PMC9138742.",
+            "description": "",
+            "href": "https://www.mdpi.com/2076-3425/12/5/539",
+            "format": "Link",
+            "year": "2022"
+          },
+          {
+            "title": "Jahan I, Sultana R,Muhit M, Akbar D, Karim T, Al Imam MH, Das MC, Smithers-Sheedy H, McIntyre S, Badawi N, Khandaker G. Nutrition Interventions for Children with Cerebral Palsy in Low- and Middle-Income Countries: A Scoping Review. Nutrients. 2022 Mar 12;14(6):1211. doi: 10.3390/nu14061211. PMID: 35334869; PMCID: PMC8951851.",
+            "description": "",
+            "href": "https://www.mdpi.com/2072-6643/14/6/1211",
+            "format": "Link",
+            "year": "2022"
+          },
+          {
+            "title": "Karim T, Das MC, Muhit M, Badawi N, Khandaker G, Mohammad SS. Improving epilepsy control among children with cerebral palsy in rural Bangladesh: a prospective cohort-based study. BMJ Open. 2022 Apr 5;12(4):e052578. doi: 10.1136/bmjopen-2021-052578. PMID: 35383059; PMCID: PMC8984049.",
+            "description": "",
+            "href": "https://bmjopen.bmj.com/content/bmjopen/12/4/e052578.full.pdf?with-ds=yes",
+            "format": "Link",
+            "year": "2022"
+          },
+          {
+            "title": "Al Imam MH, Das MC, Jahan I, Muhit M, Akbar D, Badawi N, Khandaker G. A Social Business Model of Early Intervention and Rehabilitation for People with Disability in Rural Bangladesh. Brain Sci. 2022 Feb 14;12(2):264. doi: 10.3390/brainsci12020264. PMID: 35204026; PMCID: PMC8869949.",
+            "description": "",
+            "href": "https://www.mdpi.com/2076-3425/12/2/264",
+            "format": "Link",
+            "year": "2022"
+          },
+          {
+            "title": "Al Imam MH, Jahan I, Muhit M, Das MC, Power R, Khan A, Akbar D, Badawi N, Khandaker G. Supporting Ultra Poor People with Rehabilitation and Therapy among families of children with Cerebral Palsy in rural Bangladesh (SUPPORT CP): Protocol of a randomised controlled trial. PloS one. 2021 Dec 31;16(12):e0261148.",
+            "description": "",
+            "href": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261148",
+            "format": "Link",
+            "year": "2021"
+          },
+          {
+            "title": "Karim T, Dossetor R, Huong Giang NT, Dung TQ, Son TV, Hoa NX, Tuyet NH, Van Anh NT, Chau CM, Bang NV, Badawi N. Data on cerebral palsy in Vietnam will inform clinical practice and policy in low and middle-income countries. Disability and Rehabilitation. 2021 Dec 9:1-8.",
+            "description": "",
+            "href": "https://www.tandfonline.com/doi/pdf/10.1080/09638288.2020.1854872?needAccess=true",
+            "format": "Link",
+            "year": "2021"
+          },
+          {
+            "title": "Muhit M, Karim T, Jahan I, Al Imam MH, Das MC, Khandaker G. Epidemiology of eye diseases among children with disability in rural Bangladesh: a population‐based cohort study. Developmental Medicine & Child Neurology. 2021 Dec;64(2):209-19.",
+            "description": "",
+            "href": "https://onlinelibrary.wiley.com/doi/full/10.1111/dmcn.15041?casa_token=uvEFVxFC71QAAAAA%3Ac61k0QHp2n9dRLXbob3suw_O7nuq5qDCEkc8DKUWzndflny9HpK5H2WU84XliDppYkeZ3Mmr1ttvyA",
+            "format": "Link",
+            "year": "2021"
+          },
+          {
+            "title": "Jahan I, Muhit M, Hardianto D, Laryea F, Amponsah SK, Chhetri AB, Smithers-Sheedy H, McIntyre S, Badawi N, Khandaker G. Epidemiology of Malnutrition among Children with Cerebral Palsy in Low-and Middle-Income Countries: Findings from the Global LMIC CP Register. Nutrients. 2021 Nov;13(11):3676.",
+            "description": "",
+            "href": "https://www.mdpi.com/2072-6643/13/11/3676",
+            "format": "Link",
+            "year": "2021"
+          },
+          {
+            "title": "Karim T, Muhit M, Jahan I, Galea C, Morgan C, Smithers-Sheedy H, Badawi N, Khandaker G. Outcome of Community-Based Early Intervention and Rehabilitation for Children with Cerebral Palsy in Rural Bangladesh: A Quasi-Experimental Study. Brain sciences. 2021 Sep;11(9):1189.",
+            "description": "",
+            "href": "https://www.mdpi.com/2076-3425/11/9/1189",
+            "format": "Link",
+            "year": "2021"
+          },
+          {
+            "title": "Mushta SM, Jahan I, Sultana R, McIntyre S, Badahdah AM, Almasri NA, King C, Rashid H, Badawi N, Khandaker G. Burden of Malnutrition among Children and Adolescents with Cerebral Palsy in Arabic-Speaking Countries: A Systematic Review and Meta-Analysis. Nutrients. 2021 Sep;13(9):3199.",
+            "description": "",
+            "href": "https://www.mdpi.com/2072-6643/13/9/3199",
+            "format": "Link",
+            "year": "2021"
+          },
+          {
+            "title": "Jahan I, Muhit M, Al Imam MH, Ghose R, Chhetri AB, Badawi N, Khandaker G. Nutritional Status of Children with Cerebral Palsy in Gorkha, Nepal: Findings from the Nepal Cerebral Palsy Register. Nutrients. 2021 Aug;13(8):2537.",
+            "description": "",
+            "href": "https://www.mdpi.com/2072-6643/13/8/2537",
+            "format": "Link",
+            "year": "2021"
+          },
+          {
+            "title": "Al Imam MH, Jahan I, Das MC, Muhit M, Akbar D, Badawi N, Khandaker G. Situation analysis of rehabilitation services for persons with disabilities in Bangladesh: Identifying service gaps and scopes for improvement. Disability and Rehabilitation. 2021 Jun 25:1-4.",
+            "description": "",
+            "href": "https://www.tandfonline.com/doi/full/10.1080/09638288.2021.1939799?casa_token=XDO74gKpCgcAAAAA%3ANnm89wFA12a3tkHUs48rgGbRkAniA-uMelmESUfyvgbxJYIBs20VfoBptDA5ibRS9sAB9Q0fhRxD",
+            "format": "Link",
+            "year": "2021"
+          },
+          {
+            "title": "Al Imam MH, Jahan I, Muhit M, Hardianto D, Laryea F, Chhetri AB, Smithers-Sheedy H, McIntyre S, Badawi N, Khandaker G. Predictors of Rehabilitation Service Utilisation among Children with Cerebral Palsy (CP) in Low-and Middle-Income Countries (LMIC): Findings from the Global LMIC CP Register. Brain Sciences. 2021 Jul;11(7):848.",
+            "description": "",
+            "href": "https://www.mdpi.com/2076-3425/11/7/848",
+            "format": "Link",
+            "year": "2021"
+          },
+          {
+            "title": "Jahan I, Muhit M, Hardianto D, Laryea F, Chhetri AB, Smithers‐Sheedy H, McIntyre S, Badawi N, Khandaker G. Epidemiology of cerebral palsy in low‐and middle‐income countries: preliminary findings from an international multi‐centre cerebral palsy register. Developmental Medicine & Child Neurology. 2021 May 24",
+            "description": "",
+            "href": "https://onlinelibrary.wiley.com/doi/abs/10.1111/dmcn.14926",
+            "format": "Link",
+            "year": "2021"
+          },
+          {
+            "title": "Al Imam MH, Jahan I, Das MC, Muhit M, Smithers-Sheedy H, McIntyre S, Badawi N, Khandaker G. Population-based surveillance of children with cerebral palsy enables early diagnosis and intervention. Developmental medicine and child neurology. 2021 Mar 14.",
+            "description": "",
+            "href": "https://pubmed.ncbi.nlm.nih.gov/33719074/",
+            "format": "Link",
+            "year": "2021"
+          },
+          {
+            "title": "Power R, Wiley K, Muhit M, Heanoy E, Karim T, Badawi N, Khandaker G. ‘Flower of the body’: menstrual experiences and needs of young adolescent women with cerebral palsy in Bangladesh, and their mothers providing menstrual support. BMC Women's Health. 2020 Dec;20(1):1-9.",
+            "description": "",
+            "href": "https://bmcwomenshealth.biomedcentral.com/articles/10.1186/s12905-020-01032-3",
+            "format": "Link",
+            "year": "2020"
+          },
+          {
+            "title": "Karim T, Dossetor R, Huong Giang NT, Dung TQ, Son TV, Hoa NX, Tuyet NH, Van Anh NT, Chau CM, Bang NV, Badawi N. Data on cerebral palsy in Vietnam will inform clinical practice and policy in low and middle-income countries. Disability and Rehabilitation. 2020 Nov 24:1-8.",
+            "description": "",
+            "href": "https://www.tandfonline.com/doi/abs/10.1080/09638288.2020.1854872",
+            "format": "Link",
+            "year": "2020"
+          },
+          {
+            "title": "Jahan I, Al Imam MH, Karim T, Muhit M, Hardianto D, Das MC, Smithers‐Sheedy H, Badawi N, Khandaker G. Epidemiology of cerebral palsy in Sumba Island, Indonesia. Developmental Medicine & Child Neurology. 2020 Jul 20.",
+            "description": "",
+            "href": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/dmcn.14616",
+            "format": "Link",
+            "year": "2020"
+          },
+          {
+            "title": "Power R, Galea C, Muhit M, Heanoy E, Karim T, Badawi N, Khandaker G. What predicts the proxy-reported health-related quality of life of adolescents with cerebral palsy in Bangladesh?. BMC Public Health. 2020 Dec 1;20(1):18.",
+            "description": "",
+            "href": "https://link.springer.com/content/pdf/10.1186/s12889-019-8130-1.pdf",
+            "format": "Link",
+            "year": "2020"
+          },
+          {
+            "title": "Manlongat E, Mcintyre S, Smithers‐Sheedy H, Trivedi A, Muhit M, Badawi N, Khandaker G. Congenital anomalies in children with cerebral palsy in rural Bangladesh. Developmental Medicine & Child Neurology. 2020 Jan 6.",
+            "description": "",
+            "href": "https://onlinelibrary.wiley.com/doi/abs/10.1111/dmcn.14456",
+            "format": "Link",
+            "year": "2020"
+          },
+          {
+            "title": "Power R, Muhit M, Heanoy E, Karim T, Galea C, Badawi N, Khandaker G. Depression, anxiety and stress among caregivers of adolescents with cerebral palsy in rural Bangladesh. Disability and Rehabilitation. 2019 Dec 3:1-8.",
+            "description": "",
+            "href": "https://www.tandfonline.com/doi/abs/10.1080/09638288.2019.1692378",
+            "format": "Link",
+            "year": "2019"
+          },
+          {
+            "title": "Jahan I, Karim T, Al Imam MH, Das MC, Ali KM, Muhit M, Khandaker G. Childhood Disability and Nutrition: Findings from a Population-Based Case Control Study in Rural Bangladesh. Nutrients. 2019 Nov;11(11):2728.",
+            "description": "",
+            "href": "https://www.mdpi.com/2072-6643/11/11/2728",
+            "format": "Link",
+            "year": "2019"
+          },
+          {
+            "title": "Karim T, Al Imam MH, Golland P, Khan AI, Hossain I, Smithers-Sheedy H, Badawi N, Muhit M, Khandaker G. Hip dysplasia among children with spastic cerebral palsy in rural Bangladesh. BMC Musculoskelet Disord. 2019 Oct 27;20(1):494.",
+            "description": "",
+            "href": "https://link.springer.com/article/10.1186/s12891-019-2805-8",
+            "format": "Link",
+            "year": "2019"
+          },
+          {
+            "title": "Karim T, Jahan I, Dossetor R, Giang NTH, Van Anh NT, Dung TQ, Chau CM, Van Bang N, Badawi N, Khandaker G, Elliott E. Nutritional Status of Children with Cerebral Palsy-Findings from Prospective Hospital-Based Surveillance in Vietnam Indicate a Need for Action. Nutrients. 2019 Sep",
+            "description": "",
+            "href": "https://www.mdpi.com/2072-6643/11/9/2132",
+            "format": "Link",
+            "year": "2019"
+          },
+          {
+            "title": "Jahan I, Muhit M, Hardianto D, Karim T, Imam MHA, Das MC, Smithers-Sheedy H, Badawi N and Khandaker G. Nutritional status of children with cerebral palsy in remote Sumba Island of Indonesia: a community-based key informants study. Disability and Rehabilitation 2019, https://doi.org/10.1080/09638288.2019.1676833.",
+            "description": "",
+            "href": "https://www.tandfonline.com/doi/abs/10.1080/09638288.2019.1676833",
+            "format": "Link",
+            "year": "2019"
+          },
+          {
+            "title": "Power R, Akhter R, Muhit M, Wadud S, Heanoy E, Karim T, Badawi N, Khandaker G. A quality of life questionnaire for adolescents with cerebral palsy: psychometric properties of the Bengali CPQoL-teens. Health Qual Life Outcomes. 2019 Aug 2;17(1):135",
+            "description": "",
+            "href": "https://link.springer.com/article/10.1186/s12955-019-1206-x",
+            "format": "Link",
+            "year": "2019"
+          },
+          {
+            "title": "Power R, Muhit M, Heanoy E, Karim T, Badawi N, Akhter R, Khandaker G. Health-related quality of life and mental health of adolescents with cerebral palsy in rural Bangladesh. PLoS One. 2019 Jun 11;14(6):e0217675",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6561392/",
+            "format": "Link",
+            "year": "2019"
+          },
+          {
+            "title": "Jahan I, Karim T, Das MC, Muhit M, Mcintyre S, Smithers-Sheedy H, Badawi N, Khandaker G. Mortality in children with cerebral palsy in rural Bangladesh: a population-based surveillance study. Dev Med Child Neurol. 2019 May 12. doi: 10.1111/dmcn.14256.",
+            "description": "",
+            "href": "https://onlinelibrary.wiley.com/doi/abs/10.1111/dmcn.14256",
+            "format": "Link",
+            "year": "2019"
+          },
+          {
+            "title": "Akhter R, Hassan NMM, Martin EF, Muhit M, Smithers-Sheedy H, Badawi N, Khandaker G. Caries experience and oral health-related quality of life (OHRQoL) of children and adolescents with cerebral palsy in a low-resource setting. BMC Oral Health. 2019 Jan.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/30646890",
+            "format": "Link",
+            "year": "2019"
+          },
+          {
+            "title": "Power R, Akhter R, Muhit M, Wadud S, Heanoy E, Karim T, Badawi N, Khandaker G. Cross-cultural validation of the Bengali version KIDSCREEN-27 quality of life questionnaire. BMC Pediatr. 2019 Jan.",
+            "description": "",
+            "href": "https://link.springer.com/article/10.1186/s12887-018-1373-7",
+            "format": "Link",
+            "year": "2019"
+          },
+          {
+            "title": "Karim T, Scherzer A, Muhit M, Badawi N, Khandaker G. Use of a Developmental Milestone Chart (DMC) in Rural Bangladesh to Educate Health Workers and Stimulate Referral for Early Diagnosis and Intervention. J Trop Pediatr. 2018 Dec.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/30590812",
+            "format": "Link",
+            "year": "2018"
+          },
+          {
+            "title": "Khandaker G, Muhit M, Karim T, Smithers-Sheedy H, Novak I, Jones C, Badawi N. Epidemiology of cerebral palsy in Bangladesh: a population-based surveillance study. Dev Med Child Neurol. 2018 Nov.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/30394528",
+            "format": "Link",
+            "year": "2018"
+          },
+          {
+            "title": "Chan J, Wu Y, Wood J, Muhit M, Mahmood MK, Karim T, Moushumi F, Jones CA, Snelling T, Khandaker G. Burden of Congenital Rubella Syndrome (CRS) in Bangladesh: Systematic review of existing literature and transmission modelling of sero-prevalence studies. Infect Disord Drug Targets. 2018 Oct.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/?term=Burden+of+Congenital+Rubella+Syndrome+(CRS)+in+Bangladesh%3A+Systematic+review+of+existing+literature+and+transmission+modelling+of+sero%E2%80%93prevalence+studies",
+            "format": "Link",
+            "year": "2018"
+          },
+          {
+            "title": "May P, Smithers-Sheedy H, Muhit M, Cumming R, Jones C, Booy R, Badawi N, Khandaker G. Immunisation status of children with cerebral palsy in rural Bangladesh: results from the Bangladesh Cerebral Palsy Register (BCPR). Infect Disord Drug Targets. 2018 Oct.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/30360749",
+            "format": "Link",
+            "year": "2018"
+          },
+          {
+            "title": "Khan A, Ashher F, Karim T, Fatema A, Jahan I, Muhit M, Dey A, Beard F, Khandaker G. Immunization status of mothers of children with cerebral palsy in rural Bangladesh. Infect Disord Drug Targets. 2018 Oct.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/30277171",
+            "format": "Link",
+            "year": "2018"
+          },
+          {
+            "title": "Jahan I, Muhit M, Karim T, Smithers-Sheedy H, Novak I, Jones C, Badawi N, Khandaker G. What makes children with cerebral palsy vulnerable to malnutrition? Findings from the Bangladesh cerebral palsy register (BCPR). Disability and rehabilitation. 2018 Apr 13:1-8.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/29658318",
+            "format": "Link",
+            "year": "2018"
+          },
+          {
+            "title": "Power R, King C, Muhit M, Heanoy E, Galea C, Jones C, Badawi N, Khandaker G. Health‐related quality of life of children and adolescents with cerebral palsy in low‐and middle‐income countries: a systematic review. Developmental Medicine & Child Neurology. 2018 May;60(5):469-79.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/29405292",
+            "format": "Link",
+            "year": "2018"
+          },
+          {
+            "title": "Muhit M, Karim T, Islam J, Hardianto D, Muhiddin HS, Purwanta SA, Suhardjo S, Widyandana D, Khandaker G. The epidemiology of childhood blindness and severe visual impairment in Indonesia. British Journal of Ophthalmology. 2018 Feb 6",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/29437580",
+            "format": "Link",
+            "year": "2018"
+          },
+          {
+            "title": "Khandaker G, Van Bang N, Dũng TQ, Giang NT, Chau CM, Van Anh NT, Van Thuong N, Badawi N, Elliott EJ. Protocol for hospital based-surveillance of cerebral palsy (CP) in Hanoi using the Paediatric Active Enhanced Disease Surveillance mechanism (PAEDS-Vietnam): a study towards developing hospital-based disease surveillance in Vietnam. BMJ open. 2017 Nov 1;7(11):e017742.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/29127227",
+            "format": "Link",
+            "year": "2017"
+          },
+          {
+            "title": "Akhter R, Hassan NM, Martin EF, Muhit M, Haque MR, Smithers‐Sheedy H, Jones C, Badawi N, Khandaker G. Risk factors for dental caries among children with cerebral palsy in a low‐resource setting. Developmental Medicine & Child Neurology. 2017 May 1;59(5):538-43.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/27935024",
+            "format": "Link",
+            "year": "2017"
+          },
+          {
+            "title": "Muhit M, Minto H, Parvin A, Jadoon MZ, Islam J, Yasmin S, Khandaker G. Prevalence of refractive error, presbyopia, and unmet need of spectacle coverage in a northern district of Bangladesh: Rapid Assessment of Refractive Error study. Ophthalmic epidemiology. 2018 Mar 4;25(2):126-32.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/28976783",
+            "format": "Link",
+            "year": "2017"
+          },
+          {
+            "title": "Cashman P, Macartney K, Khandaker G, King C, Gold M, Durrheim DN. Participant-centred active surveillance of adverse events following immunisation: a narrative review. International health. 2017 May 1;9(3):164-76.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/28582563",
+            "format": "Link",
+            "year": "2017"
+          },
+          {
+            "title": "Karim T, Muhit M, Khandaker G. Interventions to prevent respiratory diseases-Nutrition and the developing world. Paediatric respiratory reviews. 2017 Mar 1;22:31-7.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/27793738",
+            "format": "Link",
+            "year": "2017"
+          },
+          {
+            "title": "Chow MY, Khandaker G, McIntyre P. Global childhood deaths from pertussis: a historical review. Clinical Infectious Diseases. 2016 Nov 2;63(suppl_4):S134-41.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5106618/",
+            "format": "Link",
+            "year": "2016"
+          },
+          {
+            "title": "Mitry D, Williams C, Northstone K, Akter A, Jewel J, Khan N, Muhit M, Gilbert CE, Bowman R. Perceptual visual dysfunction, physical impairment and quality of life in Bangladeshi children with cerebral palsy. British Journal of Ophthalmology. 2016 Jan 4. 100(9):1245-50",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/26729766",
+            "format": "Link",
+            "year": "2016"
+          },
+          {
+            "title": "Muhit M, Wadud Z, Islam J, Khair Z, Shamanna BR, Jung J, Khandaker G. Generating evidence for program planning: rapid assessment of avoidable blindness in Bangladesh. Ophthalmic epidemiology. 2016 May 3;23(3):176-84.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/27142593",
+            "format": "Link",
+            "year": "2016"
+          },
+          {
+            "title": "Khandaker G, Smithers-Sheedy H, Islam J, Alam M, Jung J, Novak I, Booy R, Jones C, Badawi N, Muhit M. Bangladesh Cerebral Palsy Register (BCPR): a pilot study to develop a national cerebral palsy (CP) register with surveillance of children for CP. BMC neurology. 2015 Dec;15(1):173.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4582618/",
+            "format": "Link",
+            "year": "2015"
+          },
+          {
+            "title": "Finger RP, Sivasubramaniam S, Morjaria P, Bansal A, Muhit M, Kinra S, Gilbert CE. Migration study of lens opacities in Bangladeshi adults in London and Bangladesh: a pilot study. British Journal of Ophthalmology. 2015 Jun 1;99(6):762-7.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/25563766",
+            "format": "Link",
+            "year": "2015"
+          },
+          {
+            "title": "Negretti GS, Ayoub T, Ahmed S, Deb R, Majumder U, Jewel J, Muhit M, Gilbert CE, Bowman RJ. Cataract surgery outcomes in Bangladeshi children. Ophthalmology. 2015 May 1;122(5):882-7.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/25704321",
+            "format": "Link",
+            "year": "2015"
+          },
+          {
+            "title": "Murthy GV, Mactaggart I, Mohammad M, Islam J, Noe C, Khan AI, Foster A. Assessing the prevalence of sensory and motor impairments in childhood in Bangladesh using key informants. Archives of disease in childhood. 2014 Dec 1;99(12):1103-8.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/25005523",
+            "format": "Link",
+            "year": "2014"
+          },
+          {
+            "title": "Khandaker G, Muhit M, Rashid H, Khan A, Islam J, Jones C, Booy R. Infectious causes of childhood disability: results from a pilot study in rural Bangladesh. Journal of tropical pediatrics. 2014 Jun 13;60(5):363-9.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/24929076",
+            "format": "Link",
+            "year": "2014"
+          },
+          {
+            "title": "Bedford J, Mackey S, Parvin A, Muhit M, Murthy GV. Reasons for non-uptake of referral: children with disabilities identified through the Key Informant Method in Bangladesh. Disability and rehabilitation. 2013 Dec 1;35(25):2164-70.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/23480675",
+            "format": "Link",
+            "year": "2013"
+          },
+          {
+            "title": "Nesbitt RC, Mackey S, Kuper H, Muhit M, Murthy GV. Predictors of referral uptake in children with disabilities in Bangladesh–exploring barriers as a first step to improving referral provision. Disability and rehabilitation. 2012 Jun 1;34(13):1089-95.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/22136387",
+            "format": "Link",
+            "year": "2012"
+          },
+          {
+            "title": "Mackey S, Murthy GV, Muhit MA, Islam JJ, Foster A. Validation of the key informant method to identify children with disabilities: methods and results from a pilot study in Bangladesh. Journal of tropical pediatrics. 2011 Nov 12;58(4):269-74.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/22080830",
+            "format": "Link",
+            "year": "2012"
+          },
+          {
+            "title": "Muhit MA, Shahjahan M, Hassan A, Wazed A, Ahmed N. Parental knowledge, attitude and practice related to blindness of children in some selected Upazilla of Bangladesh. Mymensingh medical journal: MMJ. 2011 Oct;20(4):671-9.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/22081188",
+            "format": "Link",
+            "year": "2011"
+          },
+          {
+            "title": "Lindfield R, Polack S, Wadud Z, Choudhury KA, Rashid AK, Kuper H. Causes of poor outcome after cataract surgery in Satkhira district, Bangladesh. Eye. 2008 Aug;22(8):1054.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/17435682",
+            "format": "Link",
+            "year": "2008"
+          },
+          {
+            "title": "Polack S, Kuper H, Wadud Z, Fletcher A, Foster A. Quality of life and visual impairment from cataract in Satkhira district, Bangladesh. British Journal of Ophthalmology. 2008 Aug 1;92(8):1026-30.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/18653592",
+            "format": "Link",
+            "year": "2008"
+          },
+          {
+            "title": "Muhit MA, Shah SP, Gilbert CE, Foster A. Causes of severe visual impairment and blindness in Bangladesh: a study of 1935 children. British journal of ophthalmology. 2007 Aug 1;91(8):1000-4.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/17360736",
+            "format": "Link",
+            "year": "2007"
+          },
+          {
+            "title": "Muhit MA, Shah SP, Gilbert CE, Hartley SD, Foster A. The key informant method: a novel means of ascertaining blind children in Bangladesh. British journal of ophthalmology. 2007 Aug 1;91(8):995-9.",
+            "description": "",
+            "href": "https://www.ncbi.nlm.nih.gov/pubmed/17431019",
+            "format": "Link",
+            "year": "2007"
+          },
+          {
+            "title": "Detection & Referral of 4,221 Children with Cataracts",
+            "description": "",
+            "href": "https://www.disabilityasia.org/_files/ugd/6de1c5_e1703facb11a4ef7afd6585905d1c3f0.pdf",
+            "format": "Link",
+            "year": ""
+          },
+          {
+            "title": "Key Informant Child Disability Study: Full report",
+            "description": "",
+            "href": "https://www.disabilityasia.org/_files/ugd/6de1c5_5d28afdcc7464f319a088ab61cb96d36.pdf",
+            "format": "Link",
+            "year": ""
+          },
+          {
+            "title": "Rapid Assessment of Avoidable Blindness in Bangladesh",
+            "description": "",
+            "href": "https://www.disabilityasia.org/_files/ugd/6de1c5_619ee1fd064e4278b6968b65301d91f3.pdf",
+            "format": "Link",
+            "year": ""
+          },
+          {
+            "title": "Rapid Assessment of Avoidable Blindness: Barisal District",
+            "description": "",
+            "href": "https://www.disabilityasia.org/_files/ugd/6de1c5_a1736bb5e1fe4e099b92955034282089.pdf",
+            "format": "Link",
+            "year": ""
+          },
+          {
+            "title": "Rapid Assessment of Avoidable Blindness: Brahmanbaria & Satkhira Districts, Bangladesh",
+            "description": "",
+            "href": "https://www.disabilityasia.org/_files/ugd/6de1c5_db7630087d1f44ddb870d9630881a499.pdf",
+            "format": "Link",
+            "year": ""
+          },
+          {
+            "title": "Rapid Assessment of Avoidable Blindness: Gazipur, Kishoreganj & Cox’s Bazar Districts, Bangladesh",
+            "description": "",
+            "href": "https://www.disabilityasia.org/_files/ugd/6de1c5_e0fd97a61c48483bb3ae2dc4cfca2a85.pdf",
+            "format": "Link",
+            "year": ""
+          },
+          {
+            "title": "Rapid Assessment of Avoidable Blindness: Narail and Jamalpur Districts, Bangladesh",
+            "description": "",
+            "href": "https://www.disabilityasia.org/_files/ugd/6de1c5_dfbe9c45e83545ddb36617bb04b79534.pdf",
+            "format": "Link",
+            "year": ""
+          },
+          {
+            "title": "Rapid Assessment of Avoidable Blindness and Needs Assessment of Cataract Surgical Services in Satkhira District, Bangladesh",
+            "description": "",
+            "href": "https://www.disabilityasia.org/_files/ugd/6de1c5_13a3aae24024418db8f3ad4a9981740a.pdf",
+            "format": "Link",
+            "year": ""
+          }
+        ]
       }
     ]
   },
@@ -2213,6 +2737,8 @@
     "template_Partner_organization__value0_": "Partner organization {value0}"
   },
   "app_stay_connected_page": {
+    "text_Leave_this_field_empty": "Leave this field empty",
+    "text_Sending": "Sending…",
     "label_Head_Office": "Head Office",
     "action_View_on_map": "View on map",
     "label_Email_Us": "Email Us",
@@ -2430,9 +2956,18 @@
   },
   "app_what_we_do_page": {
     "workCycle": [
-      { "label": "Research", "action": "Understand" },
-      { "label": "Service", "action": "Respond" },
-      { "label": "Inclusion", "action": "Sustain" }
+      {
+        "label": "Research",
+        "action": "Understand"
+      },
+      {
+        "label": "Service",
+        "action": "Respond"
+      },
+      {
+        "label": "Inclusion",
+        "action": "Sustain"
+      }
     ],
     "operatingPrinciples": [
       [
@@ -3018,7 +3553,8 @@
     "text_Resource_library": "Resource library",
     "text_No_resources_added_yet": "No resources added yet",
     "text_Files_placed_in_the": "New items published in the ",
-    "text_folder_will_appear_here_after_the_next_b": " category will appear here."
+    "text_folder_will_appear_here_after_the_next_b": " category will appear here.",
+    "text_Year_not_listed": "Research Reports"
   },
   "components_resources_ResourcesBrowser": {
     "imageUrl__images_wheelchair_JPG": "/images/wheelchair.JPG",
