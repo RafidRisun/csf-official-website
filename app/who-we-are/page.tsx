@@ -9,6 +9,7 @@ export default async function Page() {
     <ContentProvider
       content={pickContent(content, [
         "app_who_we_are_page",
+        "app_who_we_are_frameworks_and_values",
         "partners",
         "milestones",
         "networks",

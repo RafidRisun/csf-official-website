@@ -2700,41 +2700,48 @@
     "impactStats": [
       {
         "number": 36094,
-        "description": "Eye Care Support Beneficiaries"
+        "description": "People Reached with Eye Care"
       },
       {
         "number": 4870,
-        "description": "Children Registered under BCPR"
+        "description": "Children with Cerebral Palsy Registered and Assessed"
       },
       {
         "number": 5412,
-        "description": "Received Rehabilitation Support"
+        "description": "Children Supported through Rehabilitation"
       },
       {
         "number": 4577,
-        "description": "Assistive Devices Enhancing Independence"
+        "description": "Assistive Devices Provided"
       },
       {
         "number": 32373,
-        "description": "Communities Strengthened Through Training"
+        "description": "Community Volunteers Trained"
       }
     ],
     "aria_label_Our_approach": "Our approach",
     "text_About_Us": "About Us",
-    "text_CSF_Global_is_an_evidence_driven_non_pro": "CSF Global is an evidence driven non-profit organization dedicated to building an inclusive society for children with disabilities. Since 2000, CSF Global has combined research, early detection, eye care, rehabilitation, assistive technology, inclusive education, and advocacy to prevent avoidable disability, strengthen communities, and ensure children and families have access to essential services and opportunities.",
-    "text_What_We_Do": "What We Do ",
-    "text_to_Create_Inclusive_Communities": "to Create Inclusive Communities",
-    "text_We_connect_early_intervention__inclusive": "We connect early intervention, inclusive education, research, and family support so children with disabilities can participate fully in their communities.",
+    "text_CSF_Global_is_an_evidence_driven_non_pro": "CSF Global (formerly Child Sight Foundation) is an international, non-government research and development organisation dedicated to improving the lives of children with disabilities and their families in Bangladesh and other low- and middle-income countries.\n\nEstablished in 2000, CSF Global has evolved from a childhood blindness research initiative into a multidisciplinary organisation working across childhood disability research, healthcare, rehabilitation, assistive technology, inclusive education and community empowerment.\n\nBy connecting scientific research with grassroots experience, we develop innovative, practical and locally relevant solutions. We work with communities, governments and strategic partners to integrate disability-inclusive approaches into mainstream health, education and social protection systems.",
+    "text_What_We_Do": "Bridging Research,",
+    "text_to_Create_Inclusive_Communities": "Practice and Policy",
+    "text_We_connect_early_intervention__inclusive": "Through research, service delivery, empowerment and advocacy, we generate evidence, translate knowledge into practice, strengthen communities and inform policies to drive sustainable change for children with disabilities and their families.",
     "template_Learn_more_about__value0_": "Learn more about {value0}",
     "text_Learn_More__": "Learn More →",
     "template_CSF_Global_community_work__value0_": "CSF Global community work {value0}",
     "title_Help_transform_a_child_s_life": "Help transform a child's life",
-    "text_Your_donation_funds_medical_intervention": "Your donation funds medical interventions and essential assistive devices—from sight-restoring surgery and specialized wheelchairs to hearing aids, Braille books, and eyeglasses.",
-    "text_It_also_helps_families_access_rehabilita": "It also helps families access rehabilitation, inclusive education, and community-based support close to home. Together, these services give children the opportunity to learn, participate, and live with greater independence.",
+    "text_Your_donation_funds_medical_intervention": "Your support helps children with disabilities access essential healthcare, rehabilitation, assistive technology and education, creating opportunities for greater independence and meaningful participation.",
+    "text_It_also_helps_families_access_rehabilita": "",
     "href__donate": "/donate",
-    "text_Donate_now__": "Donate now →",
+    "text_Donate_now__": "Donate Today",
     "title_Thank_you_for_standing_beside_us_": "Thank you for standing beside us!",
     "template_Partner_organization__value0_": "Partner organization {value0}"
+  },
+  "app_page_impact_stories": {
+    "text_Our_Impact": "Our Impact",
+    "title_Stories_Behind_the_Numbers": "Stories Behind the Numbers",
+    "text_Description": "Discover the experiences of children, families and communities at the heart of our work.",
+    "text_Explore_Our_Impact_Stories": "Explore Our Impact Stories",
+    "href_Impact_Stories": "/what-we-do/news-stories"
   },
   "app_stay_connected_page": {
     "text_Leave_this_field_empty": "Leave this field empty",
@@ -3159,35 +3166,35 @@
     "imageUrl__images_school_jpg": "/images/school.jpg",
     "title_Who_We_Are": "Who We Are",
     "aria_label_Our_approach": "Our approach",
-    "text_Established_in_2000__formerly_as_the_Chi": "Established in 2000, formerly as the Child Sight Foundation, CSF Global is an independent not-for-profit organization working toward a rights-based society for children with disabilities.",
-    "text_We_connect_field_level_healthcare_with_s": "We connect field-level healthcare with scientific research, family knowledge, and community participation. That combination helps us reach rural communities, respond to structural barriers, and turn local evidence into programs that can travel further.",
+    "text_Established_in_2000__formerly_as_the_Chi": "CSF Global is a multidisciplinary organisation bringing together researchers, clinicians, rehabilitation professionals and development practitioners, working alongside people with lived experience, families, communities and policymakers.",
+    "text_We_connect_field_level_healthcare_with_s": "Guided by international human rights and disability frameworks, we combine scientific expertise, lived experience and grassroots knowledge to develop innovative, practical and locally relevant solutions that address the needs and priorities of children with disabilities and their families.",
     "src__images_gallery_15_JPG": "/images/gallery/15.JPG",
     "alt_A_child_receiving_care_with_family_": "A child receiving care with family support",
     "text_Health___Rehabilitation": "Health • Rehabilitation",
-    "text_01___Our_Vision": "01 / Our Vision",
-    "text_A_society_designed_for_every_child_to_pa": "A society designed for every child to participate.",
-    "text_We_envision_a_rights_based__inclusive_Ba": "We envision a rights-based, inclusive Bangladesh where evidence guides local and global planners and disability never limits a child's place in school, family life, or community.",
+    "text_01___Our_Vision": "Our Vision",
+    "text_A_society_designed_for_every_child_to_pa": "An equitable and inclusive society for every child",
+    "text_We_envision_a_rights_based__inclusive_Ba": "A rights-based society where every child with a disability has equitable access to healthcare, rehabilitation and education, enjoys the right to family life, and can participate fully in their community.\n\nWe envision a future where evidence drives transformative change, barriers to inclusion are dismantled, and every child's rights, dignity and potential are recognised and upheld.",
     "text_02___Our_Mission": "02 / Our Mission",
     "text_Remove_preventable_barriers_before_they_": "Remove preventable barriers before they define a childhood.",
-    "text_We_work_to_eliminate_preventable_causes_": "We work to eliminate preventable causes of childhood impairment and expand access to quality health, rehabilitation, education, and social inclusion programs throughout Bangladesh.",
+    "text_We_work_to_eliminate_preventable_causes_": "Our mission is to prevent potentially avoidable causes of childhood disability and improve the health, function, wellbeing and quality of life of children with disabilities and their families in Bangladesh and other low- and middle-income countries.\n\nThrough research, evidence-informed programmes, capacity building, strategic partnerships and advocacy, we work to strengthen systems and improve services. We advance equitable access to quality healthcare, early diagnosis and intervention, rehabilitation and education, while promoting economic empowerment, social inclusion and meaningful participation.",
     "src__images_parents_jpg": "/images/parents.jpg",
     "alt_Parents_and_children_participating_": "Parents and children participating together",
     "text_Education___Participation": "Education • Participation",
     "title_Our_People": "Our People",
     "src__images_gallery_6_jpg": "/images/gallery/6.jpg",
     "alt_CSF_Global_team_members_in_the_fiel": "CSF Global team members in the field",
-    "text_Behind_every_statistic__research_paper__": "Behind every statistic, research paper, and successful surgery is a team of public health professionals, researchers, mobile medical specialists, and community volunteers. Our people pair technical rigor with the patient work of earning trust.",
+    "text_Behind_every_statistic__research_paper__": "Behind our research and services is a dedicated team of researchers, clinicians, development professionals and community partners, bringing together diverse expertise and a shared purpose.",
     "href__who_we_are_our_people": "/who-we-are/our-people",
-    "text_Meet_our_people__": "Meet our people →",
-    "title_Where_We_Work": "Where We Work",
-    "text_CSF_Global_operates_an_internationally_r": "CSF Global operates an internationally recognized, evidence-based network dedicated to eliminating preventable childhood disabilities and fostering rights-based inclusion. Bridging the gap between cutting-edge scientific research and grassroots community mobilization, the organization develops globally endorsed manuals, pioneers cost-effective early detection methods like the Key Informant Method (KIM), and delivers integrated health, rehabilitation, and livelihood services designed to empower marginalized children and their families.",
-    "text_CSF_Global_is_currently_operating_in_": "CSF Global is currently operating in:",
+    "text_Meet_our_people__": "Meet Our People",
+    "title_Where_We_Work": "Our Geographical Reach",
+    "text_CSF_Global_operates_an_internationally_r": "Rooted in Bangladesh and connected globally, CSF Global works across countries through research, service delivery, capacity building and strategic partnerships. Our international collaborations facilitate knowledge exchange, shared learning and locally relevant responses to childhood disability.",
+    "text_CSF_Global_is_currently_operating_in_": "CSF Global is currently registered in:",
     "href__who_we_are_where_we_work": "/who-we-are/where-we-work",
     "text_Explore_where_we_work__": "Explore where we work →",
-    "title_Our_Key_Milestones": "Our Key Milestones",
+    "title_Our_Key_Milestones": "From Childhood Blindness Research to Global Disability Research and Development",
     "text_2000": "2000",
     "text___Today": "→ Today",
-    "text_CSF_Global_began_by_mapping_childhood_bl": "CSF Global began by mapping childhood blindness across all 64 districts of Bangladesh. Since then, we have grown from a pediatric eye-care initiative into an international leader in disability-inclusive development, research, rehabilitation, and community participation.",
+    "text_CSF_Global_began_by_mapping_childhood_bl": "Since 2000, CSF Global has expanded its work from childhood blindness research to multidisciplinary research, healthcare, rehabilitation, education and disability-inclusive development.",
     "href__who_we_are_our_history": "/who-we-are/our-history",
     "text_Learn_more_about_our_history__": "Learn more about our history →",
     "title_Our_Network": "Our Network",
@@ -3197,6 +3204,63 @@
     "title_Our_Partners": "Our Partners",
     "text_We_work_with_academic__humanitarian__cli": "We work with academic, humanitarian, clinical, and disability-led organizations that share our commitment to rigorous evidence and lasting inclusion.",
     "template_Partner_organization__value0_": "Partner organization {value0}"
+  },
+  "app_who_we_are_frameworks_and_values": {
+    "title_Frameworks": "Frameworks That Guide Our Work",
+    "text_Learn_More": "Learn more",
+    "frameworks": [
+      {
+        "title": "UNCRPD",
+        "description": "Rights, dignity and equality",
+        "icon": "scale",
+        "href": "https://www.un.org/development/desa/disabilities/resources/handbook-for-parliamentarians-on-the-convention-on-the-rights-of-persons-with-disabilities/chapter-two-the-convention-in-detail-2.html"
+      },
+      {
+        "title": "ICF",
+        "description": "Health, function and participation",
+        "icon": "accessibility",
+        "href": "https://www.who.int/classifications/international-classification-of-functioning-disability-and-health"
+      },
+      {
+        "title": "CBR",
+        "description": "Community-based inclusive development",
+        "icon": "users",
+        "href": "https://www.who.int/publications/i/item/9789241548052"
+      }
+    ],
+    "title_Our_Values": "Our Values",
+    "values": [
+      {
+        "title": "Rights & Dignity",
+        "description": "Respecting human rights and individual autonomy.",
+        "icon": "scale"
+      },
+      {
+        "title": "Equity & Inclusion",
+        "description": "Advancing equal opportunities and removing barriers.",
+        "icon": "accessibility"
+      },
+      {
+        "title": "Evidence & Innovation",
+        "description": "Championing scientific rigour and evidence-informed action.",
+        "icon": "microscope"
+      },
+      {
+        "title": "Community Participation",
+        "description": "Valuing lived experience, local knowledge and community ownership.",
+        "icon": "users"
+      },
+      {
+        "title": "Collaboration & Empowerment",
+        "description": "Building partnerships and strengthening individual and collective capacity.",
+        "icon": "handshake"
+      },
+      {
+        "title": "Integrity & Accountability",
+        "description": "Upholding ethical practice, transparency and professional responsibility.",
+        "icon": "shield-check"
+      }
+    ]
   },
   "app_who_we_are_where_we_work_page": {
     "title_Where_We_Work": "Where We Work",
@@ -3295,6 +3359,9 @@
   },
   "components_AssistiveDeviceCard": {
     "text_Assistive_device_image": "Assistive device image"
+  },
+  "components_Breadcrumbs": {
+    "aria_label_Breadcrumb": "Breadcrumb"
   },
   "components_BlockRenderer": {
     "text__": "“",
@@ -3426,16 +3493,16 @@
         "parentActionLabel": "About us →",
         "children": [
           {
+            "href": "/who-we-are/where-we-work",
+            "label": "Our Geographical Reach"
+          },
+          {
             "href": "/who-we-are/our-history",
             "label": "Our History"
           },
           {
             "href": "/who-we-are/our-people",
             "label": "Our People"
-          },
-          {
-            "href": "/who-we-are/where-we-work",
-            "label": "Our Geographical Reach"
           },
           {
             "href": "/who-we-are/our-network",

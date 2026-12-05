@@ -47,7 +47,7 @@ export default function SlideShow() {
 
       <div className="mx-auto flex w-full max-w-7xl px-5 py-20 sm:px-8 lg:px-4">
         <div className="max-w-5xl">
-          <h1 className="font-roboto text-[5.25rem] font-bold leading-[0.72] tracking-[-0.065em] sm:text-[7rem] md:text-[8rem] lg:text-[9.5rem]">
+          <h1 className="font-roboto text-[4.75rem] font-bold leading-[0.72] tracking-[-0.065em] sm:text-[6.5rem] md:text-[7.5rem] lg:text-[8.75rem]">
             <span className="block text-primary lg:inline">
               {copy.text_CSF}
             </span>

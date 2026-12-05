@@ -10,10 +10,86 @@ import SectionWrapper from "@/components/SectionWrapper";
 
 import Image from "next/image";
 import Link from "next/link";
+import {
+  Accessibility,
+  ArrowUpRight,
+  Handshake,
+  Microscope,
+  Scale,
+  ShieldCheck,
+  Users,
+  type LucideIcon,
+} from "lucide-react";
+
+const principleIcons = new Map<string, LucideIcon>([
+  ["accessibility", Accessibility],
+  ["handshake", Handshake],
+  ["microscope", Microscope],
+  ["scale", Scale],
+  ["shield-check", ShieldCheck],
+  ["users", Users],
+]);
+
+function PrincipleCards({
+  id,
+  title,
+  cards,
+  linkLabel,
+}: {
+  id: string;
+  title: string;
+  cards: { title: string; description: string; icon: string; href?: string }[];
+  linkLabel?: string;
+}) {
+  if (!title || !cards.length) return null;
+
+  return (
+    <section aria-labelledby={id}>
+      <h2
+        id={id}
+        className="mb-4 font-afacad text-3xl font-bold text-secondary sm:text-4xl"
+      >
+        {title}
+      </h2>
+      <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {cards.map(({ title, description, icon, href }) => {
+          const Icon = principleIcons.get(icon);
+          return (
+            <li
+              key={title}
+              className="rounded-lg border border-black/10 bg-black/[0.02] p-5"
+            >
+              {Icon && (
+                <Icon className="mb-3 h-5 w-5 text-primary" aria-hidden="true" />
+              )}
+              <h3 className="font-afacad text-xl font-bold text-secondary">
+                {title}
+              </h3>
+              <p className="mt-1 font-lato text-sm leading-6 text-black/70">
+                {description}
+              </p>
+              {href && linkLabel && (
+                <Link
+                  href={href}
+                  className="mt-3 inline-flex items-center gap-1 font-lato text-sm font-bold text-secondary underline underline-offset-4 hover:text-primary"
+                >
+                  {linkLabel}
+                  <span className="sr-only"> {title}</span>
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
 
 export default function WhoWeAre() {
   const site = useSiteContent();
   const copy = site.app_who_we_are_page;
+  const principles = site.app_who_we_are_frameworks_and_values;
   const partners = site.partners.items;
   const milestones = site.milestones.items;
   const networksData = site.networks.items;
@@ -47,6 +123,13 @@ export default function WhoWeAre() {
             <p>{copy.text_We_connect_field_level_healthcare_with_s}</p>
           </div>
 
+          <PrincipleCards
+            id="frameworks-heading"
+            title={principles.title_Frameworks}
+            cards={principles.frameworks}
+            linkLabel={principles.text_Learn_More}
+          />
+
           <div className="grid w-full lg:grid-cols-2">
             <div className="relative min-h-72 border-b border-black lg:min-h-[26rem] lg:border-b-0 lg:border-r">
               <Image
@@ -67,7 +150,7 @@ export default function WhoWeAre() {
               <h3 className="font-afacad text-3xl font-bold leading-tight text-secondary sm:text-4xl">
                 {copy.text_A_society_designed_for_every_child_to_pa}
               </h3>
-              <p className="mt-5 font-lato text-base leading-8 text-black/70 sm:text-lg">
+              <p className="mt-5 whitespace-pre-line font-lato text-base leading-8 text-black/70 sm:text-lg">
                 {copy.text_We_envision_a_rights_based__inclusive_Ba}
               </p>
             </div>
@@ -79,7 +162,7 @@ export default function WhoWeAre() {
               <h3 className="font-afacad text-3xl font-bold leading-tight text-secondary sm:text-4xl">
                 {copy.text_Remove_preventable_barriers_before_they_}
               </h3>
-              <p className="mt-5 font-lato text-base leading-8 text-black/70 sm:text-lg">
+              <p className="mt-5 whitespace-pre-line font-lato text-base leading-8 text-black/70 sm:text-lg">
                 {copy.text_We_work_to_eliminate_preventable_causes_}
               </p>
             </div>
@@ -96,35 +179,14 @@ export default function WhoWeAre() {
               </div>
             </div>
           </div>
+
+          <PrincipleCards
+            id="values-heading"
+            title={principles.title_Our_Values}
+            cards={principles.values}
+          />
         </div>
       </section>
-
-      <SectionWrapper title={copy.title_Our_People} backgroundColor="grey">
-        <div className="flex w-full flex-col gap-10 lg:flex-row lg:items-start lg:gap-14">
-          <div className="relative w-full min-h-80">
-            <Image
-              src={copy.src__images_gallery_6_jpg}
-              alt={copy.alt_CSF_Global_team_members_in_the_fiel}
-              fill
-              sizes="(max-width: 1024px) 50vw, 32vw"
-              className="object-cover"
-            />
-          </div>
-
-          <div className="flex flex-col justify-between gap-8">
-            <p className="font-lato text-base leading-8 text-black/70 sm:text-lg sm:leading-9">
-              {copy.text_Behind_every_statistic__research_paper__}
-            </p>
-
-            <Link
-              href={copy.href__who_we_are_our_people}
-              className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-secondary sm:w-fit"
-            >
-              {copy.text_Meet_our_people__}
-            </Link>
-          </div>
-        </div>
-      </SectionWrapper>
 
       <SectionWrapper title={copy.title_Where_We_Work} backgroundColor="white">
         <div className="grid w-full gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
@@ -170,6 +232,7 @@ export default function WhoWeAre() {
       <SectionWrapper
         title={copy.title_Our_Key_Milestones}
         backgroundColor="secondary"
+        compact
       >
         {/* Header Intro */}
         <div className="grid w-full gap-8 lg:grid-cols-[0.7fr_1.3fr] lg:gap-14">
@@ -185,11 +248,11 @@ export default function WhoWeAre() {
         </div>
 
         {/* Interactive Vertical Timeline Roadmap */}
-        <div className="relative my-8 w-full max-w-5xl mx-auto px-2">
+        <div className="relative mx-auto w-full max-w-5xl px-2">
           {/* Central Vertical Line (Left aligned on mobile, centered on md+) */}
           <div className="absolute left-4 top-2 bottom-2 w-0.5 bg-primary/40 md:left-1/2 md:-translate-x-1/2" />
 
-          <div className="space-y-8">
+          <div className="space-y-4">
             {milestones.map((item, index) => {
               const isEven = index % 2 === 0;
               return (
@@ -206,7 +269,7 @@ export default function WhoWeAre() {
 
                   {/* Content Box */}
                   <div className="ml-10 w-[calc(100%-2.5rem)] md:ml-0 md:w-1/2 md:px-8">
-                    <div className="rounded-lg border border-white/10 bg-white/5 p-5 backdrop-blur-sm transition-all duration-300 hover:border-primary/50 hover:bg-white/10 sm:p-6">
+                    <div className="rounded-lg border border-white/10 bg-white/5 p-4 backdrop-blur-sm transition-all duration-300 hover:border-primary/50 hover:bg-white/10 sm:p-5">
                       <span className="inline-block rounded-md bg-primary px-3 py-1 font-afacad text-sm font-bold tracking-wider text-white">
                         {item.period}
                       </span>
@@ -234,6 +297,33 @@ export default function WhoWeAre() {
           >
             {copy.text_Learn_more_about_our_history__}
           </Link>
+        </div>
+      </SectionWrapper>
+
+      <SectionWrapper title={copy.title_Our_People} backgroundColor="grey">
+        <div className="flex w-full flex-col gap-10 lg:flex-row lg:items-start lg:gap-14">
+          <div className="relative w-full min-h-80">
+            <Image
+              src={copy.src__images_gallery_6_jpg}
+              alt={copy.alt_CSF_Global_team_members_in_the_fiel}
+              fill
+              sizes="(max-width: 1024px) 50vw, 32vw"
+              className="object-cover"
+            />
+          </div>
+
+          <div className="flex flex-col justify-between gap-8">
+            <p className="font-lato text-base leading-8 text-black/70 sm:text-lg sm:leading-9">
+              {copy.text_Behind_every_statistic__research_paper__}
+            </p>
+
+            <Link
+              href={copy.href__who_we_are_our_people}
+              className="w-full bg-primary px-7 py-4 text-center font-afacad text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-secondary sm:w-fit"
+            >
+              {copy.text_Meet_our_people__}
+            </Link>
+          </div>
         </div>
       </SectionWrapper>
 

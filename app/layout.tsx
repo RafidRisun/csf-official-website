@@ -5,6 +5,7 @@ import SiteShell from "@/components/SiteShell";
 import { ContentProvider } from "@/sanity/lib/provider";
 import { getSiteContent } from "@/sanity/lib/content";
 import { sharedContent } from "@/sanity/lib/pick";
+import { breadcrumbLabels } from "@/sanity/lib/breadcrumbs";
 
 const lato = Lato({
   weight: ["100", "300", "400", "700", "900"],
@@ -38,7 +39,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="flex min-h-full flex-col font-lato">
         <ContentProvider content={sharedContent(content)}>
-          <SiteShell>{children}</SiteShell>
+          <SiteShell breadcrumbLabels={breadcrumbLabels(content)}>
+            {children}
+          </SiteShell>
         </ContentProvider>
       </body>
     </html>

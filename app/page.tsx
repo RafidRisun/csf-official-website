@@ -7,10 +7,12 @@ import PartnerLogos from "@/components/PartnerLogos";
 
 import Image from "next/image";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 export default async function Home() {
   const site = await getSiteContent();
   const copy = site.app_page;
+  const impactStories = site.app_page_impact_stories;
   const gallery = site.gallery.items;
   const partners = site.partners.items;
   const homeCoreAreas = site.homeCoreAreas.items;
@@ -48,7 +50,7 @@ export default async function Home() {
               {copy.text_About_Us}
             </h2>
           </div>
-          <p className="font-lato text-base text-justify leading-8 text-white/90 sm:text-lg sm:leading-9">
+          <p className="whitespace-pre-line font-lato text-base text-justify leading-8 text-white/90 sm:text-lg sm:leading-9">
             {copy.text_CSF_Global_is_an_evidence_driven_non_pro}
           </p>
         </div>
@@ -71,9 +73,10 @@ export default async function Home() {
               id="core-work-heading"
               className="max-w-4xl font-afacad text-4xl font-bold leading-[0.95] tracking-[-0.03em] text-secondary sm:text-5xl lg:text-6xl"
             >
-              {copy.text_What_We_Do}
-              <br className="hidden sm:inline" />
-              {copy.text_to_Create_Inclusive_Communities}
+              {copy.text_What_We_Do.trimEnd()}{" "}
+              <span className="sm:block">
+                {copy.text_to_Create_Inclusive_Communities}
+              </span>
             </h2>
             <p className="max-w-xl border-l-4 border-primary pl-5 font-lato text-base leading-7 text-black/70 lg:justify-self-end">
               {copy.text_We_connect_early_intervention__inclusive}
@@ -118,10 +121,42 @@ export default async function Home() {
               </Link>
             ))}
           </div>
+
+          {impactStories.title_Stories_Behind_the_Numbers && (
+            <aside
+              aria-labelledby="impact-stories-heading"
+              className="mt-10 flex flex-col items-start gap-5 border-y border-black/10 bg-[#F1F1F1] p-6 sm:mt-12 sm:p-8 lg:flex-row lg:items-center lg:justify-between"
+            >
+              <div>
+                <p className="font-afacad text-sm font-bold uppercase tracking-[0.14em] text-primary">
+                  {impactStories.text_Our_Impact}
+                </p>
+                <h2
+                  id="impact-stories-heading"
+                  className="mt-1 font-afacad text-3xl font-bold leading-tight text-secondary sm:text-4xl"
+                >
+                  {impactStories.title_Stories_Behind_the_Numbers}
+                </h2>
+                <p className="mt-2 font-lato text-base leading-7 text-black/70">
+                  {impactStories.text_Description}
+                </p>
+              </div>
+              {impactStories.href_Impact_Stories &&
+                impactStories.text_Explore_Our_Impact_Stories && (
+                  <Link
+                    href={impactStories.href_Impact_Stories}
+                    className="inline-flex shrink-0 items-center gap-2 border-b-2 border-primary pb-1 font-lato text-sm font-bold text-secondary hover:text-primary"
+                  >
+                    {impactStories.text_Explore_Our_Impact_Stories}
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                )}
+            </aside>
+          )}
         </div>
       </section>
 
-      <div className="w-full overflow-hidden my-20">
+      <div className="mb-20 w-full overflow-hidden">
         <div className="flex w-max animate-marquee gap-2">
           {[...gallery, ...gallery].map((src, index) => (
             <Image
@@ -147,19 +182,21 @@ export default async function Home() {
         title={copy.title_Help_transform_a_child_s_life}
         backgroundColor="secondary"
       >
-        <div className="flex w-full justify-between lg:items-end">
+        <div className="flex w-full flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl space-y-5">
             <p className="font-lato text-base leading-8 text-white sm:text-lg">
               {copy.text_Your_donation_funds_medical_intervention}
             </p>
-            <p className="font-lato text-base font-light leading-8 text-white sm:text-lg">
-              {copy.text_It_also_helps_families_access_rehabilita}
-            </p>
+            {copy.text_It_also_helps_families_access_rehabilita && (
+              <p className="font-lato text-base font-light leading-8 text-white sm:text-lg">
+                {copy.text_It_also_helps_families_access_rehabilita}
+              </p>
+            )}
           </div>
 
           <Link
             href={copy.href__donate}
-            className="inline-flex w-full items-center justify-center bg-primary px-8 py-4 font-lato text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-secondary lg:w-auto"
+            className="inline-flex w-full shrink-0 items-center justify-center bg-primary px-8 py-4 font-lato text-sm font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-secondary sm:w-fit"
           >
             {copy.text_Donate_now__}
           </Link>

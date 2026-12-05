@@ -9,6 +9,43 @@ async function getPage(pathname) {
   return response.text();
 }
 
+test("breadcrumbs start at the top-level section and identify the current page", async () => {
+  const pages = [
+    ["/who-we-are/our-people", ["/who-we-are"], "Our People"],
+    [
+      "/who-we-are/our-people/1",
+      ["/who-we-are", "/who-we-are/our-people"],
+      "Dr. M A Muhit",
+    ],
+  ];
+
+  for (const [path, ancestors, current] of pages) {
+    const html = await getPage(path);
+    const trail = html.match(/<nav aria-label="Breadcrumb"[\s\S]*?<\/nav>/)?.[0];
+    assert.ok(trail, path);
+    assert.deepEqual(
+      [...trail.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map((link) => link[1]),
+      ancestors,
+      path,
+    );
+    assert.equal(trail.match(/aria-current="page"[^>]*>([^<]+)<\/span>/)?.[1], current);
+  }
+
+  for (const path of [
+    "/",
+    "/donate",
+    "/resources",
+    "/stay-connected",
+    "/what-we-do",
+    "/who-we-are",
+    "/work-with-us",
+    "/studio",
+    "/who-we-are/our-people/999999",
+  ]) {
+    assert.doesNotMatch(await getPage(path), /<nav aria-label="Breadcrumb"/, path);
+  }
+});
+
 test("partner logos link to their websites on home, Who We Are and Our Network", async () => {
   for (const pathname of ["/", "/who-we-are", "/who-we-are/our-network"]) {
     const html = await getPage(pathname);
