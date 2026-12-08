@@ -10,6 +10,7 @@ interface PeopleCardProps {
   image?: string;
   name: string;
   position: string;
+  onClick?: React.MouseEventHandler<HTMLAnchorElement>;
 }
 
 export default function PeopleCard({
@@ -17,6 +18,7 @@ export default function PeopleCard({
   image,
   name,
   position,
+  onClick,
 }: PeopleCardProps) {
   const site = useSiteContent();
   const copy = site.components_people_PeopleCard;
@@ -25,6 +27,7 @@ export default function PeopleCard({
     <Link
       href={`/who-we-are/our-people/${id}`}
       className="group flex h-[28rem] w-full flex-col overflow-hidden rounded-md bg-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:h-[30rem]"
+      onClick={onClick}
     >
       {/* Profile Image Area */}
       <div className="relative flex-1 min-h-0 w-full overflow-hidden bg-gray-100">

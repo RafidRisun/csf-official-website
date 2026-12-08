@@ -3,7 +3,9 @@ import { useSiteContent } from "@/sanity/lib/provider";
 
 import PeopleCard from "@/components/people/PeopleCard";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+
+const peopleListStateKey = "our-people-list-state";
 
 export default function OurPeople() {
   const site = useSiteContent();
@@ -14,6 +16,24 @@ export default function OurPeople() {
   const activeTab = copy.groups.some((group) => group.value === tab)
     ? tab
     : copy.groups[0]?.value;
+
+  useEffect(() => {
+    const savedState = sessionStorage.getItem(peopleListStateKey);
+    if (!savedState) return;
+
+    sessionStorage.removeItem(peopleListStateKey);
+
+    const [savedScrollY, savedTab] = savedState.split(":");
+    const scrollY = Number(savedScrollY);
+    if (Number.isFinite(scrollY) && scrollY >= 0) {
+      const tabExists = copy.groups.some((group) => group.value === savedTab);
+
+      requestAnimationFrame(() => {
+        if (tabExists) setTab(savedTab);
+        requestAnimationFrame(() => window.scrollTo(0, scrollY));
+      });
+    }
+  }, [copy.groups]);
 
   return (
     <div className="flex flex-col items-center w-full bg-white overflow-hidden">
@@ -52,6 +72,22 @@ export default function OurPeople() {
                   image={person.image}
                   name={person.name}
                   position={person.position}
+                  onClick={(event) => {
+                    if (
+                      event.button !== 0 ||
+                      event.metaKey ||
+                      event.ctrlKey ||
+                      event.shiftKey ||
+                      event.altKey
+                    ) {
+                      return;
+                    }
+
+                    sessionStorage.setItem(
+                      peopleListStateKey,
+                      `${window.scrollY}:${activeTab}`,
+                    );
+                  }}
                 />
               ))}
           </div>

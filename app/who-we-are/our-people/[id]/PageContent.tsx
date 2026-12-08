@@ -22,6 +22,15 @@ export default function Profile() {
     <div className="flex flex-col items-center w-full bg-white overflow-hidden">
       <SectionWrapper title={copy.title_Our_People} backgroundColor="white">
         <div className="flex flex-col gap-8 w-full">
+          {/* Back Navigation */}
+          <div className="flex w-full justify-start pt-4 border-t border-gray-100">
+            <button
+              onClick={() => router.back()}
+              className="px-6 py-2.5 bg-primary text-white font-lato font-bold hover:bg-secondary transition-colors duration-300 rounded-sm"
+            >
+              {copy.text___Back}
+            </button>
+          </div>
           {person ? (
             <div className="flex flex-col md:flex-row gap-8 w-full items-start">
               {/* Profile Image Container */}
@@ -60,15 +69,6 @@ export default function Profile() {
             </div>
           )}
 
-          {/* Back Navigation */}
-          <div className="flex w-full justify-start pt-4 border-t border-gray-100">
-            <button
-              onClick={() => router.back()}
-              className="px-6 py-2.5 bg-primary text-white font-lato font-bold hover:bg-secondary transition-colors duration-300 rounded-sm"
-            >
-              {copy.text___Back}
-            </button>
-          </div>
         </div>
       </SectionWrapper>
     </div>
