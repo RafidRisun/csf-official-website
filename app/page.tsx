@@ -122,7 +122,7 @@ export default async function Home() {
             ))}
           </div>
 
-          {impactStories.title_Stories_Behind_the_Numbers && (
+          {/* {impactStories.title_Stories_Behind_the_Numbers && (
             <aside
               aria-labelledby="impact-stories-heading"
               className="mt-10 flex flex-col items-start gap-5 border-y border-black/10 bg-[#F1F1F1] p-6 sm:mt-12 sm:p-8 lg:flex-row lg:items-center lg:justify-between"
@@ -152,7 +152,7 @@ export default async function Home() {
                   </Link>
                 )}
             </aside>
-          )}
+          )} */}
         </div>
       </section>
 
