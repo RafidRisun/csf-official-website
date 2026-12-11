@@ -2736,6 +2736,32 @@
     "title_Thank_you_for_standing_beside_us_": "Thank you for standing beside us!",
     "template_Partner_organization__value0_": "Partner organization {value0}"
   },
+  "homeImpactVideos": {
+    "text_Explore_More_Stories": "Explore More Stories on YouTube",
+    "text_Watch_on_YouTube": "Watch on YouTube (opens in a new tab)",
+    "aria_label_Close_video": "Close video",
+    "template_Play_video": "Play {value0}",
+    "items": [
+      {
+        "title": "Faria Muntaaha Sruti’s Journey of Hope",
+        "category": "Rehabilitation",
+        "duration": "6:22",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Jnk6qy4wOgo"
+      },
+      {
+        "title": "Cerebral Palsy to Confidence: Kadar’s Journey",
+        "category": "Empowerment",
+        "duration": "4:18",
+        "youtubeUrl": "https://www.youtube.com/watch?v=93pGLV03r24"
+      },
+      {
+        "title": "Discover CSF Global Ability Club",
+        "category": "Skills & Independence",
+        "duration": "2:30",
+        "youtubeUrl": "https://www.youtube.com/watch?v=e3KmGBQZJR4"
+      }
+    ]
+  },
   "app_page_impact_stories": {
     "text_Our_Impact": "Our Impact",
     "title_Stories_Behind_the_Numbers": "Stories Behind the Numbers",

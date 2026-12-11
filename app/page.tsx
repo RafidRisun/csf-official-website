@@ -2,6 +2,8 @@ import { getSiteContent } from "@/sanity/lib/content";
 import { formatContent } from "@/sanity/lib/format";
 import SectionWrapper from "@/components/SectionWrapper";
 import SlideShow from "@/components/SlideShow";
+import ImpactVideoCards from "@/components/home/ImpactVideoCards";
+import { getYouTubeVideoId } from "@/lib/youtube";
 import CountUpStat from "@/components/home/CountUpStat";
 import PartnerLogos from "@/components/PartnerLogos";
 
@@ -13,6 +15,12 @@ export default async function Home() {
   const site = await getSiteContent();
   const copy = site.app_page;
   const impactStories = site.app_page_impact_stories;
+  const impactVideoCopy = site.homeImpactVideos;
+  const videos = impactVideoCopy.items.flatMap(({ youtubeUrl, ...video }) => {
+    const id = getYouTubeVideoId(youtubeUrl);
+    return id && video.title.trim() ? [{ ...video, id }] : [];
+  });
+  const youtubeChannel = site.youtubeChannels.items[0]?.href;
   const gallery = site.gallery.items;
   const partners = site.partners.items;
   const homeCoreAreas = site.homeCoreAreas.items;
@@ -122,39 +130,49 @@ export default async function Home() {
             ))}
           </div>
 
-          {/* {impactStories.title_Stories_Behind_the_Numbers && (
-            <aside
-              aria-labelledby="impact-stories-heading"
-              className="mt-10 flex flex-col items-start gap-5 border-y border-black/10 bg-[#F1F1F1] p-6 sm:mt-12 sm:p-8 lg:flex-row lg:items-center lg:justify-between"
-            >
-              <div>
-                <p className="font-afacad text-sm font-bold uppercase tracking-[0.14em] text-primary">
-                  {impactStories.text_Our_Impact}
-                </p>
-                <h2
-                  id="impact-stories-heading"
-                  className="mt-1 font-afacad text-3xl font-bold leading-tight text-secondary sm:text-4xl"
-                >
-                  {impactStories.title_Stories_Behind_the_Numbers}
-                </h2>
-                <p className="mt-2 font-lato text-base leading-7 text-black/70">
-                  {impactStories.text_Description}
-                </p>
-              </div>
-              {impactStories.href_Impact_Stories &&
-                impactStories.text_Explore_Our_Impact_Stories && (
-                  <Link
-                    href={impactStories.href_Impact_Stories}
-                    className="inline-flex shrink-0 items-center gap-2 border-b-2 border-primary pb-1 font-lato text-sm font-bold text-secondary hover:text-primary"
-                  >
-                    {impactStories.text_Explore_Our_Impact_Stories}
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
-                )}
-            </aside>
-          )} */}
         </div>
       </section>
+
+      {videos.length > 0 && (
+        <section
+          aria-labelledby="impact-stories-heading"
+          className="mb-14 bg-[#F5F5F5] py-14 sm:mb-20 sm:py-20"
+        >
+          <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-4">
+            <p className="font-afacad text-sm font-bold tracking-[0.14em] text-primary uppercase">
+              {impactStories.text_Our_Impact}
+            </p>
+            <h2
+              id="impact-stories-heading"
+              className="mt-1 font-afacad text-4xl leading-tight font-bold text-secondary sm:text-5xl"
+            >
+              {impactStories.title_Stories_Behind_the_Numbers}
+            </h2>
+            {impactStories.text_Description && (
+              <p className="mt-3 font-lato text-base leading-7 text-black/70">
+                {impactStories.text_Description}
+              </p>
+            )}
+            <div className="mt-8">
+              <ImpactVideoCards
+                videos={videos}
+                playLabel={impactVideoCopy.template_Play_video}
+                closeLabel={impactVideoCopy.aria_label_Close_video}
+                watchLabel={impactVideoCopy.text_Watch_on_YouTube}
+              />
+            </div>
+            {youtubeChannel && impactVideoCopy.text_Explore_More_Stories && (
+              <Link
+                href={youtubeChannel}
+                className="mt-8 inline-flex items-center gap-2 border-b-2 border-primary pb-1 font-lato text-sm font-bold text-secondary hover:text-primary"
+              >
+                {impactVideoCopy.text_Explore_More_Stories}
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </Link>
+            )}
+          </div>
+        </section>
+      )}
 
       <div className="mb-20 w-full overflow-hidden">
         <div className="flex w-max animate-marquee gap-2">

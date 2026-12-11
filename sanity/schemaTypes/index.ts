@@ -4,6 +4,7 @@ import titles from "../content/titles.json";
 import { contentShapes, encodeContent, type Shape } from "../content/model";
 import { InlineBodyItem } from "../components/InlineBodyItem";
 import { contactSubmission } from "./contactSubmission";
+import { getYouTubeVideoId } from "../../lib/youtube";
 
 function label(name: string) {
   return (
@@ -191,6 +192,18 @@ const bodyPreview = {
 };
 
 function field(name: string, shape: Shape, parent = ""): FieldDefinition {
+  if (name === "youtubeUrl")
+    return {
+      name,
+      title: "YouTube video URL",
+      type: "url",
+      description: "Paste the link to the individual YouTube video.",
+      validation: (rule: Rule) =>
+        rule.required().custom(
+          (value) => !!getYouTubeVideoId(value) || "Enter a valid YouTube video URL.",
+        ),
+    };
+
   const base = {
     name,
     title: label(name),
@@ -295,7 +308,7 @@ function field(name: string, shape: Shape, parent = ""): FieldDefinition {
   const isLink = /href|Url$|url$/.test(name);
   const isShort =
     isLink ||
-    /^(id|slug|type|iconName|icon|place|format|variant|name|label|year|date|publishedAt|period|author)$/.test(
+    /^(id|slug|type|iconName|icon|place|format|variant|name|label|year|date|publishedAt|period|author|category|duration)$/.test(
       name,
     ) ||
     options;
